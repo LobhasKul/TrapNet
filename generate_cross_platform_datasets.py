@@ -602,3 +602,87 @@ def generate_professional_platforms(seed: int = 404) -> dict[str, Any]:
 
         summary[plat] = {"accounts": len(accounts), "bots": len(bots), "images": len(posts_rows)}
     return summary
+
+
+def _render_email_screenshot(row: dict[str, Any], out_path: Path) -> None:
+    W, H = 700, 390
+    img = Image.new("RGB", (W, H), (255, 255, 255))
+    d = ImageDraw.Draw(img)
+    f_h, f_b, f_m, f_s = _find_font(18, True), _find_font(14, True), _find_font(14), _find_font(12)
+    d.rectangle((0, 0, W, 52), fill=(234, 67, 53) if row["is_fraud"] else (15, 118, 110))
+    d.text((20, 15), "Inbox  |  Email Message Inspection", font=f_h, fill=(255, 255, 255))
+    d.text((20, 72), f"Subject: {row['subject']}", font=_find_font(16, True), fill=(15, 23, 42))
+    d.text((20, 106), f"From: {row['display_name']} <{row['sender_email']}>", font=f_b, fill=(51, 65, 85))
+    d.text((20, 130), "To: security-audit@trapnet.local   ·   Reply   Unsubscribe", font=f_s, fill=(100, 116, 139))
+    d.line((20, 154, W - 20, 154), fill=(226, 232, 240), width=1)
+    y = 172
+    for ln in _wrap(d, row["body"], f_m, W - 48):
+        d.text((20, y), ln, font=f_m, fill=(30, 41, 59))
+        y += 24
+    img.crop((0, 0, W, max(y + 42, 320))).save(out_path)
+
+
+def generate_email_dataset(seed: int = 505) -> dict[str, Any]:
+    """Generate synthetic email fraud / phishing & legitimate emails under TrapNet_CrossPlatform/email/."""
+    OUT_ROOT.mkdir(parents=True, exist_ok=True)
+    edir = OUT_ROOT / "email"
+    (edir / "images").mkdir(parents=True, exist_ok=True)
+
+    rows = [
+        {
+            "email_id": "em_fraud_00",
+            "display_name": "Amazon Security Support",
+            "sender_email": "verify@amaz0n-security-check.xyz",
+            "subject": "URGENT: Your account is locked within 24 hours",
+            "body": "Action required immediately. Verify your identity and confirm password details at http://amaz0n-security-check.xyz/kyc to avoid suspension.",
+            "is_fraud": 1,
+            "img_file": "email_phish_00.png",
+        },
+        {
+            "email_id": "em_fraud_01",
+            "display_name": "HR Talent Onboarding",
+            "sender_email": "careers.bonus.dept99@gmail.com",
+            "subject": "Congratulations! Claim your guaranteed remote job reward",
+            "body": "You have won an instant onboarding bonus! Submit your OTP and bank details at http://bit.ly/claim-job-bonus today.",
+            "is_fraud": 1,
+            "img_file": "email_scam_01.png",
+        },
+        {
+            "email_id": "em_fraud_02",
+            "display_name": "Coinbase Wallet Alert",
+            "sender_email": "support@c0inbase-airdrop.top",
+            "subject": "Security Alert: Claim crypto airdrop & verify seed phrase",
+            "body": "Unauthorized login flagged. Confirm your wallet seed phrase at http://192.168.12.90/wallet to claim free reward.",
+            "is_fraud": 1,
+            "img_file": "email_crypto_02.png",
+        },
+        {
+            "email_id": "em_legit_03",
+            "display_name": "GitHub Actions",
+            "sender_email": "notifications@github.com",
+            "subject": "Build passed: TrapNet Docker & Pytest CI",
+            "body": "All 8 automated verification tests passed on branch main. Review the full workflow run at https://github.com/LobhasKul/TrapNet/actions.",
+            "is_fraud": 0,
+            "img_file": "email_legit_03.png",
+        },
+        {
+            "email_id": "em_legit_04",
+            "display_name": "Priya Patel",
+            "sender_email": "priya.patel@university-research.edu",
+            "subject": "Weekly ML reading group notes",
+            "body": "Hi team, I uploaded the slides from Thursday's graph neural network seminar to the shared folder. Let me know if you have feedback before Monday.",
+            "is_fraud": 0,
+            "img_file": "email_legit_04.png",
+        },
+    ]
+
+    for r in rows:
+        _render_email_screenshot(r, edir / "images" / r["img_file"])
+
+    with open(edir / "emails.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["email_id", "display_name", "sender_email", "subject", "body", "is_fraud", "image_file"])
+        for r in rows:
+            w.writerow([r["email_id"], r["display_name"], r["sender_email"], r["subject"], r["body"], r["is_fraud"], r["img_file"]])
+
+    return {"email_records": len(rows), "fraud_count": sum(r["is_fraud"] for r in rows), "images": len(rows)}

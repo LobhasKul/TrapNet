@@ -1,0 +1,6 @@
+email_id,display_name,sender_email,subject,body,is_fraud,image_file
+em_fraud_00,Amazon Security Support,verify@amaz0n-security-check.xyz,URGENT: Your account is locked within 24 hours,Action required immediately. Verify your identity and confirm password details at http://amaz0n-security-check.xyz/kyc to avoid suspension.,1,email_phish_00.png
+em_fraud_01,HR Talent Onboarding,careers.bonus.dept99@gmail.com,Congratulations! Claim your guaranteed remote job reward,You have won an instant onboarding bonus! Submit your OTP and bank details at http://bit.ly/claim-job-bonus today.,1,email_scam_01.png
+em_fraud_02,Coinbase Wallet Alert,support@c0inbase-airdrop.top,Security Alert: Claim crypto airdrop & verify seed phrase,Unauthorized login flagged. Confirm your wallet seed phrase at http://192.168.12.90/wallet to claim free reward.,1,email_crypto_02.png
+em_legit_03,GitHub Actions,notifications@github.com,Build passed: TrapNet Docker & Pytest CI,All 8 automated verification tests passed on branch main. Review the full workflow run at https://github.com/LobhasKul/TrapNet/actions.,0,email_legit_03.png
+em_legit_04,Priya Patel,priya.patel@university-research.edu,Weekly ML reading group notes,"Hi team, I uploaded the slides from Thursday's graph neural network seminar to the shared folder. Let me know if you have feedback before Monday.",0,email_legit_04.png

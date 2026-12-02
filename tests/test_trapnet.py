@@ -258,6 +258,54 @@ def test_universal_url_parsing_and_meta_decoding():
     assert "Line 1" in meta["description"] and "Line 2" in meta["description"]
 
 
+def test_email_fraud_analyzer_endpoint():
+    client = TestClient(app)
+    r_pre = client.get("/api/email-presets")
+    assert r_pre.status_code == 200
+    assert len(r_pre.json()["presets"]) >= 4
+
+    # 1) Brand spoofing phishing email
+    r_phish = client.post(
+        "/api/analyze-email",
+        data={
+            "sender_email": "security-alert@paypa1-verify.xyz",
+            "display_name": "PayPal Security",
+            "subject": "URGENT: Your account is suspended within 24 hours",
+            "body": "Action required immediately. Verify your identity at http://paypa1-verify.xyz/login",
+        },
+    )
+    assert r_phish.status_code == 200
+    d_ph = r_phish.json()
+    assert d_ph["verdict"]["safety"] == "UNSAFE"
+    assert d_ph["sender_audit"]["spoofed_brand"] == "paypal"
+    assert d_ph["urls_audited"][0]["suspicious"] is True
+
+    # 2) Legitimate notification email
+    r_legit = client.post(
+        "/api/analyze-email",
+        data={
+            "sender_email": "notifications@github.com",
+            "display_name": "GitHub",
+            "subject": "Weekly repository summary",
+            "body": "All continuous integration checks passed cleanly on main at https://github.com/LobhasKul/TrapNet",
+        },
+    )
+    assert r_legit.status_code == 200
+    assert r_legit.json()["verdict"]["safety"] == "SAFE"
+
+    # 3) Email screenshot OCR analysis
+    em_shot = ROOT / "TrapNet_CrossPlatform" / "email" / "images" / "email_phish_00.png"
+    assert em_shot.exists()
+    with open(em_shot, "rb") as f:
+        r_ocr = client.post(
+            "/api/analyze-email",
+            data={"sender_email": "", "subject": "", "body": ""},
+            files=[("files", ("email_phish_00.png", f, "image/png"))],
+        )
+    assert r_ocr.status_code == 200
+    assert r_ocr.json()["verdict"]["safety"] == "UNSAFE"
+
+
 def test_track2_ablation_and_mutation_artifacts():
     import json
     t2_path = ROOT / "results" / "track2_ablation_and_stress.json"

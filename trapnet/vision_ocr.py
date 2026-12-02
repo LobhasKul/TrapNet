@@ -489,7 +489,7 @@ def parse_screenshot(
 
     # 4) Detect specific social platforms first, or TrapNet Post + Comments
     platform = detect_social_platform(boxes, full_text, W, H)
-    if platform in ("twitter_x", "tiktok", "facebook", "youtube", "whatsapp_chat", "snapchat", "reddit", "linkedin"):
+    if platform in ("twitter_x", "tiktok", "facebook", "youtube", "whatsapp_chat", "snapchat", "reddit", "linkedin", "email"):
         return _parse_universal_social_feed(arr, boxes, raw_lines, W, H, platform)
 
     has_trapnet_counts = any(
@@ -997,6 +997,8 @@ def detect_social_platform(boxes: list[OCRBox], full_text: str, W: int, H: int) 
         return "reddit"
     if any(k in low for k in ("connections", "reposted", "impressions", "linkedin")):
         return "linkedin"
+    if any(k in low for k in ("subject:", "from:", "inbox", "unsubscribe", "gmail", "outlook")):
+        return "email"
     # Check if this matches TrapNet post comment format (mostly @handles at x < 0.25*W + short timestamps on right)
     at_left = sum(1 for b in boxes if b.x1 < W * 0.25 and b.text.startswith("@"))
     right_time = sum(1 for b in boxes if b.x1 > W * 0.78 and re.match(r"^\d+[smhdw]$", b.text.strip(), re.I))

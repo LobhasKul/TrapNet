@@ -3,6 +3,7 @@ import {
   BarChart3,
   Camera,
   Link2,
+  MailWarning,
   Network,
   ShieldCheck,
   Wand2,
@@ -12,6 +13,9 @@ import { OverviewTab } from './components/OverviewTab';
 
 const ProfileAnalyzerTab = lazy(() =>
   import('./components/ProfileAnalyzerTab').then((m) => ({ default: m.ProfileAnalyzerTab }))
+);
+const EmailAnalyzerTab = lazy(() =>
+  import('./components/EmailAnalyzerTab').then((m) => ({ default: m.EmailAnalyzerTab }))
 );
 const ScreenshotLabTab = lazy(() =>
   import('./components/ScreenshotLabTab').then((m) => ({ default: m.ScreenshotLabTab }))
@@ -29,6 +33,7 @@ const GeneratorTab = lazy(() =>
 const TABS: Array<{ id: TabId; label: string; icon: React.FC<{ className?: string }> }> = [
   { id: 'overview', label: 'Benchmark & Overview', icon: BarChart3 },
   { id: 'profile-analyzer', label: 'Profile Link Analyzer', icon: Link2 },
+  { id: 'email-analyzer', label: 'Email Fraud Analyzer', icon: MailWarning },
   { id: 'screenshot-lab', label: 'Screenshot-to-Graph Lab', icon: Camera },
   { id: 'network', label: 'Network Explorer', icon: Network },
   { id: 'forensics', label: 'Impersonators & Bridges', icon: ShieldCheck },
@@ -155,6 +160,8 @@ export function App() {
           }
         >
           {activeTab === 'profile-analyzer' && <ProfileAnalyzerTab />}
+
+          {activeTab === 'email-analyzer' && <EmailAnalyzerTab />}
 
           {activeTab === 'screenshot-lab' && (
             <ScreenshotLabTab

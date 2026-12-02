@@ -20,6 +20,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from trapnet.case_store import CaseStore
+from trapnet.email_analyzer import analyze_email, list_email_presets
 from trapnet.evaluate import evaluate_predictions
 from trapnet.pipeline import TrapNetModel
 from trapnet.profile_analyzer import analyze_profile_link
@@ -605,6 +606,41 @@ async def analyze_profile_endpoint(
         manual_posts=_opt_int(posts_count),
         manual_bio=bio,
         manual_contents=manual_contents,
+        screenshot_paths=saved_shots or None,
+    )
+
+
+@app.get("/api/email-presets", tags=["Email Fraud Analyzer"])
+def email_presets_endpoint() -> dict[str, Any]:
+    """Curated phishing, BEC scam, and legitimate email presets."""
+    return {"presets": list_email_presets()}
+
+
+@app.post("/api/analyze-email", tags=["Email Fraud Analyzer"])
+async def analyze_email_endpoint(
+    sender_email: str = Form(default=""),
+    display_name: str = Form(default=""),
+    subject: str = Form(default=""),
+    body: str = Form(default=""),
+    files: list[UploadFile] = File(default=[]),
+) -> dict[str, Any]:
+    """Analyze an email (sender, subject, body, links & optional email screenshot) for phishing & fraud."""
+    model = get_model()
+    saved_shots: list[Path] = []
+    for uf in files:
+        if not uf.filename:
+            continue
+        ext = Path(uf.filename).suffix.lower() or ".png"
+        dest = UPLOADS_DIR / f"email_{uuid.uuid4().hex[:10]}{ext}"
+        dest.write_bytes(await uf.read())
+        saved_shots.append(dest)
+
+    return analyze_email(
+        model=model,
+        sender_email=sender_email,
+        display_name=display_name,
+        subject=subject,
+        body=body,
         screenshot_paths=saved_shots or None,
     )
 

@@ -1,4 +1,41 @@
-export type TabId = 'overview' | 'profile-analyzer' | 'screenshot-lab' | 'network' | 'forensics' | 'generator';
+export type TabId = 'overview' | 'profile-analyzer' | 'email-analyzer' | 'screenshot-lab' | 'network' | 'forensics' | 'generator';
+
+export interface EmailAnalysisResult {
+  sender_email: string;
+  display_name: string;
+  subject: string;
+  verdict: {
+    safety: 'SAFE' | 'CAUTION' | 'UNSAFE' | 'UNVERIFIED';
+    quality: string;
+    threat_type: string;
+    risk_score: number;
+  };
+  sender_audit: {
+    local_part: string;
+    domain: string;
+    is_free_provider: boolean;
+    is_disposable: boolean;
+    dns_resolves: boolean;
+    spoofed_brand: string | null;
+    spoof_reason: string;
+    sender_risk: number;
+  };
+  content_signals: {
+    urgency_hits: number;
+    financial_bait_hits: number;
+    content_fraud_score: number;
+    nlp_template_score: number;
+  };
+  urls_audited: Array<{
+    url: string;
+    host: string;
+    risk_score: number;
+    flags: string[];
+    suspicious: boolean;
+  }>;
+  ocr_layouts_used: string[];
+  findings: string[];
+}
 
 export interface ProfileAnalysisResult {
   input_url: string;
