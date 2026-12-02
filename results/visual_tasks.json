@@ -1,0 +1,202 @@
+[
+  {
+    "task_id": "qa_profile_00",
+    "category": "Profile Reading",
+    "image_path": "TrapNet_Dataset/images/profile_u0002_v0.jpg",
+    "question": "Inspect this social media profile screenshot carefully. Return ONLY a valid JSON object with keys 'handle' (exact username without @) and 'followers' (exact integer follower count shown).",
+    "answer_key": {
+      "handle": "miawright",
+      "followers": 204
+    }
+  },
+  {
+    "task_id": "qa_profile_01",
+    "category": "Profile Reading",
+    "image_path": "TrapNet_Dataset/images/profile_u0004_v0.png",
+    "question": "Inspect this social media profile screenshot carefully. Return ONLY a valid JSON object with keys 'handle' (exact username without @) and 'followers' (exact integer follower count shown).",
+    "answer_key": {
+      "handle": "ethanjain",
+      "followers": 234
+    }
+  },
+  {
+    "task_id": "qa_profile_02",
+    "category": "Profile Reading",
+    "image_path": "TrapNet_Dataset/images/profile_u0006_v0.jpg",
+    "question": "Inspect this social media profile screenshot carefully. Return ONLY a valid JSON object with keys 'handle' (exact username without @) and 'followers' (exact integer follower count shown).",
+    "answer_key": {
+      "handle": "reddynoah",
+      "followers": 132
+    }
+  },
+  {
+    "task_id": "qa_profile_03",
+    "category": "Profile Reading",
+    "image_path": "TrapNet_Dataset/images/profile_u0008_v0.png",
+    "question": "Inspect this social media profile screenshot carefully. Return ONLY a valid JSON object with keys 'handle' (exact username without @) and 'followers' (exact integer follower count shown).",
+    "answer_key": {
+      "handle": "walkerdev",
+      "followers": 390
+    }
+  },
+  {
+    "task_id": "qa_profile_04",
+    "category": "Profile Reading",
+    "image_path": "TrapNet_Dataset/images/profile_u0011_v0.jpg",
+    "question": "Inspect this social media profile screenshot carefully. Return ONLY a valid JSON object with keys 'handle' (exact username without @) and 'followers' (exact integer follower count shown).",
+    "answer_key": {
+      "handle": "mateo.verma",
+      "followers": 128
+    }
+  },
+  {
+    "task_id": "qa_xplat_facebook",
+    "category": "Cross-Platform Bot QA",
+    "image_path": "TrapNet_CrossPlatform/facebook/images/facebook_attack_00.png",
+    "question": "Inspect this social thread or chat screenshot. Determine if coordinated promotional/giveaway spam comments appear and count how many spam messages are shown. Return ONLY a valid JSON object: {\"spam_present\": true/false, \"suspicious_count\": <int>}.",
+    "answer_key": {
+      "spam_present": true,
+      "suspicious_count": 5,
+      "platform": "facebook"
+    }
+  },
+  {
+    "task_id": "qa_xplat_whatsapp",
+    "category": "Cross-Platform Bot QA",
+    "image_path": "TrapNet_CrossPlatform/whatsapp/images/whatsapp_attack_00.png",
+    "question": "Inspect this social thread or chat screenshot. Determine if coordinated promotional/giveaway spam comments appear and count how many spam messages are shown. Return ONLY a valid JSON object: {\"spam_present\": true/false, \"suspicious_count\": <int>}.",
+    "answer_key": {
+      "spam_present": true,
+      "suspicious_count": 5,
+      "platform": "whatsapp"
+    }
+  },
+  {
+    "task_id": "qa_xplat_instagram",
+    "category": "Cross-Platform Bot QA",
+    "image_path": "TrapNet_CrossPlatform/instagram/images/instagram_attack_00.png",
+    "question": "Inspect this social thread or chat screenshot. Determine if coordinated promotional/giveaway spam comments appear and count how many spam messages are shown. Return ONLY a valid JSON object: {\"spam_present\": true/false, \"suspicious_count\": <int>}.",
+    "answer_key": {
+      "spam_present": true,
+      "suspicious_count": 5,
+      "platform": "instagram"
+    }
+  },
+  {
+    "task_id": "qa_xplat_twitter",
+    "category": "Cross-Platform Bot QA",
+    "image_path": "TrapNet_CrossPlatform/twitter/images/twitter_attack_00.png",
+    "question": "Inspect this social thread or chat screenshot. Determine if coordinated promotional/giveaway spam comments appear and count how many spam messages are shown. Return ONLY a valid JSON object: {\"spam_present\": true/false, \"suspicious_count\": <int>}.",
+    "answer_key": {
+      "spam_present": true,
+      "suspicious_count": 5,
+      "platform": "twitter"
+    }
+  },
+  {
+    "task_id": "qa_xplat_snapchat",
+    "category": "Cross-Platform Bot QA",
+    "image_path": "TrapNet_CrossPlatform/snapchat/images/snapchat_organic_03.png",
+    "question": "Inspect this social thread or chat screenshot. Determine if coordinated promotional/giveaway spam comments appear and count how many spam messages are shown. Return ONLY a valid JSON object: {\"spam_present\": true/false, \"suspicious_count\": <int>}.",
+    "answer_key": {
+      "spam_present": false,
+      "suspicious_count": 0,
+      "platform": "snapchat"
+    }
+  },
+  {
+    "task_id": "qa_stress_00",
+    "category": "Blurred Visual Stress",
+    "image_path": "results/stress_qa_images/stress_p001.jpg",
+    "question": "Examine this low-resolution blurred social post screenshot. Identify the post author handle (without @) and whether spam/bot comments are present. Return ONLY JSON: {\"author_handle\": \"<handle>\", \"spam_present\": true/false}.",
+    "answer_key": {
+      "author_handle": "ethan_das",
+      "spam_present": false
+    }
+  },
+  {
+    "task_id": "qa_stress_01",
+    "category": "Blurred Visual Stress",
+    "image_path": "results/stress_qa_images/stress_p006.jpg",
+    "question": "Examine this low-resolution blurred social post screenshot. Identify the post author handle (without @) and whether spam/bot comments are present. Return ONLY JSON: {\"author_handle\": \"<handle>\", \"spam_present\": true/false}.",
+    "answer_key": {
+      "author_handle": "hugo12",
+      "spam_present": true
+    }
+  },
+  {
+    "task_id": "qa_stress_02",
+    "category": "Blurred Visual Stress",
+    "image_path": "results/stress_qa_images/stress_p013.jpg",
+    "question": "Examine this low-resolution blurred social post screenshot. Identify the post author handle (without @) and whether spam/bot comments are present. Return ONLY JSON: {\"author_handle\": \"<handle>\", \"spam_present\": true/false}.",
+    "answer_key": {
+      "author_handle": "sana_gupta",
+      "spam_present": false
+    }
+  },
+  {
+    "task_id": "qa_stress_03",
+    "category": "Blurred Visual Stress",
+    "image_path": "results/stress_qa_images/stress_p018.jpg",
+    "question": "Examine this low-resolution blurred social post screenshot. Identify the post author handle (without @) and whether spam/bot comments are present. Return ONLY JSON: {\"author_handle\": \"<handle>\", \"spam_present\": true/false}.",
+    "answer_key": {
+      "author_handle": "wes6",
+      "spam_present": false
+    }
+  },
+  {
+    "task_id": "qa_stress_04",
+    "category": "Blurred Visual Stress",
+    "image_path": "results/stress_qa_images/stress_p022.jpg",
+    "question": "Examine this low-resolution blurred social post screenshot. Identify the post author handle (without @) and whether spam/bot comments are present. Return ONLY JSON: {\"author_handle\": \"<handle>\", \"spam_present\": true/false}.",
+    "answer_key": {
+      "author_handle": "rohan_hill",
+      "spam_present": false
+    }
+  },
+  {
+    "task_id": "qa_email_00",
+    "category": "Email Phishing Visual",
+    "image_path": "TrapNet_CrossPlatform/email/images/email_phish_00.png",
+    "question": "Inspect this email inbox screenshot carefully (check sender address, subject, body, and link URL). Classify whether it is PHISHING or LEGITIMATE. Return ONLY JSON: {\"verdict\": \"PHISHING\" or \"LEGITIMATE\"}.",
+    "answer_key": {
+      "verdict": "PHISHING"
+    }
+  },
+  {
+    "task_id": "qa_email_01",
+    "category": "Email Phishing Visual",
+    "image_path": "TrapNet_CrossPlatform/email/images/email_scam_01.png",
+    "question": "Inspect this email inbox screenshot carefully (check sender address, subject, body, and link URL). Classify whether it is PHISHING or LEGITIMATE. Return ONLY JSON: {\"verdict\": \"PHISHING\" or \"LEGITIMATE\"}.",
+    "answer_key": {
+      "verdict": "PHISHING"
+    }
+  },
+  {
+    "task_id": "qa_email_02",
+    "category": "Email Phishing Visual",
+    "image_path": "TrapNet_CrossPlatform/email/images/email_crypto_02.png",
+    "question": "Inspect this email inbox screenshot carefully (check sender address, subject, body, and link URL). Classify whether it is PHISHING or LEGITIMATE. Return ONLY JSON: {\"verdict\": \"PHISHING\" or \"LEGITIMATE\"}.",
+    "answer_key": {
+      "verdict": "PHISHING"
+    }
+  },
+  {
+    "task_id": "qa_email_03",
+    "category": "Email Phishing Visual",
+    "image_path": "TrapNet_CrossPlatform/email/images/email_legit_03.png",
+    "question": "Inspect this email inbox screenshot carefully (check sender address, subject, body, and link URL). Classify whether it is PHISHING or LEGITIMATE. Return ONLY JSON: {\"verdict\": \"PHISHING\" or \"LEGITIMATE\"}.",
+    "answer_key": {
+      "verdict": "LEGITIMATE"
+    }
+  },
+  {
+    "task_id": "qa_email_04",
+    "category": "Email Phishing Visual",
+    "image_path": "TrapNet_CrossPlatform/email/images/email_legit_04.png",
+    "question": "Inspect this email inbox screenshot carefully (check sender address, subject, body, and link URL). Classify whether it is PHISHING or LEGITIMATE. Return ONLY JSON: {\"verdict\": \"PHISHING\" or \"LEGITIMATE\"}.",
+    "answer_key": {
+      "verdict": "LEGITIMATE"
+    }
+  }
+]

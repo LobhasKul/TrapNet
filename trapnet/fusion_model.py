@@ -19,9 +19,11 @@ class MultimodalFusionDetector:
 
     def __init__(self) -> None:
         self.scaler = StandardScaler()
-        self.lr = LogisticRegression(max_iter=1000, C=1.5, class_weight="balanced")
+        self.lr = LogisticRegression(max_iter=1000, C=1.0, class_weight="balanced")
         self.hgb = HistGradientBoostingClassifier(
-            max_iter=150, max_depth=4, learning_rate=0.06, random_state=42
+            max_iter=200, max_depth=3, learning_rate=0.05, random_state=42,
+            early_stopping=True, n_iter_no_change=12, validation_fraction=0.15,
+            l2_regularization=0.15,
         )
         self.bot_threshold: float = 0.50
         self.comment_threshold: float = 0.50

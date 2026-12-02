@@ -51,6 +51,13 @@ Social media manipulation (coordinated bot rings, sockpuppet comment farms, impe
 - **Moderate (`0.8x scale, blur 0.9, JPEG Q60`)**: OCR Recall drops to **`39.44%`** · Text Sim `62.20%` · Avatar CNN Cosine **`99.50%`**
 - **Severe (`0.6x scale, blur 1.6, JPEG Q35`)**: OCR Recall drops to **`0.0%`** · Avatar CNN Cosine stays **`97.82%`**
 
+#### Visual QA Task Factory (`20` Tasks — TrapNet vs. Frontier VLM `gemini-3.5-flash-lite`)
+- **Profile Reading (`5` tasks)**: TrapNet `80.0%` vs Gemini **`100.0%`** (Gemini avoids single-character OCR typos like `miawrlght`).
+- **Cross-Platform Bot QA (`5` tasks)**: TrapNet `80.0%` vs Gemini **`100.0%`**.
+- **Email Phishing Visual (`5` tasks)**: TrapNet `80.0%` vs Gemini **`100.0%`**.
+- **Blurred Visual Stress (`5` tasks, `0.6x + Blur 1.5 + Q35`)**: TrapNet `0.0%` vs Gemini **`20.0%`** — demonstrating that extreme blur/downscaling breaks *both* classical OCR and frontier multimodal VLMs (`nathan_das` hallucination vs `ethan_das`).
+- **Overall (`20` Visual QA Tasks)**: TrapNet **`60.0%`** (100% offline/CPU) vs Gemini 3.5 Flash-Lite **`80.0%`**.
+
 #### Cross-Platform Screenshot-Only F1 (`results/cross_platform_benchmark.json`)
 - Facebook: `71.4%` (`16/29` extracted) · WhatsApp: `76.9%` (`29/29`) · Instagram: `83.3%` (`29/29`) · Twitter/X: `83.3%` (`29/29`) · Snapchat: `73.2%` (`33/29`).
 

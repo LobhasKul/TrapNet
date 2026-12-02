@@ -118,12 +118,16 @@ class NLPEngine:
     def __init__(self, use_sbert: bool = True) -> None:
         self.use_sbert = use_sbert
         self._sbert: Any = None
-        self.word_tfidf = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=1200, sublinear_tf=True)
-        self.char_tfidf = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=2, max_features=1500, sublinear_tf=True)
-        self.svd = TruncatedSVD(n_components=48, random_state=42)
+        self.word_tfidf = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=800, sublinear_tf=True)
+        self.char_tfidf = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=2, max_features=1000, sublinear_tf=True)
+        self.svd = TruncatedSVD(n_components=40, random_state=42)
         self.scaler = StandardScaler()
         self.lr = LogisticRegression(max_iter=1000, C=2.0, class_weight="balanced")
-        self.hgb = HistGradientBoostingClassifier(max_iter=180, max_depth=5, learning_rate=0.06, random_state=42)
+        self.hgb = HistGradientBoostingClassifier(
+            max_iter=200, max_depth=4, learning_rate=0.05, random_state=42,
+            early_stopping=True, n_iter_no_change=15, validation_fraction=0.15,
+            l2_regularization=0.1,
+        )
         self.fitted = False
 
     def _get_sbert(self):
@@ -303,5 +307,5 @@ class NLPEngine:
         p_lr = self.lr.predict_proba(X_scaled)[:, 1]
         p_hgb = self.hgb.predict_proba(X)[:, 1]
         scores = 0.45 * p_lr + 0.55 * p_hgb
-        sim_feats = X[:, 48:54]
+        sim_feats = X[:, 40:46]
         return {"scores": scores.astype(np.float32), "embs": embs, "sim_feats": sim_feats, "sim_mat": sim_mat}

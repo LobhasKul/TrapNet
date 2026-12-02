@@ -35,8 +35,8 @@ class CoordinationGNN(nn.Module):
 
     def __init__(self, in_dim: int, hidden_dim: int = 64, emb_dim: int = 32) -> None:
         super().__init__()
-        self.conv1 = GraphSAGELayer(in_dim, hidden_dim, dropout=0.2)
-        self.conv2 = GraphSAGELayer(hidden_dim, emb_dim, dropout=0.15)
+        self.conv1 = GraphSAGELayer(in_dim, hidden_dim, dropout=0.25)
+        self.conv2 = GraphSAGELayer(hidden_dim, emb_dim, dropout=0.20)
         self.head = nn.Sequential(
             nn.Linear(emb_dim + in_dim, 32),
             nn.ReLU(),
@@ -336,11 +336,12 @@ def train_gnn(
     pos_weight = torch.tensor([max(1.0, neg / max(1.0, pos))], dtype=torch.float32)
 
     model = CoordinationGNN(in_dim=node_features.shape[1], hidden_dim=64, emb_dim=32)
-    opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=2e-4)
+    opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=3e-4)
     crit = nn.BCEWithLogitsLoss(pos_weight=pos_weight)
 
     best_state = None
     best_val_loss = float("inf")
+    patience_count = 0
     for _ in range(epochs):
         model.train()
         logits, _ = model(X_t, adj_t)
@@ -357,6 +358,11 @@ def train_gnn(
                 if v_loss < best_val_loss:
                     best_val_loss = v_loss
                     best_state = {k: v.clone() for k, v in model.state_dict().items()}
+                    patience_count = 0
+                else:
+                    patience_count += 1
+            if patience_count >= 20:
+                break
 
     if best_state is not None:
         model.load_state_dict(best_state)

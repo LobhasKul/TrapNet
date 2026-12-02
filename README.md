@@ -20,14 +20,14 @@ TrapNet turns social media screenshots into structured forensic evidence by fusi
 ## Project Structure
 
 - `TrapNet_Dataset/` — Synthetic social media world (profiles, comments, posts, edges, events, avatars, augmented screenshots, `annotations.json`, `ground_truth.json`, and `generate.py`).
-- `TrapNet_CrossPlatform/` — Synthetic multi-platform benchmarks and profile datasets across Facebook, WhatsApp, Instagram, Twitter/X, Snapchat, LinkedIn, and GitHub (`generate_cross_platform_datasets.py`).
+- `TrapNet_CrossPlatform/` — Synthetic multi-platform benchmarks and datasets across Facebook, WhatsApp, Instagram, Twitter/X, Snapchat, LinkedIn, GitHub, and Email Phishing (`generate_cross_platform_datasets.py`).
 - `sample_screenshots/` — Real-world mobile notification screenshots for live Screenshot-to-Graph testing.
-- `trapnet/` — Core Python ML/DL/OCR/Graph/OSINT package (including `profile_analyzer.py` for live Instagram, Threads, YouTube, GitHub, Bluesky, Mastodon, and login-gated screenshot/manual analysis).
+- `trapnet/` — Core Python ML/DL/OCR/Graph/OSINT/Email package (`profile_analyzer.py`, `email_analyzer.py`, `vision_ocr.py`, `nlp_engine.py`, `graph_engine.py`).
 - `frontend/` — React 19 + TypeScript + Tailwind CSS v4 web application (compiled to `frontend/dist/`).
 - `models/` — Trained model weights (`avatar_cnn.pt`, `coordination_gnn.pt`, `trapnet_bundle.pkl`).
-- `results/` — Exported evaluation reports, predictions, provenance cards, Track 2 ablation/stress tests, and charts.
-- `docs/` — Track 2 Technical Report & Validation Evidence (`.md`, `.docx`, and `.pptx`).
-- `tests/` — Automated `pytest` test suite (`8` integration tests).
+- `results/` — Exported evaluation reports, Visual QA tasks (`visual_tasks.json`), Frontier Gemini VLM benchmark (`vlm_evaluation_report.json`), ablation/stress tests, and charts.
+- `docs/` — Technical Report, Validation Evidence (`.md`, `.docx`, `.pptx`), and Gemini-narrated walkthrough video (`TrapNet_Walkthrough_Demo.mp4`).
+- `tests/` — Automated `pytest` test suite (`10` integration tests).
 
 ## Quickstart
 
@@ -35,6 +35,7 @@ TrapNet turns social media screenshots into structured forensic evidence by fusi
    ```powershell
    .\.venv\Scripts\python.exe train_and_evaluate.py
    .\.venv\Scripts\python.exe run_track2_evaluation.py
+   .\.venv\Scripts\python.exe run_visual_qa_benchmark.py
    ```
 2. Build the React + TypeScript frontend:
    ```powershell

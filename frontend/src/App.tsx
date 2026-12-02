@@ -7,11 +7,13 @@ import {
   MailWarning,
   Network,
   ShieldCheck,
+  TrendingUp,
   Wand2,
 } from 'lucide-react';
 import type { NetworkResponse, OverviewResponse, SampleItem, TabId } from './types';
 import { OverviewTab } from './components/OverviewTab';
 import { DatasetsTab } from './components/DatasetsTab';
+import { AccuracyTab } from './components/AccuracyTab';
 import trapnetLogo from './assets/trapnet-logo.png';
 
 const ProfileAnalyzerTab = lazy(() =>
@@ -34,14 +36,15 @@ const GeneratorTab = lazy(() =>
 );
 
 const TABS: Array<{ id: TabId; label: string; icon: React.FC<{ className?: string }> }> = [
-  { id: 'overview', label: 'Benchmark & Overview', icon: BarChart3 },
-  { id: 'datasets', label: 'Datasets', icon: Database },
-  { id: 'profile-analyzer', label: 'Profile Analyzer', icon: Link2 },
-  { id: 'email-analyzer', label: 'Email Fraud', icon: MailWarning },
-  { id: 'screenshot-lab', label: 'Screenshot Lab', icon: Camera },
-  { id: 'network', label: 'Network Explorer', icon: Network },
-  { id: 'forensics', label: 'Forensics', icon: ShieldCheck },
-  { id: 'generator', label: 'Generator', icon: Wand2 },
+  { id: 'overview',          label: 'Overview',         icon: BarChart3 },
+  { id: 'accuracy',          label: 'Accuracy',         icon: TrendingUp },
+  { id: 'datasets',          label: 'Datasets',         icon: Database },
+  { id: 'profile-analyzer',  label: 'Profile Analyzer', icon: Link2 },
+  { id: 'email-analyzer',    label: 'Email Fraud',      icon: MailWarning },
+  { id: 'screenshot-lab',    label: 'Screenshot Lab',   icon: Camera },
+  { id: 'network',           label: 'Network',          icon: Network },
+  { id: 'forensics',         label: 'Forensics',        icon: ShieldCheck },
+  { id: 'generator',         label: 'Generator',        icon: Wand2 },
 ];
 
 export function App() {
@@ -167,6 +170,8 @@ export function App() {
           }
         >
           {activeTab === 'datasets' && <DatasetsTab />}
+
+          {activeTab === 'accuracy' && <AccuracyTab />}
 
           {activeTab === 'profile-analyzer' && <ProfileAnalyzerTab />}
 

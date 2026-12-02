@@ -8,7 +8,14 @@
 - `test_fastapi_and_case_store_endpoints`: Verifies `/api/health`, `/api/overview`, `/api/export-benchmark`, `/api/network` (`306` nodes), and SQLite `/api/cases` CRUD.
 - `test_profile_link_analyzer_endpoint`: Verifies `/api/profile-presets` and `/api/analyze-profile` across TrapNet (`@zoenair` -> `SAFE / REAL PERSON`), LinkedIn Pro & Scam Bot, GitHub Airdrop Bot, and spam-augmented external profiles (`UNSAFE / BAD`).
 - `test_universal_url_parsing_and_meta_decoding`: Verifies URL normalization across Instagram, Threads, Bluesky, Mastodon, YouTube, and LinkedIn plus multiline HTML-entity OpenGraph decoding.
-- `test_track2_ablation_and_mutation_artifacts`: Verifies `results/track2_ablation_and_stress.json` ablation hierarchy, 3 degradation tiers, and `mutation_caught: true` (`8 passed` in `pytest -v`).
+- `test_email_fraud_analyzer_endpoint`: Verifies `/api/email-presets`, `/api/analyze-email` brand spoofing (`PayPal` phish -> `UNSAFE`), legitimate sender (`SAFE`), and email screenshot OCR detection.
+- `test_visual_qa_tasks_and_vlm_report`: Verifies `results/visual_tasks.json` (`20` tasks with ground-truth keys) and `results/vlm_evaluation_report.json` (`Gemini 3.5 Flash-Lite` `80.0%` vs `TrapNet` `60.0%`).
+- `test_track2_ablation_and_mutation_artifacts`: Verifies `results/track2_ablation_and_stress.json` ablation hierarchy, 3 degradation tiers, and `mutation_caught: true` (`10 passed` in `pytest -v`).
+
+## 2. Visual QA & Frontier VLM Evaluation (`results/vlm_evaluation_report.json`)
+- **20 Programmatic Visual QA Tasks**: `5` Profile Reading, `5` Cross-Platform Bot QA, `5` Blurred Visual Stress (`0.6x` + Blur `1.5` + `Q35`), and `5` Email Phishing Visual tasks.
+- **Gemini 3.5 Flash-Lite (`v1beta` Interactions API)**: **`80.0%` overall accuracy** (`100%` Profile, `100%` Cross-Platform, `100%` Email, **`20%`** Blurred Visual Stress at `2,118 ms` avg).
+- **TrapNet Offline Pipeline**: **`60.0%` overall accuracy** (`80%` Profile, `80%` Cross-Platform, `80%` Email, **`0%`** Blurred Visual Stress at `4,660 ms` avg, zero API cost).
 
 ### Live External Profile Link Verification (Observed)
 - `https://www.instagram.com/virat.kohli/`: HTTP 200 live OpenGraph fetch (`270,000,000` followers, `280` following, `1,058` posts, cached avatar) -> `SAFE · GOOD · REAL PERSON` (`0.0%` risk).

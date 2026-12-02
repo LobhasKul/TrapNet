@@ -306,6 +306,18 @@ def test_email_fraud_analyzer_endpoint():
     assert r_ocr.json()["verdict"]["safety"] == "UNSAFE"
 
 
+def test_visual_qa_tasks_and_vlm_report():
+    import json
+    vt_path = ROOT / "results" / "visual_tasks.json"
+    vlm_path = ROOT / "results" / "vlm_evaluation_report.json"
+    assert vt_path.exists() and vlm_path.exists()
+    tasks = json.loads(vt_path.read_text(encoding="utf-8"))
+    rep = json.loads(vlm_path.read_text(encoding="utf-8"))
+    assert len(tasks) == 20
+    assert rep["total_visual_qa_tasks"] == 20
+    assert rep["overall"]["gemini_accuracy"] >= rep["overall"]["trapnet_accuracy"]
+
+
 def test_track2_ablation_and_mutation_artifacts():
     import json
     t2_path = ROOT / "results" / "track2_ablation_and_stress.json"

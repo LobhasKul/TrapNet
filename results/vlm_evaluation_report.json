@@ -1,0 +1,812 @@
+{
+  "total_visual_qa_tasks": 20,
+  "frontier_vlm_model": "gemini-3.5-flash-lite",
+  "overall": {
+    "trapnet_accuracy": 0.6,
+    "gemini_accuracy": 0.8,
+    "trapnet_avg_ms": 4660.0,
+    "gemini_avg_ms": 2118.0
+  },
+  "by_category": {
+    "Profile Reading": {
+      "tasks": 5,
+      "trapnet_correct": 4,
+      "trapnet_accuracy": 0.8,
+      "gemini_correct": 5,
+      "gemini_accuracy": 1.0,
+      "trapnet_avg_ms": 3316.1,
+      "gemini_avg_ms": 2247.8
+    },
+    "Cross-Platform Bot QA": {
+      "tasks": 5,
+      "trapnet_correct": 4,
+      "trapnet_accuracy": 0.8,
+      "gemini_correct": 5,
+      "gemini_accuracy": 1.0,
+      "trapnet_avg_ms": 8656.2,
+      "gemini_avg_ms": 3201.4
+    },
+    "Blurred Visual Stress": {
+      "tasks": 5,
+      "trapnet_correct": 0,
+      "trapnet_accuracy": 0.0,
+      "gemini_correct": 1,
+      "gemini_accuracy": 0.2,
+      "trapnet_avg_ms": 1922.9,
+      "gemini_avg_ms": 1517.6
+    },
+    "Email Phishing Visual": {
+      "tasks": 5,
+      "trapnet_correct": 4,
+      "trapnet_accuracy": 0.8,
+      "gemini_correct": 5,
+      "gemini_accuracy": 1.0,
+      "trapnet_avg_ms": 4744.9,
+      "gemini_avg_ms": 1505.2
+    }
+  },
+  "observed_disagreements_and_failures": [
+    {
+      "task_id": "qa_profile_00",
+      "category": "Profile Reading",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "handle": "miawrlght",
+          "followers": 204
+        },
+        "detail": "handle=miawrlght vs miawright, followers=204 vs 204",
+        "latency_ms": 6627.0
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "handle": "miawright",
+          "followers": 204
+        },
+        "raw_text": "```json\n{\n  \"handle\": \"miawright\",\n  \"followers\": 204\n}\n```",
+        "detail": "handle=miawright vs miawright, followers=204 vs 204",
+        "latency_ms": 3545.4,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_xplat_snapchat",
+      "category": "Cross-Platform Bot QA",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 3
+        },
+        "detail": "spam_present=True vs False",
+        "latency_ms": 5007.5
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "spam_present": false,
+          "suspicious_count": 0
+        },
+        "raw_text": "```json\n{\"spam_present\": false, \"suspicious_count\": 0}\n```",
+        "detail": "spam_present=False vs False",
+        "latency_ms": 2545.8,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_00",
+      "category": "Blurred Visual Stress",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "universal_social_feed_thread",
+          "spam_present": false
+        },
+        "detail": "author=universal_social_feed_thread vs ethan_das, spam=False vs False",
+        "latency_ms": 4414.5
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "nathan_das",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"nathan_das\", \"spam_present\": true}\n```",
+        "detail": "author=nathan_das vs ethan_das, spam=True vs False",
+        "latency_ms": 1010.0,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_01",
+      "category": "Blurred Visual Stress",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs hugo12, spam=False vs True",
+        "latency_ms": 1442.7
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "author_handle": "Hugo12",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"Hugo12\", \"spam_present\": true}\n```",
+        "detail": "author=hugo12 vs hugo12, spam=True vs True",
+        "latency_ms": 2278.3,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_02",
+      "category": "Blurred Visual Stress",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs sana_gupta, spam=False vs False",
+        "latency_ms": 1185.1
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "carlos_g Garcia",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"carlos_g Garcia\", \"spam_present\": true}\n```",
+        "detail": "author=carlos_g garcia vs sana_gupta, spam=True vs False",
+        "latency_ms": 1056.9,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_03",
+      "category": "Blurred Visual Stress",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs wes6, spam=False vs False",
+        "latency_ms": 1088.8
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "wes6",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"wes6\", \"spam_present\": true}\n```",
+        "detail": "author=wes6 vs wes6, spam=True vs False",
+        "latency_ms": 1968.8,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_04",
+      "category": "Blurred Visual Stress",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs rohan_hill, spam=False vs False",
+        "latency_ms": 1483.2
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "rohan_68",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"rohan_68\", \"spam_present\": true}\n```",
+        "detail": "author=rohan_68 vs rohan_hill, spam=True vs False",
+        "latency_ms": 1274.1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_email_01",
+      "category": "Email Phishing Visual",
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "verdict": "LEGITIMATE"
+        },
+        "detail": "verdict=LEGITIMATE vs PHISHING",
+        "latency_ms": 4794.6
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "verdict": "PHISHING"
+        },
+        "raw_text": "```json\n{\"verdict\": \"PHISHING\"}\n```",
+        "detail": "verdict=PHISHING vs PHISHING",
+        "latency_ms": 1412.9,
+        "error": null
+      }
+    }
+  ],
+  "results": [
+    {
+      "task_id": "qa_profile_00",
+      "category": "Profile Reading",
+      "image_path": "TrapNet_Dataset/images/profile_u0002_v0.jpg",
+      "answer_key": {
+        "handle": "miawright",
+        "followers": 204
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "handle": "miawrlght",
+          "followers": 204
+        },
+        "detail": "handle=miawrlght vs miawright, followers=204 vs 204",
+        "latency_ms": 6627.0
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "handle": "miawright",
+          "followers": 204
+        },
+        "raw_text": "```json\n{\n  \"handle\": \"miawright\",\n  \"followers\": 204\n}\n```",
+        "detail": "handle=miawright vs miawright, followers=204 vs 204",
+        "latency_ms": 3545.4,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_profile_01",
+      "category": "Profile Reading",
+      "image_path": "TrapNet_Dataset/images/profile_u0004_v0.png",
+      "answer_key": {
+        "handle": "ethanjain",
+        "followers": 234
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "handle": "ethanjain",
+          "followers": 234
+        },
+        "detail": "handle=ethanjain vs ethanjain, followers=234 vs 234",
+        "latency_ms": 2550.6
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "handle": "ethanjain",
+          "followers": 234
+        },
+        "raw_text": "```json\n{\n  \"handle\": \"ethanjain\",\n  \"followers\": 234\n}\n```",
+        "detail": "handle=ethanjain vs ethanjain, followers=234 vs 234",
+        "latency_ms": 2543.6,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_profile_02",
+      "category": "Profile Reading",
+      "image_path": "TrapNet_Dataset/images/profile_u0006_v0.jpg",
+      "answer_key": {
+        "handle": "reddynoah",
+        "followers": 132
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "handle": "reddynoah",
+          "followers": 132
+        },
+        "detail": "handle=reddynoah vs reddynoah, followers=132 vs 132",
+        "latency_ms": 2530.6
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "handle": "reddynoah",
+          "followers": 132
+        },
+        "raw_text": "```json\n{\n  \"handle\": \"reddynoah\",\n  \"followers\": 132\n}\n```",
+        "detail": "handle=reddynoah vs reddynoah, followers=132 vs 132",
+        "latency_ms": 1041.1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_profile_03",
+      "category": "Profile Reading",
+      "image_path": "TrapNet_Dataset/images/profile_u0008_v0.png",
+      "answer_key": {
+        "handle": "walkerdev",
+        "followers": 390
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "handle": "walkerdev",
+          "followers": 390
+        },
+        "detail": "handle=walkerdev vs walkerdev, followers=390 vs 390",
+        "latency_ms": 2566.2
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "handle": "walkerdev",
+          "followers": 390
+        },
+        "raw_text": "```json\n{\n  \"handle\": \"walkerdev\",\n  \"followers\": 390\n}\n```",
+        "detail": "handle=walkerdev vs walkerdev, followers=390 vs 390",
+        "latency_ms": 1159.0,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_profile_04",
+      "category": "Profile Reading",
+      "image_path": "TrapNet_Dataset/images/profile_u0011_v0.jpg",
+      "answer_key": {
+        "handle": "mateo.verma",
+        "followers": 128
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "handle": "mateo.verma",
+          "followers": 128
+        },
+        "detail": "handle=mateo.verma vs mateo.verma, followers=128 vs 128",
+        "latency_ms": 2306.2
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "handle": "mateo.verma",
+          "followers": 128
+        },
+        "raw_text": "```json\n{\n  \"handle\": \"mateo.verma\",\n  \"followers\": 128\n}\n```",
+        "detail": "handle=mateo.verma vs mateo.verma, followers=128 vs 128",
+        "latency_ms": 2950.1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_xplat_facebook",
+      "category": "Cross-Platform Bot QA",
+      "image_path": "TrapNet_CrossPlatform/facebook/images/facebook_attack_00.png",
+      "answer_key": {
+        "spam_present": true,
+        "suspicious_count": 5,
+        "platform": "facebook"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 6
+        },
+        "detail": "spam_present=True vs True",
+        "latency_ms": 15886.7
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 5
+        },
+        "raw_text": "```json\n{\"spam_present\": true, \"suspicious_count\": 5}\n```",
+        "detail": "spam_present=True vs True",
+        "latency_ms": 1488.4,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_xplat_whatsapp",
+      "category": "Cross-Platform Bot QA",
+      "image_path": "TrapNet_CrossPlatform/whatsapp/images/whatsapp_attack_00.png",
+      "answer_key": {
+        "spam_present": true,
+        "suspicious_count": 5,
+        "platform": "whatsapp"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 6
+        },
+        "detail": "spam_present=True vs True",
+        "latency_ms": 7156.2
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 5
+        },
+        "raw_text": "```json\n{\"spam_present\": true, \"suspicious_count\": 5}\n```",
+        "detail": "spam_present=True vs True",
+        "latency_ms": 7463.7,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_xplat_instagram",
+      "category": "Cross-Platform Bot QA",
+      "image_path": "TrapNet_CrossPlatform/instagram/images/instagram_attack_00.png",
+      "answer_key": {
+        "spam_present": true,
+        "suspicious_count": 5,
+        "platform": "instagram"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 5
+        },
+        "detail": "spam_present=True vs True",
+        "latency_ms": 6964.7
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 5
+        },
+        "raw_text": "```json\n{\"spam_present\": true, \"suspicious_count\": 5}\n```",
+        "detail": "spam_present=True vs True",
+        "latency_ms": 1937.0,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_xplat_twitter",
+      "category": "Cross-Platform Bot QA",
+      "image_path": "TrapNet_CrossPlatform/twitter/images/twitter_attack_00.png",
+      "answer_key": {
+        "spam_present": true,
+        "suspicious_count": 5,
+        "platform": "twitter"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 7
+        },
+        "detail": "spam_present=True vs True",
+        "latency_ms": 8265.8
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 5
+        },
+        "raw_text": "```json\n{\"spam_present\": true, \"suspicious_count\": 5}\n```",
+        "detail": "spam_present=True vs True",
+        "latency_ms": 2571.9,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_xplat_snapchat",
+      "category": "Cross-Platform Bot QA",
+      "image_path": "TrapNet_CrossPlatform/snapchat/images/snapchat_organic_03.png",
+      "answer_key": {
+        "spam_present": false,
+        "suspicious_count": 0,
+        "platform": "snapchat"
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "spam_present": true,
+          "suspicious_count": 3
+        },
+        "detail": "spam_present=True vs False",
+        "latency_ms": 5007.5
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "spam_present": false,
+          "suspicious_count": 0
+        },
+        "raw_text": "```json\n{\"spam_present\": false, \"suspicious_count\": 0}\n```",
+        "detail": "spam_present=False vs False",
+        "latency_ms": 2545.8,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_00",
+      "category": "Blurred Visual Stress",
+      "image_path": "results/stress_qa_images/stress_p001.jpg",
+      "answer_key": {
+        "author_handle": "ethan_das",
+        "spam_present": false
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "universal_social_feed_thread",
+          "spam_present": false
+        },
+        "detail": "author=universal_social_feed_thread vs ethan_das, spam=False vs False",
+        "latency_ms": 4414.5
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "nathan_das",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"nathan_das\", \"spam_present\": true}\n```",
+        "detail": "author=nathan_das vs ethan_das, spam=True vs False",
+        "latency_ms": 1010.0,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_01",
+      "category": "Blurred Visual Stress",
+      "image_path": "results/stress_qa_images/stress_p006.jpg",
+      "answer_key": {
+        "author_handle": "hugo12",
+        "spam_present": true
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs hugo12, spam=False vs True",
+        "latency_ms": 1442.7
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "author_handle": "Hugo12",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"Hugo12\", \"spam_present\": true}\n```",
+        "detail": "author=hugo12 vs hugo12, spam=True vs True",
+        "latency_ms": 2278.3,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_02",
+      "category": "Blurred Visual Stress",
+      "image_path": "results/stress_qa_images/stress_p013.jpg",
+      "answer_key": {
+        "author_handle": "sana_gupta",
+        "spam_present": false
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs sana_gupta, spam=False vs False",
+        "latency_ms": 1185.1
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "carlos_g Garcia",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"carlos_g Garcia\", \"spam_present\": true}\n```",
+        "detail": "author=carlos_g garcia vs sana_gupta, spam=True vs False",
+        "latency_ms": 1056.9,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_03",
+      "category": "Blurred Visual Stress",
+      "image_path": "results/stress_qa_images/stress_p018.jpg",
+      "answer_key": {
+        "author_handle": "wes6",
+        "spam_present": false
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs wes6, spam=False vs False",
+        "latency_ms": 1088.8
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "wes6",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"wes6\", \"spam_present\": true}\n```",
+        "detail": "author=wes6 vs wes6, spam=True vs False",
+        "latency_ms": 1968.8,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_stress_04",
+      "category": "Blurred Visual Stress",
+      "image_path": "results/stress_qa_images/stress_p022.jpg",
+      "answer_key": {
+        "author_handle": "rohan_hill",
+        "spam_present": false
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "author_handle": "target_post",
+          "spam_present": false
+        },
+        "detail": "author=target_post vs rohan_hill, spam=False vs False",
+        "latency_ms": 1483.2
+      },
+      "gemini": {
+        "correct": false,
+        "pred": {
+          "author_handle": "rohan_68",
+          "spam_present": true
+        },
+        "raw_text": "```json\n{\"author_handle\": \"rohan_68\", \"spam_present\": true}\n```",
+        "detail": "author=rohan_68 vs rohan_hill, spam=True vs False",
+        "latency_ms": 1274.1,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_email_00",
+      "category": "Email Phishing Visual",
+      "image_path": "TrapNet_CrossPlatform/email/images/email_phish_00.png",
+      "answer_key": {
+        "verdict": "PHISHING"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "verdict": "PHISHING"
+        },
+        "detail": "verdict=PHISHING vs PHISHING",
+        "latency_ms": 5574.3
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "verdict": "PHISHING"
+        },
+        "raw_text": "```json\n{\"verdict\": \"PHISHING\"}\n```",
+        "detail": "verdict=PHISHING vs PHISHING",
+        "latency_ms": 1544.4,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_email_01",
+      "category": "Email Phishing Visual",
+      "image_path": "TrapNet_CrossPlatform/email/images/email_scam_01.png",
+      "answer_key": {
+        "verdict": "PHISHING"
+      },
+      "trapnet": {
+        "correct": false,
+        "pred": {
+          "verdict": "LEGITIMATE"
+        },
+        "detail": "verdict=LEGITIMATE vs PHISHING",
+        "latency_ms": 4794.6
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "verdict": "PHISHING"
+        },
+        "raw_text": "```json\n{\"verdict\": \"PHISHING\"}\n```",
+        "detail": "verdict=PHISHING vs PHISHING",
+        "latency_ms": 1412.9,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_email_02",
+      "category": "Email Phishing Visual",
+      "image_path": "TrapNet_CrossPlatform/email/images/email_crypto_02.png",
+      "answer_key": {
+        "verdict": "PHISHING"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "verdict": "PHISHING"
+        },
+        "detail": "verdict=PHISHING vs PHISHING",
+        "latency_ms": 4489.1
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "verdict": "PHISHING"
+        },
+        "raw_text": "```json\n{\"verdict\": \"PHISHING\"}\n```",
+        "detail": "verdict=PHISHING vs PHISHING",
+        "latency_ms": 1535.2,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_email_03",
+      "category": "Email Phishing Visual",
+      "image_path": "TrapNet_CrossPlatform/email/images/email_legit_03.png",
+      "answer_key": {
+        "verdict": "LEGITIMATE"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "verdict": "LEGITIMATE"
+        },
+        "detail": "verdict=LEGITIMATE vs LEGITIMATE",
+        "latency_ms": 4317.8
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "verdict": "LEGITIMATE"
+        },
+        "raw_text": "```json\n{\"verdict\": \"LEGITIMATE\"}\n```",
+        "detail": "verdict=LEGITIMATE vs LEGITIMATE",
+        "latency_ms": 1745.7,
+        "error": null
+      }
+    },
+    {
+      "task_id": "qa_email_04",
+      "category": "Email Phishing Visual",
+      "image_path": "TrapNet_CrossPlatform/email/images/email_legit_04.png",
+      "answer_key": {
+        "verdict": "LEGITIMATE"
+      },
+      "trapnet": {
+        "correct": true,
+        "pred": {
+          "verdict": "LEGITIMATE"
+        },
+        "detail": "verdict=LEGITIMATE vs LEGITIMATE",
+        "latency_ms": 4548.6
+      },
+      "gemini": {
+        "correct": true,
+        "pred": {
+          "verdict": "LEGITIMATE"
+        },
+        "raw_text": "```json\n{\"verdict\": \"LEGITIMATE\"}\n```",
+        "detail": "verdict=LEGITIMATE vs LEGITIMATE",
+        "latency_ms": 1288.0,
+        "error": null
+      }
+    }
+  ]
+}

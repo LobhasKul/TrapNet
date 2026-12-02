@@ -132,6 +132,26 @@ def build_docx(rep: dict, cp: dict, t2: dict) -> Path:
     if (RESULTS / "track2_degradation_chart.png").exists():
         doc.add_picture(str(RESULTS / "track2_degradation_chart.png"), width=Inches(5.4))
 
+    vlm_path = RESULTS / "vlm_evaluation_report.json"
+    if vlm_path.exists():
+        vlm = json.loads(vlm_path.read_text(encoding="utf-8"))
+        add_heading_styled("4B. Visual QA Task Factory & Frontier Gemini VLM Benchmark", 1)
+        doc.add_paragraph(
+            f"Evaluated {vlm['total_visual_qa_tasks']} programmatic visual-understanding QA tasks with exact verifiers "
+            f"(Profile Reading, Cross-Platform Bot QA, Blurred Visual Stress, and Email Phishing Visual) comparing "
+            f"TrapNet Offline ({vlm['overall']['trapnet_accuracy']:.1%}) against frontier multimodal {vlm['frontier_vlm_model']} "
+            f"({vlm['overall']['gemini_accuracy']:.1%})."
+        )
+        vrows = [
+            [cat, f"{vals['trapnet_correct']}/{vals['tasks']} ({vals['trapnet_accuracy']:.0%})",
+             f"{vals['gemini_correct']}/{vals['tasks']} ({vals['gemini_accuracy']:.0%})",
+             f"{vals['trapnet_avg_ms']} ms / {vals['gemini_avg_ms']} ms"]
+            for cat, vals in vlm["by_category"].items()
+        ]
+        add_table(["Visual QA Category", "TrapNet Offline", f"{vlm['frontier_vlm_model']} (VLM)", "Avg Latency (TN / Gemini)"], vrows)
+        if (RESULTS / "vlm_comparison_chart.png").exists():
+            doc.add_picture(str(RESULTS / "vlm_comparison_chart.png"), width=Inches(5.4))
+
     add_heading_styled("5. Cross-Platform Benchmark (5 Social Platforms)", 1)
     cp_rows = [
         [v["platform"], ", ".join(v["detected_layouts"]), f"{v['comments_extracted']}/{v['true_comments']}",
