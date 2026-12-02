@@ -1,4 +1,4 @@
-export type TabId = 'overview' | 'accuracy' | 'datasets' | 'profile-analyzer' | 'email-analyzer' | 'screenshot-lab' | 'network' | 'forensics' | 'generator';
+export type TabId = 'overview' | 'accuracy' | 'investigate' | 'datasets' | 'network' | 'forensics' | 'generator';
 
 export interface EmailAnalysisResult {
   sender_email: string;

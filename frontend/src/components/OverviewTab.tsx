@@ -44,46 +44,52 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
 
   const kpis = [
     {
-      label: 'Bot Cluster F1',
+      label: 'Bot Ring Detection',
       val: pct(cd.overall_bot_accounts.f1),
-      sub: `Test Split: ${pct(cd.heldout_test_accounts?.f1)} · ARI ${cd.ari_bot_clusters}`,
+      sub: `Held-out test: ${pct(cd.heldout_test_accounts?.f1)} · Cluster match: ${cd.ari_bot_clusters}`,
       icon: Layers,
       accent: isDark ? 'text-teal-400' : 'text-teal-600',
+      tip: 'How accurately TrapNet groups fake accounts into the correct bot rings. 100% = every bot was found and grouped correctly.',
     },
     {
       label: 'Coordinated Count',
       val: `${cc.predicted} / ${cc.true}`,
-      sub: `Absolute Error: ${cc.absolute_error} (${cc.relative_error_pct}%)`,
+      sub: `Error: ${cc.absolute_error} accounts off (${cc.relative_error_pct}%)`,
       icon: Users,
       accent: isDark ? 'text-rose-400' : 'text-rose-600',
+      tip: 'How many coordinated (bot) accounts TrapNet predicted vs the real answer. 60/60 means it got the exact number right.',
     },
     {
-      label: 'Comment Detection F1',
+      label: 'Spam Comment Detection',
       val: pct(cm.overall.f1),
-      sub: `Test Split: ${pct(cm.heldout_test?.f1)} (${cm.predicted_suspicious_count}/${cm.true_suspicious_count})`,
+      sub: `Test split: ${pct(cm.heldout_test?.f1)} · Found ${cm.predicted_suspicious_count}/${cm.true_suspicious_count}`,
       icon: Activity,
       accent: isDark ? 'text-indigo-400' : 'text-indigo-600',
+      tip: 'How accurately individual suspicious comments are flagged. 100% = every bot comment found with no false alarms.',
     },
     {
-      label: 'Impersonation Acc',
+      label: 'Fake Account Detection',
       val: pct(imp.account_accuracy),
-      sub: `${imp.exact_pairs_found}/${imp.true_pairs} pairs · Avatar Prec ${pct(imp.avatar_match_precision)}`,
+      sub: `${imp.exact_pairs_found}/${imp.true_pairs} impersonators found · Avatar match: ${pct(imp.avatar_match_precision)}`,
       icon: ShieldAlert,
       accent: isDark ? 'text-amber-400' : 'text-amber-600',
+      tip: 'How accurately TrapNet identifies accounts pretending to be someone else — by matching profile pictures and similar usernames.',
     },
     {
-      label: 'Bridge Detection F1',
+      label: 'Bridge Account Detection',
       val: pct(br.f1),
-      sub: `Found ${br.predicted_bridge_count}/${br.true_bridge_count} · Exact type: ${br.exact_type_matches}`,
+      sub: `Found ${br.predicted_bridge_count}/${br.true_bridge_count} bridges · Type correct: ${br.exact_type_matches}`,
       icon: GitFork,
       accent: isDark ? 'text-emerald-400' : 'text-emerald-600',
+      tip: 'Bridge accounts connect different bot rings together. TrapNet finds both the bot-handler bridges and innocent accounts caught between communities.',
     },
     {
-      label: 'Provenance Precision',
+      label: 'Evidence Accuracy',
       val: pct(pv.provenance_precision),
-      sub: `${pv.ground_truth_verified_cards}/${pv.total_cards} cards ground-truth verified`,
+      sub: `${pv.ground_truth_verified_cards}/${pv.total_cards} evidence cards verified`,
       icon: CheckCircle2,
       accent: isDark ? 'text-teal-400' : 'text-teal-700',
+      tip: 'For every flagged account, TrapNet generates an evidence card explaining why. This shows how many of those explanations were verified correct.',
     },
   ];
 
@@ -118,11 +124,40 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
 
   return (
     <div className="space-y-5">
+
+      {/* ── Plain-English "What am I looking at?" banner ─────────────────── */}
+      <div className="rounded-xl tn-card p-5">
+        <h2 className="text-base font-extrabold tn-text-main">What is TrapNet?</h2>
+        <p className="mt-1.5 max-w-3xl text-sm tn-text-muted leading-relaxed">
+          TrapNet detects <strong className="tn-text-main">fake accounts, bot rings, and impersonators</strong> on
+          social media — by reading screenshots, checking profile links, and scanning emails, without needing
+          direct access to any platform's private data.
+        </p>
+        <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {[
+            { emoji: '📸', title: 'Upload a screenshot', body: 'TrapNet reads the text and profile pictures from any social media screenshot and builds a map of who is coordinating with whom.' },
+            { emoji: '🔗', title: 'Paste a profile link', body: 'Give TrapNet an Instagram, YouTube, or GitHub link and it checks the account\'s followers, posting patterns, and whether it\'s copying someone else.' },
+            { emoji: '📧', title: 'Paste a suspicious email', body: 'TrapNet checks whether the sender domain is fake, whether the email uses urgent threats, and whether any links inside are phishing sites.' },
+          ].map(({ emoji, title, body }) => (
+            <div key={title} className="rounded-xl border border-teal-100 bg-teal-50 p-4">
+              <div className="text-2xl mb-1">{emoji}</div>
+              <div className="text-xs font-bold text-teal-800">{title}</div>
+              <p className="mt-1 text-xs text-teal-700 leading-relaxed">{body}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-3 rounded-xl border border-indigo-100 bg-indigo-50 p-3 text-xs text-indigo-800">
+          <strong>How to read the numbers below:</strong> Every score is a percentage — 100% means perfect detection,
+          0% means completely missed. The numbers come from testing against a dataset where we already know the
+          ground truth (which accounts are bots and which are real), so we can measure exactly how accurate TrapNet is.
+        </div>
+      </div>
+
       {/* Quick Reader Guide */}
       <details className="rounded-xl p-4 tn-card">
         <summary className="flex cursor-pointer items-center gap-2 text-xs font-bold tn-text-main">
           <HelpCircle className="h-4 w-4 text-teal-600" />
-          How to Read the Benchmark &amp; Overview Dashboard (Quick Guide)
+          How to read each section below (expand for a quick guide)
         </summary>
         <div className="mt-3 grid grid-cols-1 gap-3 text-xs tn-text-muted md:grid-cols-3">
           <div className="rounded-lg p-3.5 tn-subtle">
@@ -151,7 +186,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
         {kpis.map((k) => {
           const Icon = k.icon;
           return (
-            <div key={k.label} className="rounded-xl p-4 tn-card">
+            <div key={k.label} className="rounded-xl p-4 tn-card relative group">
               <div className="flex items-center justify-between">
                 <span className="text-[11px] font-semibold tracking-wider tn-text-muted uppercase">
                   {k.label}
@@ -162,6 +197,11 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
                 {k.val}
               </div>
               <div className="mt-1 text-xs tn-text-muted">{k.sub}</div>
+              {k.tip && (
+                <div className="absolute bottom-full left-0 z-20 mb-1 hidden group-hover:block w-56 rounded-lg border border-teal-100 bg-white px-3 py-2 text-xs text-teal-900 shadow-lg">
+                  {k.tip}
+                </div>
+              )}
             </div>
           );
         })}
