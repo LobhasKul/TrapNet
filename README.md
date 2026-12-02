@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="docs/trapnet_logo.png" width="96" alt="TrapNet Logo" />
+</p>
+
 # TrapNet
 
 **A Multimodal, Ground-Truth-Verifiable Benchmark and Detector for Coordinated Inauthentic Behavior**

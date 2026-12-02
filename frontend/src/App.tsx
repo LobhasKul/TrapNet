@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import type { NetworkResponse, OverviewResponse, SampleItem, TabId } from './types';
 import { OverviewTab } from './components/OverviewTab';
+import trapnetLogo from './assets/trapnet-logo.png';
 
 const ProfileAnalyzerTab = lazy(() =>
   import('./components/ProfileAnalyzerTab').then((m) => ({ default: m.ProfileAnalyzerTab }))
@@ -94,9 +95,12 @@ export function App() {
       >
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-5 py-3">
           <div className="flex items-center gap-3">
-            <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-teal-500 via-emerald-500 to-indigo-600 text-sm font-black text-white shadow-md shadow-teal-500/25">
-              TN
-            </div>
+            <img
+              src={trapnetLogo}
+              alt="TrapNet Logo"
+              className="h-10 w-11 rounded-xl border bg-white p-1 object-contain shadow-sm"
+              style={{ borderColor: 'var(--border-card)' }}
+            />
             <div>
               <h1 className="text-base font-extrabold tracking-tight tn-text-main">TrapNet</h1>
               <p className="text-xs tn-text-muted">
