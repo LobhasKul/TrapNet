@@ -9,7 +9,7 @@ Use the sections below to populate the official Innodata AI Hackathon Track 2 **
 ### 1. Project Overview & Visual Problem Statement
 **Track:** Track 2 — Visual Problem & Model Evaluation  
 **Team Name:** EduSmashers (Team Leader: Devashree Bhadalkar)  
-**System Name:** TrapNet
+**System Name:** TrapNet — *"Where Deception Weaves a Web, We Cast the Net."*
 
 Social media manipulation (coordinated bot rings, sockpuppet comment farms, impersonator accounts, and cross-cluster bridges) is rarely visible to human analysts via private platform APIs. Investigators, journalists, and trust-and-safety teams must audit suspicious activity using **social media screenshots and public profile URLs alone**, where labels are noisy and single-modality detectors are fragile.
 

@@ -103,8 +103,8 @@ export function App() {
             />
             <div>
               <h1 className="text-base font-extrabold tracking-tight tn-text-main">TrapNet</h1>
-              <p className="text-xs tn-text-muted">
-                Multimodal Ground-Truth-Verifiable Coordinated Inauthentic Behavior Detector
+              <p className="text-xs italic font-medium tn-text-muted">
+                &ldquo;Where Deception Weaves a Web, We Cast the Net.&rdquo;
               </p>
             </div>
           </div>

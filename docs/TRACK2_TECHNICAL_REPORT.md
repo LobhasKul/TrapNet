@@ -1,7 +1,8 @@
 # TrapNet — Innodata AI Hackathon Track 2 Technical Report
 
 **Track**: Track 2 — Visual Problem & Model Evaluation  
-**Project**: TrapNet: A Multimodal, Ground-Truth-Verifiable Benchmark and Detector for Coordinated Inauthentic Behavior  
+**Project**: TrapNet — *"Where Deception Weaves a Web, We Cast the Net."*  
+**Description**: A Multimodal, Ground-Truth-Verifiable Benchmark and Detector for Coordinated Inauthentic Behavior & Email Fraud  
 **Codebase**: `D:\TrapNet` (`trapnet/`, `app.py`, `frontend/`, `train_and_evaluate.py`, `run_track2_evaluation.py`, `generate_cross_platform_datasets.py`)
 
 ---

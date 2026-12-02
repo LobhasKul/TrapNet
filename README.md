@@ -4,7 +4,9 @@
 
 # TrapNet
 
-**A Multimodal, Ground-Truth-Verifiable Benchmark and Detector for Coordinated Inauthentic Behavior**
+> ***"Where Deception Weaves a Web, We Cast the Net."***
+
+**A Multimodal, Ground-Truth-Verifiable Benchmark and Detector for Coordinated Inauthentic Behavior & Email Fraud**
 
 TrapNet turns social media screenshots into structured forensic evidence by fusing **Vision & OCR**, **NLP & Stylometry**, and **Graph Neural Networks (GraphSAGE + Louvain)**, and evaluates its predictions against planted ground truth.
 
