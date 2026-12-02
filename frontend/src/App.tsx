@@ -2,6 +2,7 @@ import React, { Suspense, lazy, useEffect, useState } from 'react';
 import {
   BarChart3,
   Camera,
+  Database,
   Link2,
   MailWarning,
   Network,
@@ -10,6 +11,7 @@ import {
 } from 'lucide-react';
 import type { NetworkResponse, OverviewResponse, SampleItem, TabId } from './types';
 import { OverviewTab } from './components/OverviewTab';
+import { DatasetsTab } from './components/DatasetsTab';
 import trapnetLogo from './assets/trapnet-logo.png';
 
 const ProfileAnalyzerTab = lazy(() =>
@@ -33,12 +35,13 @@ const GeneratorTab = lazy(() =>
 
 const TABS: Array<{ id: TabId; label: string; icon: React.FC<{ className?: string }> }> = [
   { id: 'overview', label: 'Benchmark & Overview', icon: BarChart3 },
-  { id: 'profile-analyzer', label: 'Profile Link Analyzer', icon: Link2 },
-  { id: 'email-analyzer', label: 'Email Fraud Analyzer', icon: MailWarning },
-  { id: 'screenshot-lab', label: 'Screenshot-to-Graph Lab', icon: Camera },
+  { id: 'datasets', label: 'Datasets', icon: Database },
+  { id: 'profile-analyzer', label: 'Profile Analyzer', icon: Link2 },
+  { id: 'email-analyzer', label: 'Email Fraud', icon: MailWarning },
+  { id: 'screenshot-lab', label: 'Screenshot Lab', icon: Camera },
   { id: 'network', label: 'Network Explorer', icon: Network },
-  { id: 'forensics', label: 'Impersonators & Bridges', icon: ShieldCheck },
-  { id: 'generator', label: 'Synthetic World Generator', icon: Wand2 },
+  { id: 'forensics', label: 'Forensics', icon: ShieldCheck },
+  { id: 'generator', label: 'Generator', icon: Wand2 },
 ];
 
 export function App() {
@@ -163,6 +166,8 @@ export function App() {
             </div>
           }
         >
+          {activeTab === 'datasets' && <DatasetsTab />}
+
           {activeTab === 'profile-analyzer' && <ProfileAnalyzerTab />}
 
           {activeTab === 'email-analyzer' && <EmailAnalyzerTab />}
