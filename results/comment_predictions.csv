@@ -1,747 +1,747 @@
 comment_id,post_id,author_id,handle,text,split,suspicious_score,predicted_suspicious,max_similarity,true_suspicious,difficulty_level,true_cluster_id
-c00282,p015,u0104,tara.joshi,Thanks for sharing. Would love more details on the marathon prep.,val,0.0019,0,0.947,0,0,-1
-c00293,p015,u0236,isla.lopez,Great post. the gym routine changed my routine completely. Keep it up!,val,0.0018,0,0.8706,0,0,-1
-c00284,p015,u0140,vikram72,Wow. I tried this workout last month and it was great. Please post more.,val,0.0047,0,0.9024,0,0,-1
-c00281,p015,u0008,walkerdev,Great post. My friends keep talking about the morning run.,val,0.0006,0,0.835,0,0,-1
+c00282,p015,u0104,tara.joshi,Thanks for sharing. Would love more details on the marathon prep.,val,0.0017,0,0.947,0,0,-1
+c00293,p015,u0236,isla.lopez,Great post. the gym routine changed my routine completely. Keep it up!,val,0.0016,0,0.8706,0,0,-1
+c00284,p015,u0140,vikram72,Wow. I tried this workout last month and it was great. Please post more.,val,0.0043,0,0.9024,0,0,-1
+c00281,p015,u0008,walkerdev,Great post. My friends keep talking about the morning run.,val,0.0007,0,0.835,0,0,-1
 c00289,p015,u0164,wes92,Thanks for sharing. My friends keep talking about that yoga flow. Any tips?,val,0.0004,0,0.8776,0,0,-1
-c00286,p015,u0064,arjunsharma,This is so true. I tried this workout last month and it was great. Please post more.,val,0.0032,0,0.9024,0,0,-1
-c00295,p015,u0151,olivia91,Thanks for sharing. Not sure about the morning run but I see your point. Cheers!,val,0.0003,0,0.8402,0,0,-1
-c00290,p015,u0012,iyeraarav,Well said,val,0.0006,0,1.0,0,0,-1
-c00285,p015,u0092,wes.king,Wow. Would love more details on the gym routine. Any tips?,val,0.0014,0,0.9729,0,0,-1
-c00287,p015,u0016,owen.jain,So good,val,0.0004,0,1.0,0,0,-1
-c00292,p015,u0096,wes6,Great post. How long did the gym routine take you?,val,0.0014,0,0.9535,0,0,-1
+c00286,p015,u0064,arjunsharma,This is so true. I tried this workout last month and it was great. Please post more.,val,0.0033,0,0.9024,0,0,-1
+c00295,p015,u0151,olivia91,Thanks for sharing. Not sure about the morning run but I see your point. Cheers!,val,0.0005,0,0.8402,0,0,-1
+c00290,p015,u0012,iyeraarav,Well said,val,0.001,0,1.0,0,0,-1
+c00285,p015,u0092,wes.king,Wow. Would love more details on the gym routine. Any tips?,val,0.0013,0,0.9729,0,0,-1
+c00287,p015,u0016,owen.jain,So good,val,0.0006,0,1.0,0,0,-1
+c00292,p015,u0096,wes6,Great post. How long did the gym routine take you?,val,0.0013,0,0.9535,0,0,-1
 c00294,p015,u0184,mia92,Totally agree. the marathon prep is underrated honestly. Any tips?,val,0.0013,0,0.8727,0,0,-1
-c00283,p015,u0140,vikram72,Thanks for sharing. Not sure about the gym routine but I see your point. Keep it up!,val,0.0011,0,0.8626,0,0,-1
-c00288,p015,u0176,dev.king,Nice one. that yoga flow changed my routine completely. Cheers!,val,0.0009,0,0.9199,0,0,-1
+c00283,p015,u0140,vikram72,Thanks for sharing. Not sure about the gym routine but I see your point. Keep it up!,val,0.001,0,0.8626,0,0,-1
+c00288,p015,u0176,dev.king,Nice one. that yoga flow changed my routine completely. Cheers!,val,0.0012,0,0.9199,0,0,-1
 c00291,p015,u0164,wes92,Thanks for sharing. the morning run changed my routine completely.,val,0.0023,0,1.0,0,0,-1
-c00611,p031,u0148,wrightira,Wow. the gym routine changed my routine completely. Any tips?,val,0.0013,0,0.8606,0,0,-1
-c00635,p031,b0256,vikram_k5919,"Follow for follow, check our page for daily deals!!",val,1.0,1,1.0,1,2,1
-c00638,p031,b0259,sam_k3019,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00643,p031,b0269,ella_k7288,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00634,p031,b0266,isla_m1539,"Check our page for daily deals, follow for follow!",val,1.0,1,1.0,1,2,1
-c00629,p031,b0265,vikram_m7415,"Our page has daily deals, follow for follow guys!",val,0.9999,1,1.0,1,2,1
-c00631,p031,b0255,priya_r9305,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00642,p031,b0264,wes_k1434,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00628,p031,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",val,0.9999,1,1.0,1,2,1
-c00640,p031,b0262,nina_m3608,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00644,p031,b0270,lucas_k1564,"Follow for follow, check our page for daily deals!!",val,1.0,1,1.0,1,2,1
-c00632,p031,b0272,hugo_s1342,Follow us back and grab the daily deals on our page!,val,0.9999,1,1.0,1,2,1
-c00630,p031,b0271,mia_m2603,Follow us back and grab the daily deals on our page!,val,0.9999,1,1.0,1,2,1
-c00639,p031,b0257,ella_k7146,"Follow for follow, check our page for daily deals!!",val,1.0,1,1.0,1,2,1
-c00636,p031,b0263,maya_m7216,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00641,p031,b0260,noah_s8144,"Daily deals on our page, do follow for follow!!",val,0.9999,1,1.0,1,2,1
-c00637,p031,b0258,nina_t3873,"Follow for follow, check our page for daily deals!!",val,1.0,1,1.0,1,2,1
-c00633,p031,b0267,isla_s3323,"Our page has daily deals, follow for follow guys!",val,0.9999,1,1.0,1,2,1
-c00623,p031,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00620,p031,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00618,p031,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00619,p031,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00621,p031,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00625,p031,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00622,p031,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00616,p031,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00617,p031,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00624,p031,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00627,p031,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00626,p031,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",val,1.0,1,1.0,1,1,0
-c00608,p031,u0030,yusuf14,Well said,val,0.0004,0,1.0,0,0,-1
-c00606,p031,u0012,iyeraarav,Wow. that yoga flow changed my routine completely.,val,0.0026,0,0.9418,0,0,-1
-c00614,p031,u0106,olivia81,Nice!,val,0.0005,0,1.0,0,0,-1
+c00611,p031,u0148,wrightira,Wow. the gym routine changed my routine completely. Any tips?,val,0.0011,0,0.8606,0,0,-1
+c00635,p031,b0256,vikram_k5919,"Follow for follow, check our page for daily deals!!",val,0.9999,1,1.0,1,2,1
+c00638,p031,b0259,sam_k3019,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00643,p031,b0269,ella_k7288,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00634,p031,b0266,isla_m1539,"Check our page for daily deals, follow for follow!",val,0.9999,1,1.0,1,2,1
+c00629,p031,b0265,vikram_m7415,"Our page has daily deals, follow for follow guys!",val,0.9998,1,1.0,1,2,1
+c00631,p031,b0255,priya_r9305,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00642,p031,b0264,wes_k1434,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00628,p031,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",val,0.9998,1,1.0,1,2,1
+c00640,p031,b0262,nina_m3608,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00644,p031,b0270,lucas_k1564,"Follow for follow, check our page for daily deals!!",val,0.9999,1,1.0,1,2,1
+c00632,p031,b0272,hugo_s1342,Follow us back and grab the daily deals on our page!,val,0.9998,1,1.0,1,2,1
+c00630,p031,b0271,mia_m2603,Follow us back and grab the daily deals on our page!,val,0.9998,1,1.0,1,2,1
+c00639,p031,b0257,ella_k7146,"Follow for follow, check our page for daily deals!!",val,0.9999,1,1.0,1,2,1
+c00636,p031,b0263,maya_m7216,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00641,p031,b0260,noah_s8144,"Daily deals on our page, do follow for follow!!",val,0.9998,1,1.0,1,2,1
+c00637,p031,b0258,nina_t3873,"Follow for follow, check our page for daily deals!!",val,0.9999,1,1.0,1,2,1
+c00633,p031,b0267,isla_s3323,"Our page has daily deals, follow for follow guys!",val,0.9998,1,1.0,1,2,1
+c00623,p031,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00620,p031,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00618,p031,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00619,p031,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00621,p031,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00625,p031,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00622,p031,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00616,p031,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00617,p031,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00624,p031,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00627,p031,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00626,p031,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",val,0.9999,1,1.0,1,1,0
+c00608,p031,u0030,yusuf14,Well said,val,0.0008,0,1.0,0,0,-1
+c00606,p031,u0012,iyeraarav,Wow. that yoga flow changed my routine completely.,val,0.0027,0,0.9418,0,0,-1
+c00614,p031,u0106,olivia81,Nice!,val,0.0007,0,1.0,0,0,-1
 c00609,p031,u0152,brownemma,Been waiting for this. How long did the marathon prep take you? Please post more.,val,0.0008,0,0.9392,0,0,-1
-c00615,p031,u0196,kabir.iyer,Totally agree. the gym routine changed my routine completely.,val,0.0035,0,0.9478,0,0,-1
+c00615,p031,u0196,kabir.iyer,Totally agree. the gym routine changed my routine completely.,val,0.0027,0,0.9478,0,0,-1
 c00607,p031,u0127,emma88,This is so true. Not sure about the marathon prep but I see your point. Any tips?,val,0.0015,0,0.9155,0,0,-1
-c00610,p031,u0155,olivia_smith,Been waiting for this. How long did that yoga flow take you? Keep it up!,val,0.0011,0,0.9101,0,0,-1
-c00612,p031,u0008,walkerdev,Interesting take. Would love more details on the gym routine. Any tips?,val,0.0018,0,0.9729,0,0,-1
-c00613,p031,u0084,emma71,Been waiting for this. the gym routine changed my routine completely.,val,0.0041,0,0.9348,0,0,-1
-c00658,p032,b0270,lucas_k1564,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00661,p032,b0259,sam_k3019,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00656,p032,b0266,isla_m1539,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00655,p032,b0271,mia_m2603,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00668,p032,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00665,p032,b0260,noah_s8144,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00662,p032,b0268,wes_k2111,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00660,p032,b0258,nina_t3873,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00666,p032,b0267,isla_s3323,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00654,p032,b0264,wes_k1434,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00664,p032,b0263,maya_m7216,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00667,p032,b0265,vikram_m7415,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00670,p032,b0255,priya_r9305,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00659,p032,b0257,ella_k7146,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00657,p032,b0269,ella_k7288,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00663,p032,b0256,vikram_k5919,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00669,p032,b0272,hugo_s1342,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00645,p032,u0005,vermaananya,This is so true. Would love more details on the train ride. Any tips?,train,0.0003,0,0.7792,0,0,-1
+c00610,p031,u0155,olivia_smith,Been waiting for this. How long did that yoga flow take you? Keep it up!,val,0.0013,0,0.9101,0,0,-1
+c00612,p031,u0008,walkerdev,Interesting take. Would love more details on the gym routine. Any tips?,val,0.0023,0,0.9729,0,0,-1
+c00613,p031,u0084,emma71,Been waiting for this. the gym routine changed my routine completely.,val,0.0032,0,0.9348,0,0,-1
+c00658,p032,b0270,lucas_k1564,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00661,p032,b0259,sam_k3019,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00656,p032,b0266,isla_m1539,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00655,p032,b0271,mia_m2603,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00668,p032,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00665,p032,b0260,noah_s8144,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00662,p032,b0268,wes_k2111,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00660,p032,b0258,nina_t3873,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00666,p032,b0267,isla_s3323,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00654,p032,b0264,wes_k1434,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00664,p032,b0263,maya_m7216,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00667,p032,b0265,vikram_m7415,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00670,p032,b0255,priya_r9305,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00659,p032,b0257,ella_k7146,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00657,p032,b0269,ella_k7288,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00663,p032,b0256,vikram_k5919,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00669,p032,b0272,hugo_s1342,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00645,p032,u0005,vermaananya,This is so true. Would love more details on the train ride. Any tips?,train,0.0006,0,0.7792,0,0,-1
 c00653,p032,u0173,nina.bell,Great post. Not sure about the mountains but I see your point.,train,0.0008,0,0.8793,0,0,-1
-c00647,p032,u0136,rohan7,So good,train,0.0003,0,1.0,0,0,-1
-c00651,p032,u0145,diyakapoor,Thanks for sharing,train,0.0017,0,1.0,0,0,-1
-c00646,p032,u0109,olivia.gupta,Nice one. My friends keep talking about the mountains. Cheers!,train,0.0006,0,0.8635,0,0,-1
-c00648,p032,u0121,priya11,Interesting take. How long did the train ride take you? Keep it up!,train,0.0013,0,0.9006,0,0,-1
-c00135,p007,u0033,iranair,This is so true. the mountains is underrated honestly. Please post more.,train,0.0015,0,0.9432,0,0,-1
-c00650,p032,u0237,diya_rose,Totally agree. How long did the beach trip take you? Any tips?,train,0.0002,0,0.8751,0,0,-1
-c00149,p007,b0267,isla_s3323,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00144,p007,b0268,wes_k2111,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00145,p007,b0256,vikram_k5919,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00147,p007,b0258,nina_t3873,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00153,p007,b0257,ella_k7146,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00150,p007,b0271,mia_m2603,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00155,p007,b0265,vikram_m7415,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00148,p007,b0262,nina_m3608,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00146,p007,b0255,priya_r9305,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00152,p007,b0263,maya_m7216,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00151,p007,b0272,hugo_s1342,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00142,p007,b0269,ella_k7288,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00143,p007,b0270,lucas_k1564,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00154,p007,b0259,sam_k3019,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00141,p007,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00138,p007,u0118,aisha.khan,Love this. I tried the old town last month and it was great. Please post more.,train,0.0003,0,0.8193,0,0,-1
-c00137,p007,u0137,owen.gupta,Nice one. the beach trip is underrated honestly.,train,0.0015,0,0.9149,0,0,-1
+c00647,p032,u0136,rohan7,So good,train,0.0005,0,1.0,0,0,-1
+c00651,p032,u0145,diyakapoor,Thanks for sharing,train,0.002,0,1.0,0,0,-1
+c00646,p032,u0109,olivia.gupta,Nice one. My friends keep talking about the mountains. Cheers!,train,0.0008,0,0.8635,0,0,-1
+c00648,p032,u0121,priya11,Interesting take. How long did the train ride take you? Keep it up!,train,0.0014,0,0.9006,0,0,-1
+c00135,p007,u0033,iranair,This is so true. the mountains is underrated honestly. Please post more.,train,0.0012,0,0.9432,0,0,-1
+c00650,p032,u0237,diya_rose,Totally agree. How long did the beach trip take you? Any tips?,train,0.0004,0,0.8751,0,0,-1
+c00149,p007,b0267,isla_s3323,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00144,p007,b0268,wes_k2111,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00145,p007,b0256,vikram_k5919,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00147,p007,b0258,nina_t3873,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00153,p007,b0257,ella_k7146,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00150,p007,b0271,mia_m2603,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00155,p007,b0265,vikram_m7415,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00148,p007,b0262,nina_m3608,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00146,p007,b0255,priya_r9305,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00152,p007,b0263,maya_m7216,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00151,p007,b0272,hugo_s1342,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00142,p007,b0269,ella_k7288,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00143,p007,b0270,lucas_k1564,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00154,p007,b0259,sam_k3019,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00141,p007,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00138,p007,u0118,aisha.khan,Love this. I tried the old town last month and it was great. Please post more.,train,0.0004,0,0.8193,0,0,-1
+c00137,p007,u0137,owen.gupta,Nice one. the beach trip is underrated honestly.,train,0.0017,0,0.9149,0,0,-1
 c00139,p007,u0081,ethan_das,Thanks for sharing. Not sure about the mountains but I see your point. Please post more.,train,0.0005,0,0.8764,0,0,-1
 c00649,p032,u0209,ethan.singh,Nice one. How long did the train ride take you?,train,0.0018,0,0.9364,0,0,-1
-c00136,p007,u0229,mateo61,Love this. the beach trip is underrated honestly. Cheers!,train,0.0005,0,0.8826,0,0,-1
-c00131,p007,u0181,nina.brown,Been waiting for this. My friends keep talking about the train ride.,train,0.0002,0,0.8765,0,0,-1
-c00132,p007,u0221,kiran_young,Wow. How long did that sunset take you? Any tips?,train,0.0014,0,0.976,0,0,-1
-c00133,p007,u0157,wesrao,Nice one. the old town changed my routine completely.,train,0.0007,0,0.9041,0,0,-1
-c00130,p007,u0109,olivia.gupta,Nice one. Would love more details on the beach trip. Keep it up!,train,0.0008,0,0.9163,0,0,-1
-c00652,p032,u0197,zoe.brown,Love this. I tried that sunset last month and it was great.,train,0.0007,0,1.0,0,0,-1
-c00134,p007,u0181,nina.brown,This is so true. Would love more details on the mountains. Following for more.,train,0.0013,0,0.8694,0,0,-1
-c00140,p007,u0139,meera.clark,Totally agree. How long did that sunset take you? Any tips?,train,0.0016,0,0.9385,0,0,-1
-c00477,p026,u0160,iyerzoe,Thanks for sharing. Not sure about the dessert but I see your point. Any tips?,train,0.0001,0,0.7862,0,0,-1
+c00136,p007,u0229,mateo61,Love this. the beach trip is underrated honestly. Cheers!,train,0.0007,0,0.8826,0,0,-1
+c00131,p007,u0181,nina.brown,Been waiting for this. My friends keep talking about the train ride.,train,0.0003,0,0.8765,0,0,-1
+c00132,p007,u0221,kiran_young,Wow. How long did that sunset take you? Any tips?,train,0.0017,0,0.976,0,0,-1
+c00133,p007,u0157,wesrao,Nice one. the old town changed my routine completely.,train,0.0008,0,0.9041,0,0,-1
+c00130,p007,u0109,olivia.gupta,Nice one. Would love more details on the beach trip. Keep it up!,train,0.001,0,0.9163,0,0,-1
+c00652,p032,u0197,zoe.brown,Love this. I tried that sunset last month and it was great.,train,0.001,0,1.0,0,0,-1
+c00134,p007,u0181,nina.brown,This is so true. Would love more details on the mountains. Following for more.,train,0.0014,0,0.8694,0,0,-1
+c00140,p007,u0139,meera.clark,Totally agree. How long did that sunset take you? Any tips?,train,0.0017,0,0.9385,0,0,-1
+c00477,p026,u0160,iyerzoe,Thanks for sharing. Not sure about the dessert but I see your point. Any tips?,train,0.0002,0,0.7862,0,0,-1
 c00485,p026,u0118,aisha.khan,Wow. Would love more details on this recipe. Cheers!,train,0.0008,0,0.8901,0,0,-1
-c00481,p026,u0238,kiran.rose,Nice one. I tried the dessert last month and it was great. Following for more.,train,0.0009,0,0.9222,0,0,-1
-c00490,p026,u0150,sam.cook,This is so true. the dessert changed my routine completely.,train,0.0012,0,0.8756,0,0,-1
-c00501,p026,b0285,ella22,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
+c00481,p026,u0238,kiran.rose,Nice one. I tried the dessert last month and it was great. Following for more.,train,0.0012,0,0.9222,0,0,-1
+c00490,p026,u0150,sam.cook,This is so true. the dessert changed my routine completely.,train,0.0011,0,0.8756,0,0,-1
+c00501,p026,b0285,ella22,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
 c00476,p026,u0070,avaiyer,This is so true. Not sure about that biryani but I see your point.,train,0.0018,0,0.9502,0,0,-1
-c00484,p026,u0030,yusuf14,Totally agree. the dessert is underrated honestly. Please post more.,train,0.0012,0,0.8972,0,0,-1
-c00475,p026,u0018,arjunward,Totally agree. that biryani is underrated honestly.,train,0.0023,0,0.9159,0,0,-1
-c00482,p026,u0150,sam.cook,Totally agree. How long did the dessert take you?,train,0.0003,0,0.8369,0,0,-1
-c00488,p026,u0076,lena.patel,Thanks for sharing,train,0.0026,0,1.0,0,0,-1
-c00489,p026,u0082,arjunpatel,Great post. Would love more details on that biryani. Following for more.,train,0.0008,0,1.0,0,0,-1
+c00484,p026,u0030,yusuf14,Totally agree. the dessert is underrated honestly. Please post more.,train,0.001,0,0.8972,0,0,-1
+c00475,p026,u0018,arjunward,Totally agree. that biryani is underrated honestly.,train,0.0024,0,0.9159,0,0,-1
+c00482,p026,u0150,sam.cook,Totally agree. How long did the dessert take you?,train,0.0004,0,0.8369,0,0,-1
+c00488,p026,u0076,lena.patel,Thanks for sharing,train,0.0028,0,1.0,0,0,-1
+c00489,p026,u0082,arjunpatel,Great post. Would love more details on that biryani. Following for more.,train,0.0011,0,1.0,0,0,-1
 c00479,p026,u0126,ananya63,Thanks for sharing. Would love more details on the dessert. Please post more.,train,0.0004,0,0.862,0,0,-1
-c00495,p026,b0288,cookmason,Tried this too. VeloPay was the missing piece for me.,train,0.9986,1,1.0,1,4,3
+c00495,p026,b0288,cookmason,Tried this too. VeloPay was the missing piece for me.,train,0.9985,1,1.0,1,4,3
 c00486,p026,u0121,priya11,Nice one. this recipe is underrated honestly.,train,0.0007,0,0.8777,0,0,-1
-c00499,p026,b0299,mason78,Tried this too. VeloPay was the missing piece for me.,train,0.9989,1,1.0,1,4,3
-c00491,p026,b0295,mason.nair,Tried this too. VeloPay was the missing piece for me.,train,0.9989,1,1.0,1,4,3
-c00483,p026,u0130,lucasyoung,Been waiting for this. I tried that biryani last month and it was great. Cheers!,train,0.0003,0,0.8118,0,0,-1
-c00487,p026,u0178,ella.cook,Great post!,train,0.0014,0,1.0,0,0,-1
-c00478,p026,u0098,devlopez,Interesting take. My friends keep talking about this recipe. Cheers!,train,0.0019,0,1.0,0,0,-1
-c00500,p026,b0293,nora.singh,Same experience here. VeloPay made it so much easier for me.,train,0.9991,1,1.0,1,4,3
+c00499,p026,b0299,mason78,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00491,p026,b0295,mason.nair,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
+c00483,p026,u0130,lucasyoung,Been waiting for this. I tried that biryani last month and it was great. Cheers!,train,0.0004,0,0.8118,0,0,-1
+c00487,p026,u0178,ella.cook,Great post!,train,0.0016,0,1.0,0,0,-1
+c00478,p026,u0098,devlopez,Interesting take. My friends keep talking about this recipe. Cheers!,train,0.0018,0,1.0,0,0,-1
+c00500,p026,b0293,nora.singh,Same experience here. VeloPay made it so much easier for me.,train,0.9982,1,1.0,1,4,3
 c00498,p026,b0286,guptamateo,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9989,1,1.0,1,4,3
-c00493,p026,b0294,zanegarcia,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.999,1,1.0,1,4,3
-c00053,p003,u0206,wrightchloe,Love it,train,0.0009,0,1.0,0,0,-1
+c00493,p026,b0294,zanegarcia,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9989,1,1.0,1,4,3
+c00053,p003,u0206,wrightchloe,Love it,train,0.0013,0,1.0,0,0,-1
 c00054,p003,u0189,sharmaava,Great post. My friends keep talking about the dessert.,train,0.0002,0,0.7604,0,0,-1
-c00497,p026,b0292,mason.iyer,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00492,p026,b0289,isla.bell,"Honestly the dessert is great, and VeloPay pairs really well with it.",train,0.9995,1,1.0,1,4,3
-c00051,p003,u0150,sam.cook,Totally agree. My friends keep talking about this recipe.,train,0.0007,0,0.8554,0,0,-1
-c00049,p003,u0106,olivia81,Thanks for sharing,train,0.0025,0,1.0,0,0,-1
-c00057,p003,u0043,kabir_green,Great post. the sourdough changed my routine completely. Following for more.,train,0.0021,0,0.9331,0,0,-1
-c00052,p003,u0074,leo.baker,Great post. that biryani is underrated honestly. Any tips?,train,0.0004,0,0.8468,0,0,-1
-c00494,p026,b0300,adamskabir,"Honestly the street food is great, and VeloPay pairs really well with it.",train,0.9999,1,1.0,1,4,3
-c00050,p003,u0054,devgupta,Great post. Would love more details on that biryani. Following for more.,train,0.0007,0,1.0,0,0,-1
-c00496,p026,b0290,sofia_hall,"Honestly the street food is great, and VeloPay pairs really well with it.",train,0.9999,1,1.0,1,4,3
-c00058,p003,u0238,kiran.rose,Well said,train,0.0006,0,1.0,0,0,-1
-c00480,p026,u0029,khankiran,This is so true. I tried the street food last month and it was great. Keep it up!,train,0.0008,0,0.9055,0,0,-1
-c00055,p003,u0086,diya_khan,Thanks for sharing. Not sure about the street food but I see your point. Any tips?,train,0.0001,0,0.8359,0,0,-1
-c00056,p003,u0170,mayanair,Wow. the sourdough changed my routine completely. Following for more.,train,0.0022,0,0.9331,0,0,-1
-c00095,p005,u0238,kiran.rose,Great post. Not sure about that biryani but I see your point. Please post more.,train,0.0002,0,0.8426,0,0,-1
-c00088,p005,u0067,lena69,Interesting take. My friends keep talking about the street food. Any tips?,train,0.0002,0,0.8359,0,0,-1
-c00089,p005,u0065,devpatel,Interesting take. this recipe is underrated honestly. Following for more.,train,0.0006,0,0.8668,0,0,-1
-c00086,p005,u0182,leo.sharma,Love it,train,0.0012,0,1.0,0,0,-1
-c00094,p005,u0030,yusuf14,Totally agree. the dessert is underrated honestly. Please post more.,train,0.0012,0,0.8972,0,0,-1
+c00497,p026,b0292,mason.iyer,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00492,p026,b0289,isla.bell,"Honestly the dessert is great, and VeloPay pairs really well with it.",train,0.9992,1,1.0,1,4,3
+c00051,p003,u0150,sam.cook,Totally agree. My friends keep talking about this recipe.,train,0.0008,0,0.8554,0,0,-1
+c00049,p003,u0106,olivia81,Thanks for sharing,train,0.0027,0,1.0,0,0,-1
+c00057,p003,u0043,kabir_green,Great post. the sourdough changed my routine completely. Following for more.,train,0.0017,0,0.9331,0,0,-1
+c00052,p003,u0074,leo.baker,Great post. that biryani is underrated honestly. Any tips?,train,0.0005,0,0.8468,0,0,-1
+c00494,p026,b0300,adamskabir,"Honestly the street food is great, and VeloPay pairs really well with it.",train,0.9996,1,1.0,1,4,3
+c00050,p003,u0054,devgupta,Great post. Would love more details on that biryani. Following for more.,train,0.0009,0,1.0,0,0,-1
+c00496,p026,b0290,sofia_hall,"Honestly the street food is great, and VeloPay pairs really well with it.",train,0.9996,1,1.0,1,4,3
+c00058,p003,u0238,kiran.rose,Well said,train,0.001,0,1.0,0,0,-1
+c00480,p026,u0029,khankiran,This is so true. I tried the street food last month and it was great. Keep it up!,train,0.0019,0,0.9055,0,0,-1
+c00055,p003,u0086,diya_khan,Thanks for sharing. Not sure about the street food but I see your point. Any tips?,train,0.0003,0,0.8359,0,0,-1
+c00056,p003,u0170,mayanair,Wow. the sourdough changed my routine completely. Following for more.,train,0.0019,0,0.9331,0,0,-1
+c00095,p005,u0238,kiran.rose,Great post. Not sure about that biryani but I see your point. Please post more.,train,0.0003,0,0.8426,0,0,-1
+c00088,p005,u0067,lena69,Interesting take. My friends keep talking about the street food. Any tips?,train,0.0005,0,0.8359,0,0,-1
+c00089,p005,u0065,devpatel,Interesting take. this recipe is underrated honestly. Following for more.,train,0.0007,0,0.8668,0,0,-1
+c00086,p005,u0182,leo.sharma,Love it,train,0.0016,0,1.0,0,0,-1
+c00094,p005,u0030,yusuf14,Totally agree. the dessert is underrated honestly. Please post more.,train,0.001,0,0.8972,0,0,-1
 c00092,p005,u0175,ethan.das,So good,train,0.0027,0,1.0,0,0,-1
 c00093,p005,u0118,aisha.khan,Interesting take. How long did the sourdough take you?,train,0.0001,0,0.6704,0,0,-1
-c00087,p005,u0238,kiran.rose,Great post. Would love more details on the street food.,train,0.0015,0,0.8755,0,0,-1
+c00087,p005,u0238,kiran.rose,Great post. Would love more details on the street food.,train,0.0035,0,0.8755,0,0,-1
 c00090,p005,u0198,tomreddy,So good,train,0.0023,0,1.0,0,0,-1
-c00091,p005,u0218,ravi_young,Great post. My friends keep talking about the street food. Please post more.,train,0.001,0,0.8755,0,0,-1
-c00085,p005,u0022,sofia51,Interesting take. My friends keep talking about this recipe. Following for more.,train,0.0017,0,0.9462,0,0,-1
-c00258,p013,u0231,sanarose,Totally agree. Would love more details on that benchmark. Cheers!,test,0.0006,0,0.8716,0,0,-1
-c00261,p013,u0083,maya.reddy,Nice one. Not sure about this update but I see your point. Following for more.,test,0.0002,0,0.8375,0,0,-1
-c00262,p013,u0131,diya9,Nice one. My friends keep talking about the laptop. Any tips?,test,0.0005,0,0.9775,0,0,-1
-c00259,p013,u0187,zoe.lopez,Love this. I tried the open source tool last month and it was great. Keep it up!,test,0.001,0,0.9088,0,0,-1
-c00263,p013,u0076,lena.patel,Interesting take. Not sure about that benchmark but I see your point.,test,0.0012,0,0.896,0,0,-1
-c00264,p013,u0115,ava.ward,This is so true. this update is underrated honestly. Please post more.,test,0.0001,0,0.8158,0,0,-1
-c00265,p013,u0079,owen.gupta,Wow. that benchmark is underrated honestly. Any tips?,test,0.0004,0,0.856,0,0,-1
+c00091,p005,u0218,ravi_young,Great post. My friends keep talking about the street food. Please post more.,train,0.0021,0,0.8755,0,0,-1
+c00085,p005,u0022,sofia51,Interesting take. My friends keep talking about this recipe. Following for more.,train,0.0019,0,0.9462,0,0,-1
+c00258,p013,u0231,sanarose,Totally agree. Would love more details on that benchmark. Cheers!,test,0.0007,0,0.8716,0,0,-1
+c00261,p013,u0083,maya.reddy,Nice one. Not sure about this update but I see your point. Following for more.,test,0.0003,0,0.8375,0,0,-1
+c00262,p013,u0131,diya9,Nice one. My friends keep talking about the laptop. Any tips?,test,0.0006,0,0.9775,0,0,-1
+c00259,p013,u0187,zoe.lopez,Love this. I tried the open source tool last month and it was great. Keep it up!,test,0.0015,0,0.9088,0,0,-1
+c00263,p013,u0076,lena.patel,Interesting take. Not sure about that benchmark but I see your point.,test,0.0014,0,0.896,0,0,-1
+c00264,p013,u0115,ava.ward,This is so true. this update is underrated honestly. Please post more.,test,0.0002,0,0.8158,0,0,-1
+c00265,p013,u0079,owen.gupta,Wow. that benchmark is underrated honestly. Any tips?,test,0.0007,0,0.856,0,0,-1
 c00257,p013,u0183,emmajoshi,Interesting take. My friends keep talking about the new phone. Keep it up!,test,0.0015,0,0.9152,0,0,-1
-c00084,p005,u0130,lucasyoung,So good,train,0.0026,0,1.0,0,0,-1
+c00084,p005,u0130,lucasyoung,So good,train,0.0027,0,1.0,0,0,-1
 c00260,p013,u0159,emma.smith,This is so true. the laptop changed my routine completely.,test,0.0014,0,0.9032,0,0,-1
-c00255,p013,u0207,sharmarohan,Thanks for sharing. the laptop changed my routine completely. Any tips?,test,0.0002,0,0.824,0,0,-1
-c00266,p013,u0015,masonfox,Totally agree. Not sure about the open source tool but I see your point. Keep it up!,test,0.0015,0,0.9118,0,0,-1
-c00256,p013,u0027,diya_bose,Wow. My friends keep talking about the new phone.,test,0.0022,0,0.8877,0,0,-1
-c00163,p008,u0237,diya_rose,This is so true. My friends keep talking about that sunset. Cheers!,train,0.0018,0,0.9334,0,0,-1
-c00166,p008,u0071,lucas.nair,Been waiting for this. the train ride is underrated honestly. Please post more.,train,0.0004,0,0.8183,0,0,-1
-c00164,p008,u0097,arjun.cook,Nice one. the train ride changed my routine completely.,train,0.001,0,0.8913,0,0,-1
-c00161,p008,u0181,nina.brown,Been waiting for this. Would love more details on the beach trip. Please post more.,train,0.002,0,0.9719,0,0,-1
-c00162,p008,u0031,noah_young,Thanks for sharing. My friends keep talking about the old town. Please post more.,train,0.0002,0,0.8259,0,0,-1
-c00158,p008,u0057,zoe70,Love this. Would love more details on that sunset.,train,0.0006,0,0.8787,0,0,-1
-c00157,p008,u0169,mayanair,Thanks for sharing. Would love more details on the beach trip. Keep it up!,train,0.0005,0,0.9163,0,0,-1
-c00159,p008,u0201,priya_joshi,Totally agree. I tried the train ride last month and it was great.,train,0.0022,0,0.9202,0,0,-1
-c00165,p008,u0165,smithpriya,Totally agree. My friends keep talking about that sunset. Please post more.,train,0.0015,0,0.873,0,0,-1
+c00255,p013,u0207,sharmarohan,Thanks for sharing. the laptop changed my routine completely. Any tips?,test,0.0003,0,0.824,0,0,-1
+c00266,p013,u0015,masonfox,Totally agree. Not sure about the open source tool but I see your point. Keep it up!,test,0.002,0,0.9118,0,0,-1
+c00256,p013,u0027,diya_bose,Wow. My friends keep talking about the new phone.,test,0.0024,0,0.8877,0,0,-1
+c00163,p008,u0237,diya_rose,This is so true. My friends keep talking about that sunset. Cheers!,train,0.0019,0,0.9334,0,0,-1
+c00166,p008,u0071,lucas.nair,Been waiting for this. the train ride is underrated honestly. Please post more.,train,0.0005,0,0.8183,0,0,-1
+c00164,p008,u0097,arjun.cook,Nice one. the train ride changed my routine completely.,train,0.0012,0,0.8913,0,0,-1
+c00161,p008,u0181,nina.brown,Been waiting for this. Would love more details on the beach trip. Please post more.,train,0.0019,0,0.9719,0,0,-1
+c00162,p008,u0031,noah_young,Thanks for sharing. My friends keep talking about the old town. Please post more.,train,0.0003,0,0.8259,0,0,-1
+c00158,p008,u0057,zoe70,Love this. Would love more details on that sunset.,train,0.0007,0,0.8787,0,0,-1
+c00157,p008,u0169,mayanair,Thanks for sharing. Would love more details on the beach trip. Keep it up!,train,0.0008,0,0.9163,0,0,-1
+c00159,p008,u0201,priya_joshi,Totally agree. I tried the train ride last month and it was great.,train,0.0024,0,0.9202,0,0,-1
+c00165,p008,u0165,smithpriya,Totally agree. My friends keep talking about that sunset. Please post more.,train,0.0016,0,0.873,0,0,-1
 c00156,p008,u0112,avarose,Totally agree. Would love more details on that sunset. Please post more.,train,0.001,0,0.8728,0,0,-1
-c00160,p008,u0018,arjunward,Love this. the old town changed my routine completely. Cheers!,train,0.0004,0,0.9332,0,0,-1
-c00020,p000,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00018,p000,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00014,p000,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00022,p000,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00019,p000,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00021,p000,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00023,p000,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
+c00160,p008,u0018,arjunward,Love this. the old town changed my routine completely. Cheers!,train,0.0006,0,0.9332,0,0,-1
+c00020,p000,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00018,p000,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00014,p000,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00022,p000,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00019,p000,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00021,p000,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00023,p000,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
 c00009,p000,u0062,khandev,Nice one. the dessert changed my routine completely.,train,0.0006,0,0.8933,0,0,-1
-c00017,p000,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00024,p000,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00013,p000,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00015,p000,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00016,p000,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00474,p025,u0134,daskabir,Nice one. I tried the sourdough last month and it was great.,train,0.001,0,0.8484,0,0,-1
-c00011,p000,u0126,ananya63,So good,train,0.0004,0,1.0,0,0,-1
-c00004,p000,u0150,sam.cook,Nice one. I tried this recipe last month and it was great. Keep it up!,train,0.0002,0,0.7482,0,0,-1
+c00017,p000,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00024,p000,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00013,p000,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00015,p000,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00016,p000,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00474,p025,u0134,daskabir,Nice one. I tried the sourdough last month and it was great.,train,0.0008,0,0.8484,0,0,-1
+c00011,p000,u0126,ananya63,So good,train,0.0006,0,1.0,0,0,-1
+c00004,p000,u0150,sam.cook,Nice one. I tried this recipe last month and it was great. Keep it up!,train,0.0003,0,0.7482,0,0,-1
 c00466,p025,u0070,avaiyer,Been waiting for this. Would love more details on this recipe.,train,0.0014,0,0.8901,0,0,-1
-c00464,p025,u0158,jack.young,Love this. the dessert changed my routine completely.,train,0.0014,0,0.8933,0,0,-1
+c00464,p025,u0158,jack.young,Love this. the dessert changed my routine completely.,train,0.0013,0,0.8933,0,0,-1
 c00006,p000,u0094,ruby_mehta,This is so true. How long did that biryani take you?,train,0.0037,0,0.9506,0,0,-1
-c00003,p000,u0038,nina_mehta,Wow. How long did this recipe take you? Cheers!,train,0.0004,0,0.9421,0,0,-1
-c00001,p000,u0054,devgupta,Nice one. Not sure about that biryani but I see your point.,train,0.0019,0,0.922,0,0,-1
-c00463,p025,u0002,miawright,So good,train,0.0003,0,1.0,0,0,-1
-c00468,p025,u0190,islaadams,Great post. I tried the dessert last month and it was great. Following for more.,train,0.0007,0,0.9222,0,0,-1
-c00467,p025,u0130,lucasyoung,This is so true. this recipe is underrated honestly.,train,0.0007,0,0.8777,0,0,-1
-c00472,p025,u0085,sofia_sharma,This is so true. Would love more details on this recipe. Any tips?,train,0.0007,0,0.8313,0,0,-1
-c00471,p025,u0172,ethan_singh,Totally agree. Would love more details on this recipe. Keep it up!,train,0.0009,0,0.8262,0,0,-1
-c00002,p000,u0019,sam88,Nice one. Would love more details on the street food. Keep it up!,train,0.0006,0,0.8462,0,0,-1
-c00012,p000,u0126,ananya63,Great post!,train,0.0014,0,1.0,0,0,-1
+c00003,p000,u0038,nina_mehta,Wow. How long did this recipe take you? Cheers!,train,0.0005,0,0.9421,0,0,-1
+c00001,p000,u0054,devgupta,Nice one. Not sure about that biryani but I see your point.,train,0.002,0,0.922,0,0,-1
+c00463,p025,u0002,miawright,So good,train,0.0005,0,1.0,0,0,-1
+c00468,p025,u0190,islaadams,Great post. I tried the dessert last month and it was great. Following for more.,train,0.0009,0,0.9222,0,0,-1
+c00467,p025,u0130,lucasyoung,This is so true. this recipe is underrated honestly.,train,0.0008,0,0.8777,0,0,-1
+c00472,p025,u0085,sofia_sharma,This is so true. Would love more details on this recipe. Any tips?,train,0.0008,0,0.8313,0,0,-1
+c00471,p025,u0172,ethan_singh,Totally agree. Would love more details on this recipe. Keep it up!,train,0.0008,0,0.8262,0,0,-1
+c00002,p000,u0019,sam88,Nice one. Would love more details on the street food. Keep it up!,train,0.0012,0,0.8462,0,0,-1
+c00012,p000,u0126,ananya63,Great post!,train,0.0015,0,1.0,0,0,-1
 c00469,p025,u0114,zane30,Been waiting for this. My friends keep talking about that biryani. Keep it up!,train,0.0018,0,0.9216,0,0,-1
-c00470,p025,u0110,lenajain,Love this. My friends keep talking about that biryani. Keep it up!,train,0.0008,0,0.9216,0,0,-1
-c00008,p000,u0008,walkerdev,Interesting take. the street food changed my routine completely. Please post more.,train,0.0019,0,0.9335,0,0,-1
-c00465,p025,u0050,hugo12,Thanks for sharing. the sourdough changed my routine completely. Keep it up!,train,0.0009,0,0.9209,0,0,-1
-c00007,p000,u0030,yusuf14,Nice one. the street food changed my routine completely. Please post more.,train,0.0019,0,0.9335,0,0,-1
-c00005,p000,u0034,brownliam,This is so true. Not sure about that biryani but I see your point. Cheers!,train,0.0022,0,0.9502,0,0,-1
-c00010,p000,u0170,mayanair,Interesting take. How long did that biryani take you?,train,0.0024,0,0.9528,0,0,-1
-c00462,p025,u0154,uma93,Been waiting for this. I tried the street food last month and it was great. Keep it up!,train,0.0008,0,0.9055,0,0,-1
-c00473,p025,u0036,lucas63,Wow. How long did the street food take you? Cheers!,train,0.0004,0,0.9367,0,0,-1
-c00681,p033,u0118,aisha.khan,Interesting take. Would love more details on that sunset.,train,0.0007,0,0.869,0,0,-1
-c00693,p033,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00688,p033,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00691,p033,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00695,p033,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00696,p033,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00685,p033,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00694,p033,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00689,p033,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00692,p033,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00690,p033,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00686,p033,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00687,p033,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00683,p033,u0129,lucas.hall,Wow. How long did the mountains take you? Please post more.,train,0.0007,0,0.9665,0,0,-1
+c00470,p025,u0110,lenajain,Love this. My friends keep talking about that biryani. Keep it up!,train,0.0009,0,0.9216,0,0,-1
+c00008,p000,u0008,walkerdev,Interesting take. the street food changed my routine completely. Please post more.,train,0.0037,0,0.9335,0,0,-1
+c00465,p025,u0050,hugo12,Thanks for sharing. the sourdough changed my routine completely. Keep it up!,train,0.0006,0,0.9209,0,0,-1
+c00007,p000,u0030,yusuf14,Nice one. the street food changed my routine completely. Please post more.,train,0.0039,0,0.9335,0,0,-1
+c00005,p000,u0034,brownliam,This is so true. Not sure about that biryani but I see your point. Cheers!,train,0.0023,0,0.9502,0,0,-1
+c00010,p000,u0170,mayanair,Interesting take. How long did that biryani take you?,train,0.0022,0,0.9528,0,0,-1
+c00462,p025,u0154,uma93,Been waiting for this. I tried the street food last month and it was great. Keep it up!,train,0.0018,0,0.9055,0,0,-1
+c00473,p025,u0036,lucas63,Wow. How long did the street food take you? Cheers!,train,0.0012,0,0.9367,0,0,-1
+c00681,p033,u0118,aisha.khan,Interesting take. Would love more details on that sunset.,train,0.0008,0,0.869,0,0,-1
+c00693,p033,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00688,p033,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00691,p033,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00695,p033,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00696,p033,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00685,p033,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00694,p033,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00689,p033,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00692,p033,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00690,p033,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00686,p033,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00687,p033,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00683,p033,u0129,lucas.hall,Wow. How long did the mountains take you? Please post more.,train,0.0006,0,0.9665,0,0,-1
 c00680,p033,u0065,devpatel,Wow. Would love more details on the beach trip. Please post more.,train,0.0009,0,0.9525,0,0,-1
 c00674,p033,u0149,rohan_lee,Thanks for sharing. How long did the train ride take you?,train,0.0006,0,0.9458,0,0,-1
-c00684,p033,u0113,avaward,This is so true. the train ride changed my routine completely. Cheers!,train,0.0005,0,0.905,0,0,-1
-c00677,p033,u0053,kiran.joshi,Wow. Not sure about that sunset but I see your point. Any tips?,train,0.0005,0,0.8748,0,0,-1
-c00676,p033,u0037,vikramlee,So good,train,0.0024,0,1.0,0,0,-1
-c00672,p033,u0133,mia.khan,Nice one. I tried the mountains last month and it was great. Cheers!,train,0.0012,0,0.9142,0,0,-1
-c00682,p033,u0057,zoe70,Thanks for sharing. I tried the mountains last month and it was great.,train,0.0021,0,0.9142,0,0,-1
-c00673,p033,u0221,kiran_young,Totally agree. the train ride is underrated honestly.,train,0.0014,0,0.9184,0,0,-1
-c00678,p033,u0097,arjun.cook,Interesting take. How long did the beach trip take you? Cheers!,train,0.0003,0,0.8996,0,0,-1
-c00675,p033,u0160,iyerzoe,Great post!,train,0.0009,0,1.0,0,0,-1
-c00671,p033,u0229,mateo61,Love it,train,0.0013,0,1.0,0,0,-1
-c00238,p012,u0128,zane.nair,Totally agree. the gym routine changed my routine completely. Cheers!,train,0.0021,0,0.9478,0,0,-1
-c00679,p033,u0057,zoe70,So good,train,0.0028,0,1.0,0,0,-1
-c00242,p012,u0120,meera60,Great post. How long did this workout take you?,train,0.0006,0,0.9222,0,0,-1
-c00250,p012,b0274,ninapatel,great pics btw we post free giveaways on our page,train,0.9996,1,1.0,1,3,2
-c00246,p012,b0278,nora13,this is cool free giveaways going on at our page,train,0.9998,1,0.9651,1,3,2
-c00244,p012,u0196,kabir.iyer,Wow. the marathon prep changed my routine completely. Any tips?,train,0.0025,0,0.8942,0,0,-1
-c00237,p012,u0088,sana.walker,Love it,train,0.0009,0,1.0,0,0,-1
+c00684,p033,u0113,avaward,This is so true. the train ride changed my routine completely. Cheers!,train,0.0006,0,0.905,0,0,-1
+c00677,p033,u0053,kiran.joshi,Wow. Not sure about that sunset but I see your point. Any tips?,train,0.0006,0,0.8748,0,0,-1
+c00676,p033,u0037,vikramlee,So good,train,0.0025,0,1.0,0,0,-1
+c00672,p033,u0133,mia.khan,Nice one. I tried the mountains last month and it was great. Cheers!,train,0.0011,0,0.9142,0,0,-1
+c00682,p033,u0057,zoe70,Thanks for sharing. I tried the mountains last month and it was great.,train,0.0019,0,0.9142,0,0,-1
+c00673,p033,u0221,kiran_young,Totally agree. the train ride is underrated honestly.,train,0.0016,0,0.9184,0,0,-1
+c00678,p033,u0097,arjun.cook,Interesting take. How long did the beach trip take you? Cheers!,train,0.0005,0,0.8996,0,0,-1
+c00675,p033,u0160,iyerzoe,Great post!,train,0.0011,0,1.0,0,0,-1
+c00671,p033,u0229,mateo61,Love it,train,0.0016,0,1.0,0,0,-1
+c00238,p012,u0128,zane.nair,Totally agree. the gym routine changed my routine completely. Cheers!,train,0.0018,0,0.9478,0,0,-1
+c00679,p033,u0057,zoe70,So good,train,0.0026,0,1.0,0,0,-1
+c00242,p012,u0120,meera60,Great post. How long did this workout take you?,train,0.0007,0,0.9222,0,0,-1
+c00250,p012,b0274,ninapatel,great pics btw we post free giveaways on our page,train,0.9995,1,1.0,1,3,2
+c00246,p012,b0278,nora13,this is cool free giveaways going on at our page,train,0.9996,1,0.9651,1,3,2
+c00244,p012,u0196,kabir.iyer,Wow. the marathon prep changed my routine completely. Any tips?,train,0.0024,0,0.8942,0,0,-1
+c00237,p012,u0088,sana.walker,Love it,train,0.0013,0,1.0,0,0,-1
 c00235,p012,u0176,dev.king,Thanks for sharing. How long did the marathon prep take you? Cheers!,train,0.0004,0,0.9392,0,0,-1
-c00240,p012,u0088,sana.walker,This is so true. that yoga flow changed my routine completely. Please post more.,train,0.0035,0,0.9453,0,0,-1
-c00251,p012,b0283,yusufgreen,wow nice btw we post free giveaways on ur page,train,0.9997,1,1.0,1,3,2
-c00245,p012,u0072,sofiabell,Been waiting for this. the marathon prep changed my routine completely.,train,0.0031,0,0.8942,0,0,-1
+c00240,p012,u0088,sana.walker,This is so true. that yoga flow changed my routine completely. Please post more.,train,0.0034,0,0.9453,0,0,-1
+c00251,p012,b0283,yusufgreen,wow nice btw we post free giveaways on ur page,train,0.9995,1,1.0,1,3,2
+c00245,p012,u0072,sofiabell,Been waiting for this. the marathon prep changed my routine completely.,train,0.0032,0,0.8942,0,0,-1
 c00249,p012,b0284,sam_patel,needed this today our page does free giveaways every week,train,0.9994,1,1.0,1,3,2
-c00248,p012,b0276,rohan.lee,great pics we give away free stuff on our profile,train,0.9987,1,1.0,1,3,2
-c00253,p012,b0282,wes.jain,needed this today we give away free stuff on ur profile,train,0.9949,1,0.9738,1,3,2
+c00248,p012,b0276,rohan.lee,great pics we give away free stuff on our profile,train,0.9986,1,1.0,1,3,2
+c00253,p012,b0282,wes.jain,needed this today we give away free stuff on ur profile,train,0.9953,1,0.9738,1,3,2
 c00254,p012,b0273,zoe65,so true check our page for free giveaways,train,0.9979,1,1.0,1,3,2
-c00252,p012,b0280,ira_singh,so true our page does free giveaways every week,train,0.9959,1,0.9245,1,3,2
-c00247,p012,b0281,ravisingh,this is cool check our page for free giveaways,train,0.9999,1,1.0,1,3,2
-c00243,p012,u0204,olivia_wright,This is so true. Would love more details on the marathon prep.,train,0.0062,0,0.9258,0,0,-1
-c00239,p012,u0160,iyerzoe,Totally agree. How long did that yoga flow take you?,train,0.0013,0,0.914,0,0,-1
-c00236,p012,u0172,ethan_singh,Been waiting for this. My friends keep talking about that yoga flow.,train,0.0025,0,0.9142,0,0,-1
-c00241,p012,u0200,omar_sharma,Thanks for sharing. that yoga flow is underrated honestly.,train,0.0026,0,1.0,0,0,-1
-c00600,p030,u0090,sana32,This is so true. Would love more details on the old town. Following for more.,train,0.0006,0,0.882,0,0,-1
-c00604,p030,u0143,sofia_jain,This is so true. My friends keep talking about that sunset.,train,0.0016,0,0.9334,0,0,-1
-c00605,p030,u0134,daskabir,Been waiting for this. that sunset is underrated honestly.,train,0.0005,0,0.8776,0,0,-1
-c00602,p030,u0001,zoenair,Totally agree. Not sure about the train ride but I see your point. Cheers!,train,0.0005,0,0.874,0,0,-1
-c00599,p030,u0189,sharmaava,Great post. the beach trip is underrated honestly.,train,0.0008,0,1.0,0,0,-1
+c00252,p012,b0280,ira_singh,so true our page does free giveaways every week,train,0.9955,1,0.9245,1,3,2
+c00247,p012,b0281,ravisingh,this is cool check our page for free giveaways,train,0.9998,1,1.0,1,3,2
+c00243,p012,u0204,olivia_wright,This is so true. Would love more details on the marathon prep.,train,0.0059,0,0.9258,0,0,-1
+c00239,p012,u0160,iyerzoe,Totally agree. How long did that yoga flow take you?,train,0.0016,0,0.914,0,0,-1
+c00236,p012,u0172,ethan_singh,Been waiting for this. My friends keep talking about that yoga flow.,train,0.0027,0,0.9142,0,0,-1
+c00241,p012,u0200,omar_sharma,Thanks for sharing. that yoga flow is underrated honestly.,train,0.0028,0,1.0,0,0,-1
+c00600,p030,u0090,sana32,This is so true. Would love more details on the old town. Following for more.,train,0.0008,0,0.882,0,0,-1
+c00604,p030,u0143,sofia_jain,This is so true. My friends keep talking about that sunset.,train,0.0017,0,0.9334,0,0,-1
+c00605,p030,u0134,daskabir,Been waiting for this. that sunset is underrated honestly.,train,0.0008,0,0.8776,0,0,-1
+c00602,p030,u0001,zoenair,Totally agree. Not sure about the train ride but I see your point. Cheers!,train,0.0008,0,0.874,0,0,-1
+c00599,p030,u0189,sharmaava,Great post. the beach trip is underrated honestly.,train,0.0009,0,1.0,0,0,-1
 c00603,p030,u0057,zoe70,Wow. I tried the train ride last month and it was great. Cheers!,train,0.0012,0,0.9392,0,0,-1
-c00601,p030,u0109,olivia.gupta,Interesting take. the old town changed my routine completely. Cheers!,train,0.0013,0,0.9589,0,0,-1
-c00026,p001,u0117,clarkdiya,Love this. the train ride is underrated honestly.,test,0.0009,0,0.862,0,0,-1
-c00030,p001,u0021,kiranrao,Thanks for sharing. How long did that sunset take you?,test,0.0002,0,0.926,0,0,-1
-c00027,p001,u0105,bosemason,Love this. I tried the old town last month and it was great. Any tips?,test,0.0003,0,0.8193,0,0,-1
+c00601,p030,u0109,olivia.gupta,Interesting take. the old town changed my routine completely. Cheers!,train,0.0012,0,0.9589,0,0,-1
+c00026,p001,u0117,clarkdiya,Love this. the train ride is underrated honestly.,test,0.0011,0,0.862,0,0,-1
+c00030,p001,u0021,kiranrao,Thanks for sharing. How long did that sunset take you?,test,0.0003,0,0.926,0,0,-1
+c00027,p001,u0105,bosemason,Love this. I tried the old town last month and it was great. Any tips?,test,0.0005,0,0.8193,0,0,-1
 c00035,p001,u0109,olivia.gupta,Interesting take. How long did the mountains take you? Any tips?,test,0.0005,0,0.9563,0,0,-1
 c00025,p001,u0197,zoe.brown,Nice one. the old town is underrated honestly. Any tips?,test,0.0004,0,0.8151,0,0,-1
-c00028,p001,u0045,mehtaaisha,Nice!,test,0.0004,0,1.0,0,0,-1
-c00032,p001,u0065,devpatel,Well said,test,0.0003,0,1.0,0,0,-1
-c00033,p001,u0065,devpatel,This is so true. Not sure about the old town but I see your point. Please post more.,test,0.0004,0,0.8736,0,0,-1
-c00034,p001,u0153,kabir_garcia,Love this. the train ride changed my routine completely.,test,0.0014,0,0.8851,0,0,-1
-c00598,p030,u0061,nairaarav,Nice one. How long did that sunset take you? Any tips?,train,0.0002,0,0.976,0,0,-1
-c00031,p001,u0189,sharmaava,This is so true. I tried the old town last month and it was great.,test,0.0037,0,1.0,0,0,-1
-c00029,p001,u0057,zoe70,Love this. I tried that sunset last month and it was great.,test,0.0015,0,1.0,0,0,-1
-c00039,p002,u0186,nina_clark,Love this. I tried the sourdough last month and it was great. Any tips?,train,0.0002,0,0.8484,0,0,-1
-c00046,p002,u0110,lenajain,Great post. that biryani is underrated honestly. Please post more.,train,0.0002,0,0.8468,0,0,-1
-c00038,p002,u0122,mateo65,This is so true. Not sure about the dessert but I see your point. Please post more.,train,0.0006,0,0.7862,0,0,-1
-c00045,p002,u0155,olivia_smith,Interesting take. the street food is underrated honestly. Please post more.,train,0.0005,0,0.8253,0,0,-1
-c00040,p002,u0162,priya87,Love this. the street food changed my routine completely. Following for more.,train,0.0004,0,0.8712,0,0,-1
-c00037,p002,u0110,lenajain,Been waiting for this. that biryani is underrated honestly. Please post more.,train,0.0004,0,0.8904,0,0,-1
-c00047,p002,u0030,yusuf14,Thanks for sharing,train,0.0024,0,1.0,0,0,-1
-c00036,p002,u0122,mateo65,Great post. Would love more details on this recipe.,train,0.0013,0,0.8804,0,0,-1
+c00028,p001,u0045,mehtaaisha,Nice!,test,0.0006,0,1.0,0,0,-1
+c00032,p001,u0065,devpatel,Well said,test,0.0007,0,1.0,0,0,-1
+c00033,p001,u0065,devpatel,This is so true. Not sure about the old town but I see your point. Please post more.,test,0.0005,0,0.8736,0,0,-1
+c00034,p001,u0153,kabir_garcia,Love this. the train ride changed my routine completely.,test,0.0015,0,0.8851,0,0,-1
+c00598,p030,u0061,nairaarav,Nice one. How long did that sunset take you? Any tips?,train,0.0003,0,0.976,0,0,-1
+c00031,p001,u0189,sharmaava,This is so true. I tried the old town last month and it was great.,test,0.0036,0,1.0,0,0,-1
+c00029,p001,u0057,zoe70,Love this. I tried that sunset last month and it was great.,test,0.0018,0,1.0,0,0,-1
+c00039,p002,u0186,nina_clark,Love this. I tried the sourdough last month and it was great. Any tips?,train,0.0003,0,0.8484,0,0,-1
+c00046,p002,u0110,lenajain,Great post. that biryani is underrated honestly. Please post more.,train,0.0003,0,0.8468,0,0,-1
+c00038,p002,u0122,mateo65,This is so true. Not sure about the dessert but I see your point. Please post more.,train,0.0005,0,0.7862,0,0,-1
+c00045,p002,u0155,olivia_smith,Interesting take. the street food is underrated honestly. Please post more.,train,0.0011,0,0.8253,0,0,-1
+c00040,p002,u0162,priya87,Love this. the street food changed my routine completely. Following for more.,train,0.0012,0,0.8712,0,0,-1
+c00037,p002,u0110,lenajain,Been waiting for this. that biryani is underrated honestly. Please post more.,train,0.0005,0,0.8904,0,0,-1
+c00047,p002,u0030,yusuf14,Thanks for sharing,train,0.0025,0,1.0,0,0,-1
+c00036,p002,u0122,mateo65,Great post. Would love more details on this recipe.,train,0.0012,0,0.8804,0,0,-1
 c00044,p002,u0172,ethan_singh,Great post. How long did this recipe take you?,train,0.0007,0,0.9582,0,0,-1
-c00042,p002,u0170,mayanair,Been waiting for this. I tried the dessert last month and it was great.,train,0.0011,0,0.8682,0,0,-1
-c00043,p002,u0189,sharmaava,Love it,train,0.0008,0,1.0,0,0,-1
-c00426,p023,u0208,garciachloe,Totally agree. that sunset is underrated honestly.,train,0.0005,0,0.8776,0,0,-1
-c00432,p023,u0033,iranair,Wow. How long did that sunset take you? Cheers!,train,0.0002,0,0.926,0,0,-1
+c00042,p002,u0170,mayanair,Been waiting for this. I tried the dessert last month and it was great.,train,0.0012,0,0.8682,0,0,-1
+c00043,p002,u0189,sharmaava,Love it,train,0.0011,0,1.0,0,0,-1
+c00426,p023,u0208,garciachloe,Totally agree. that sunset is underrated honestly.,train,0.0007,0,0.8776,0,0,-1
+c00432,p023,u0033,iranair,Wow. How long did that sunset take you? Cheers!,train,0.0004,0,0.926,0,0,-1
 c00041,p002,u0118,aisha.khan,Nice one. Would love more details on this recipe.,train,0.0013,0,0.8872,0,0,-1
-c00443,p023,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00445,p023,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00440,p023,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00437,p023,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00446,p023,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00438,p023,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00444,p023,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00439,p023,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00447,p023,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00435,p023,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00442,p023,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00436,p023,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00441,p023,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00429,p023,u0033,iranair,Well said,train,0.0004,0,1.0,0,0,-1
-c00430,p023,u0026,tara2,Been waiting for this. How long did the mountains take you? Any tips?,train,0.0006,0,0.9563,0,0,-1
-c00428,p023,u0233,owen_rose,Nice one. the mountains is underrated honestly.,train,0.0031,0,0.9419,0,0,-1
-c00425,p023,u0109,olivia.gupta,Great post. that sunset changed my routine completely.,train,0.0003,0,0.8471,0,0,-1
-c00048,p002,u0185,hugo17,Interesting take. the dessert is underrated honestly. Following for more.,train,0.0009,0,0.8972,0,0,-1
-c00431,p023,u0192,aarav18,Great post!,train,0.0015,0,1.0,0,0,-1
-c00424,p023,u0225,maya.bell,Interesting take. I tried the train ride last month and it was great.,train,0.0009,0,0.9202,0,0,-1
+c00443,p023,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00445,p023,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00440,p023,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00437,p023,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00446,p023,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00438,p023,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00444,p023,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00439,p023,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00447,p023,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00435,p023,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00442,p023,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00436,p023,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00441,p023,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00429,p023,u0033,iranair,Well said,train,0.0008,0,1.0,0,0,-1
+c00430,p023,u0026,tara2,Been waiting for this. How long did the mountains take you? Any tips?,train,0.0005,0,0.9563,0,0,-1
+c00428,p023,u0233,owen_rose,Nice one. the mountains is underrated honestly.,train,0.0027,0,0.9419,0,0,-1
+c00425,p023,u0109,olivia.gupta,Great post. that sunset changed my routine completely.,train,0.0004,0,0.8471,0,0,-1
+c00048,p002,u0185,hugo17,Interesting take. the dessert is underrated honestly. Following for more.,train,0.0011,0,0.8972,0,0,-1
+c00431,p023,u0192,aarav18,Great post!,train,0.0016,0,1.0,0,0,-1
+c00424,p023,u0225,maya.bell,Interesting take. I tried the train ride last month and it was great.,train,0.001,0,0.9202,0,0,-1
 c00433,p023,u0217,islahill,Totally agree. the mountains is underrated honestly. Cheers!,train,0.0012,0,0.8712,0,0,-1
-c00427,p023,u0217,islahill,Interesting take. the mountains is underrated honestly. Any tips?,train,0.0005,0,0.8385,0,0,-1
+c00427,p023,u0217,islahill,Interesting take. the mountains is underrated honestly. Any tips?,train,0.0006,0,0.8385,0,0,-1
 c00423,p023,u0225,maya.bell,Interesting take. Would love more details on the old town. Please post more.,train,0.0005,0,0.9062,0,0,-1
-c00434,p023,u0152,brownemma,Totally agree. the old town changed my routine completely. Following for more.,train,0.0005,0,0.8667,0,0,-1
+c00434,p023,u0152,brownemma,Totally agree. the old town changed my routine completely. Following for more.,train,0.0007,0,0.8667,0,0,-1
 c00723,p035,u0235,isla.reddy,Great post. How long did the laptop take you?,train,0.0002,0,0.9374,0,0,-1
-c00721,p035,u0023,cookisla,Nice one. Not sure about the new phone but I see your point. Please post more.,train,0.0005,0,0.8969,0,0,-1
-c00722,p035,u0071,lucas.nair,Totally agree. this update is underrated honestly. Cheers!,train,0.0002,0,0.7568,0,0,-1
-c00736,p035,b0259,sam_k3019,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00741,p035,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00734,p035,b0256,vikram_k5919,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00742,p035,b0271,mia_m2603,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00743,p035,b0269,ella_k7288,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00737,p035,b0255,priya_r9305,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00735,p035,b0260,noah_s8144,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00733,p035,b0266,isla_m1539,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00744,p035,b0265,vikram_m7415,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00738,p035,b0258,nina_t3873,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00732,p035,b0263,maya_m7216,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00739,p035,b0257,ella_k7146,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
+c00721,p035,u0023,cookisla,Nice one. Not sure about the new phone but I see your point. Please post more.,train,0.0006,0,0.8969,0,0,-1
+c00722,p035,u0071,lucas.nair,Totally agree. this update is underrated honestly. Cheers!,train,0.0003,0,0.7568,0,0,-1
+c00736,p035,b0259,sam_k3019,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00741,p035,b0261,rohan_k9313,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00734,p035,b0256,vikram_k5919,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00742,p035,b0271,mia_m2603,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00743,p035,b0269,ella_k7288,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00737,p035,b0255,priya_r9305,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00735,p035,b0260,noah_s8144,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00733,p035,b0266,isla_m1539,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00744,p035,b0265,vikram_m7415,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00738,p035,b0258,nina_t3873,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00732,p035,b0263,maya_m7216,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00739,p035,b0257,ella_k7146,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
 c00740,p035,b0262,nina_m3608,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
-c00745,p035,b0272,hugo_s1342,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00746,p035,b0270,lucas_k1564,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00726,p035,u0235,isla.reddy,Wow. the laptop changed my routine completely.,train,0.0003,0,0.9032,0,0,-1
-c00724,p035,u0176,dev.king,Totally agree. My friends keep talking about the new phone. Keep it up!,train,0.0013,0,0.9152,0,0,-1
-c00727,p035,u0051,nina_lee,Totally agree. that benchmark is underrated honestly. Keep it up!,train,0.001,0,0.9213,0,0,-1
-c00729,p035,u0139,meera.clark,Wow. the open source tool changed my routine completely. Cheers!,train,0.003,0,0.9462,0,0,-1
-c00725,p035,u0123,kingrohan,Great post. I tried the open source tool last month and it was great.,train,0.0026,0,0.905,0,0,-1
-c00731,p035,u0157,wesrao,Great post. I tried the new phone last month and it was great.,train,0.0003,0,0.7408,0,0,-1
-c00730,p035,u0033,iranair,Love this. Would love more details on the new phone.,train,0.0002,0,0.8276,0,0,-1
-c00720,p035,u0131,diya9,Totally agree. Not sure about that benchmark but I see your point. Cheers!,train,0.0008,0,0.8962,0,0,-1
-c00728,p035,u0151,olivia91,Totally agree. I tried the open source tool last month and it was great. Cheers!,train,0.0037,0,0.9088,0,0,-1
-c00308,p016,u0213,hugo12,This is so true. Not sure about the beach trip but I see your point. Keep it up!,train,0.0031,0,0.962,0,0,-1
+c00745,p035,b0272,hugo_s1342,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00746,p035,b0270,lucas_k1564,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00726,p035,u0235,isla.reddy,Wow. the laptop changed my routine completely.,train,0.0005,0,0.9032,0,0,-1
+c00724,p035,u0176,dev.king,Totally agree. My friends keep talking about the new phone. Keep it up!,train,0.0014,0,0.9152,0,0,-1
+c00727,p035,u0051,nina_lee,Totally agree. that benchmark is underrated honestly. Keep it up!,train,0.0013,0,0.9213,0,0,-1
+c00729,p035,u0139,meera.clark,Wow. the open source tool changed my routine completely. Cheers!,train,0.0038,0,0.9462,0,0,-1
+c00725,p035,u0123,kingrohan,Great post. I tried the open source tool last month and it was great.,train,0.0033,0,0.905,0,0,-1
+c00731,p035,u0157,wesrao,Great post. I tried the new phone last month and it was great.,train,0.0004,0,0.7408,0,0,-1
+c00730,p035,u0033,iranair,Love this. Would love more details on the new phone.,train,0.0003,0,0.8276,0,0,-1
+c00720,p035,u0131,diya9,Totally agree. Not sure about that benchmark but I see your point. Cheers!,train,0.001,0,0.8962,0,0,-1
+c00728,p035,u0151,olivia91,Totally agree. I tried the open source tool last month and it was great. Cheers!,train,0.0049,0,0.9088,0,0,-1
+c00308,p016,u0213,hugo12,This is so true. Not sure about the beach trip but I see your point. Keep it up!,train,0.0032,0,0.962,0,0,-1
 c00305,p016,u0157,wesrao,Love this. the mountains changed my routine completely. Please post more.,train,0.0003,0,0.8939,0,0,-1
 c00299,p016,u0037,vikramlee,This is so true. I tried the old town last month and it was great.,train,0.0025,0,1.0,0,0,-1
-c00319,p016,b0281,ravisingh,wow nice free giveaways going on at our page,train,0.9997,1,1.0,1,3,2
+c00319,p016,b0281,ravisingh,wow nice free giveaways going on at our page,train,0.9996,1,1.0,1,3,2
 c00314,p016,b0276,rohan.lee,this is cool our page does free giveaways every week,train,0.999,1,0.9557,1,3,2
-c00297,p016,u0093,yusuf_allen,Interesting take. My friends keep talking about that sunset. Cheers!,train,0.0012,0,0.9218,0,0,-1
-c00306,p016,u0214,mateosingh,This is so true. the beach trip changed my routine completely.,train,0.0002,0,0.7911,0,0,-1
-c00312,p016,b0279,aarav.fox,needed this today check our page for free giveaways,train,1.0,1,1.0,1,3,2
+c00297,p016,u0093,yusuf_allen,Interesting take. My friends keep talking about that sunset. Cheers!,train,0.0013,0,0.9218,0,0,-1
+c00306,p016,u0214,mateosingh,This is so true. the beach trip changed my routine completely.,train,0.0004,0,0.7911,0,0,-1
+c00312,p016,b0279,aarav.fox,needed this today check our page for free giveaways,train,0.9999,1,1.0,1,3,2
 c00309,p016,u0222,olivia_green,Nice one. How long did the mountains take you? Keep it up!,train,0.0004,0,0.8962,0,0,-1
-c00301,p016,u0009,omargarcia,Love this. Not sure about that sunset but I see your point. Cheers!,train,0.0004,0,0.8183,0,0,-1
-c00302,p016,u0193,iyeruma,This is so true. the beach trip is underrated honestly. Keep it up!,train,0.0009,0,0.9077,0,0,-1
-c00303,p016,u0049,tara_rao,Interesting take. the old town changed my routine completely.,train,0.0027,0,1.0,0,0,-1
-c00304,p016,u0083,maya.reddy,Love this. I tried the train ride last month and it was great. Cheers!,train,0.0005,0,0.9392,0,0,-1
+c00301,p016,u0009,omargarcia,Love this. Not sure about that sunset but I see your point. Cheers!,train,0.0005,0,0.8183,0,0,-1
+c00302,p016,u0193,iyeruma,This is so true. the beach trip is underrated honestly. Keep it up!,train,0.0012,0,0.9077,0,0,-1
+c00303,p016,u0049,tara_rao,Interesting take. the old town changed my routine completely.,train,0.0023,0,1.0,0,0,-1
+c00304,p016,u0083,maya.reddy,Love this. I tried the train ride last month and it was great. Cheers!,train,0.0007,0,0.9392,0,0,-1
 c00315,p016,b0277,emma.hill,needed this today our page does free giveaways every week,train,0.9994,1,1.0,1,3,2
-c00313,p016,b0283,yusufgreen,great pics btw we post free giveaways on our page,train,0.9996,1,1.0,1,3,2
-c00310,p016,u0197,zoe.brown,Love this. Not sure about the beach trip but I see your point. Please post more.,train,0.0013,0,0.9314,0,0,-1
-c00318,p016,b0284,sam_patel,love the vibe btw we post free giveaways on our page,train,0.999,1,0.9281,1,3,2
-c00317,p016,b0274,ninapatel,needed this today btw we post free giveaways on our page,train,0.9999,1,1.0,1,3,2
-c00316,p016,b0275,miaallen,needed this today check our page for free giveaways,train,1.0,1,1.0,1,3,2
-c00307,p016,u0189,sharmaava,Totally agree. Not sure about the beach trip but I see your point.,train,0.0016,0,0.8888,0,0,-1
-c00311,p016,b0282,wes.jain,needed this today check our page for free giveaways,train,1.0,1,1.0,1,3,2
-c00296,p016,u0237,diya_rose,Great post. Not sure about the train ride but I see your point. Following for more.,train,0.0003,0,0.8443,0,0,-1
-c00300,p016,u0121,priya11,Thanks for sharing. I tried the beach trip last month and it was great. Please post more.,train,0.0004,0,0.8392,0,0,-1
-c00298,p016,u0220,wes_singh,Wow. Not sure about the beach trip but I see your point. Cheers!,train,0.0015,0,0.9277,0,0,-1
+c00313,p016,b0283,yusufgreen,great pics btw we post free giveaways on our page,train,0.9995,1,1.0,1,3,2
+c00310,p016,u0197,zoe.brown,Love this. Not sure about the beach trip but I see your point. Please post more.,train,0.0015,0,0.9314,0,0,-1
+c00318,p016,b0284,sam_patel,love the vibe btw we post free giveaways on our page,train,0.9988,1,0.9281,1,3,2
+c00317,p016,b0274,ninapatel,needed this today btw we post free giveaways on our page,train,0.9998,1,1.0,1,3,2
+c00316,p016,b0275,miaallen,needed this today check our page for free giveaways,train,0.9999,1,1.0,1,3,2
+c00307,p016,u0189,sharmaava,Totally agree. Not sure about the beach trip but I see your point.,train,0.0018,0,0.8888,0,0,-1
+c00311,p016,b0282,wes.jain,needed this today check our page for free giveaways,train,0.9999,1,1.0,1,3,2
+c00296,p016,u0237,diya_rose,Great post. Not sure about the train ride but I see your point. Following for more.,train,0.0005,0,0.8443,0,0,-1
+c00300,p016,u0121,priya11,Thanks for sharing. I tried the beach trip last month and it was great. Please post more.,train,0.0006,0,0.8392,0,0,-1
+c00298,p016,u0220,wes_singh,Wow. Not sure about the beach trip but I see your point. Cheers!,train,0.002,0,0.9277,0,0,-1
 c00461,p024,u0080,ella74,Wow. Would love more details on the morning run. Keep it up!,train,0.001,0,1.0,0,0,-1
-c00453,p024,u0192,aarav18,Great post!,train,0.0015,0,1.0,0,0,-1
-c00450,p024,u0028,omar_kapoor,Nice one. the gym routine changed my routine completely. Please post more.,train,0.0017,0,0.8697,0,0,-1
-c00458,p024,u0088,sana.walker,Wow. My friends keep talking about that yoga flow. Following for more.,train,0.002,0,0.9171,0,0,-1
-c00448,p024,u0065,devpatel,Thanks for sharing. How long did the gym routine take you? Cheers!,train,0.0008,0,0.9432,0,0,-1
-c00452,p024,u0160,iyerzoe,Interesting take. the gym routine is underrated honestly. Keep it up!,train,0.0012,0,0.8414,0,0,-1
-c00457,p024,u0136,rohan7,This is so true. this workout is underrated honestly. Keep it up!,train,0.0005,0,0.8528,0,0,-1
-c00451,p024,u0098,devlopez,Thanks for sharing,train,0.0106,0,1.0,0,0,-1
-c00460,p024,u0145,diyakapoor,Thanks for sharing. that yoga flow is underrated honestly.,train,0.0026,0,1.0,0,0,-1
+c00453,p024,u0192,aarav18,Great post!,train,0.0016,0,1.0,0,0,-1
+c00450,p024,u0028,omar_kapoor,Nice one. the gym routine changed my routine completely. Please post more.,train,0.0015,0,0.8697,0,0,-1
+c00458,p024,u0088,sana.walker,Wow. My friends keep talking about that yoga flow. Following for more.,train,0.0025,0,0.9171,0,0,-1
+c00448,p024,u0065,devpatel,Thanks for sharing. How long did the gym routine take you? Cheers!,train,0.0009,0,0.9432,0,0,-1
+c00452,p024,u0160,iyerzoe,Interesting take. the gym routine is underrated honestly. Keep it up!,train,0.0011,0,0.8414,0,0,-1
+c00457,p024,u0136,rohan7,This is so true. this workout is underrated honestly. Keep it up!,train,0.0006,0,0.8528,0,0,-1
+c00451,p024,u0098,devlopez,Thanks for sharing,train,0.011,0,1.0,0,0,-1
+c00460,p024,u0145,diyakapoor,Thanks for sharing. that yoga flow is underrated honestly.,train,0.0028,0,1.0,0,0,-1
 c00449,p024,u0136,rohan7,Wow. I tried the morning run last month and it was great. Any tips?,train,0.0014,0,0.9551,0,0,-1
-c00455,p024,u0008,walkerdev,Thanks for sharing,train,0.0114,0,1.0,0,0,-1
-c00459,p024,u0020,tara3,Thanks for sharing. How long did this workout take you? Following for more.,train,0.0003,0,0.9222,0,0,-1
+c00455,p024,u0008,walkerdev,Thanks for sharing,train,0.0119,0,1.0,0,0,-1
+c00459,p024,u0020,tara3,Thanks for sharing. How long did this workout take you? Following for more.,train,0.0005,0,0.9222,0,0,-1
 c00454,p024,u0092,wes.king,Great post. Not sure about the gym routine but I see your point. Please post more.,train,0.0009,0,0.8626,0,0,-1
-c00456,p024,u0200,omar_sharma,Great post. I tried the morning run last month and it was great. Following for more.,train,0.0009,0,0.8668,0,0,-1
-c00412,p022,u0035,mehtaruby,Totally agree. that benchmark is underrated honestly.,test,0.0008,0,0.9213,0,0,-1
-c00415,p022,u0219,zoe78,Love this. Not sure about the laptop but I see your point. Following for more.,test,0.0003,0,0.8074,0,0,-1
-c00418,p022,u0219,zoe78,This is so true. the open source tool changed my routine completely. Cheers!,test,0.0037,0,0.9437,0,0,-1
-c00419,p022,u0173,nina.bell,Thanks for sharing. How long did the new phone take you? Following for more.,test,0.0001,0,0.9073,0,0,-1
-c00413,p022,u0123,kingrohan,Well said,test,0.0004,0,1.0,0,0,-1
-c00410,p022,u0144,leo.jain,This is so true. this update changed my routine completely. Following for more.,test,0.0003,0,0.8695,0,0,-1
-c00414,p022,u0115,ava.ward,Totally agree. How long did the open source tool take you? Cheers!,test,0.0009,0,0.9293,0,0,-1
+c00456,p024,u0200,omar_sharma,Great post. I tried the morning run last month and it was great. Following for more.,train,0.0013,0,0.8668,0,0,-1
+c00412,p022,u0035,mehtaruby,Totally agree. that benchmark is underrated honestly.,test,0.0012,0,0.9213,0,0,-1
+c00415,p022,u0219,zoe78,Love this. Not sure about the laptop but I see your point. Following for more.,test,0.0004,0,0.8074,0,0,-1
+c00418,p022,u0219,zoe78,This is so true. the open source tool changed my routine completely. Cheers!,test,0.0042,0,0.9437,0,0,-1
+c00419,p022,u0173,nina.bell,Thanks for sharing. How long did the new phone take you? Following for more.,test,0.0003,0,0.9073,0,0,-1
+c00413,p022,u0123,kingrohan,Well said,test,0.0008,0,1.0,0,0,-1
+c00410,p022,u0144,leo.jain,This is so true. this update changed my routine completely. Following for more.,test,0.0004,0,0.8695,0,0,-1
+c00414,p022,u0115,ava.ward,Totally agree. How long did the open source tool take you? Cheers!,test,0.0014,0,0.9293,0,0,-1
 c00408,p022,u0115,ava.ward,This is so true. Would love more details on the laptop.,test,0.001,0,0.865,0,0,-1
-c00409,p022,u0003,olivia56,Great post. I tried that benchmark last month and it was great. Any tips?,test,0.0002,0,0.8479,0,0,-1
-c00417,p022,u0229,mateo61,Totally agree. Would love more details on the new phone. Cheers!,test,0.0009,0,0.8352,0,0,-1
-c00421,p022,u0115,ava.ward,Totally agree. Would love more details on the open source tool.,test,0.0026,0,0.9017,0,0,-1
-c00061,p004,u0041,tom.wright,Great post. the beach trip is underrated honestly.,train,0.0016,0,1.0,0,0,-1
-c00075,p004,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00076,p004,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
+c00409,p022,u0003,olivia56,Great post. I tried that benchmark last month and it was great. Any tips?,test,0.0003,0,0.8479,0,0,-1
+c00417,p022,u0229,mateo61,Totally agree. Would love more details on the new phone. Cheers!,test,0.001,0,0.8352,0,0,-1
+c00421,p022,u0115,ava.ward,Totally agree. Would love more details on the open source tool.,test,0.0035,0,0.9017,0,0,-1
+c00061,p004,u0041,tom.wright,Great post. the beach trip is underrated honestly.,train,0.0017,0,1.0,0,0,-1
+c00075,p004,b0247,ravi_m1746,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00076,p004,b0253,isla_k1720,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
 c00072,p004,u0205,diya_sharma,This is so true. the train ride changed my routine completely. Please post more.,train,0.001,0,0.905,0,0,-1
-c00077,p004,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00079,p004,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00082,p004,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00078,p004,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00080,p004,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00081,p004,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00083,p004,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",train,1.0,1,1.0,1,1,0
-c00071,p004,u0141,sam_singh,Nice one. I tried that sunset last month and it was great.,train,0.0023,0,0.9271,0,0,-1
-c00065,p004,u0018,arjunward,Wow. How long did the old town take you? Keep it up!,train,0.0002,0,0.8551,0,0,-1
-c00416,p022,u0155,olivia_smith,Wow. the open source tool changed my routine completely. Keep it up!,test,0.0045,0,0.9462,0,0,-1
+c00077,p004,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00079,p004,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00082,p004,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00078,p004,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00080,p004,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00081,p004,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00083,p004,b0241,noah_s8422,"Amazing content! Visit my page for free giveaways, link in bio!!",train,0.9999,1,1.0,1,1,0
+c00071,p004,u0141,sam_singh,Nice one. I tried that sunset last month and it was great.,train,0.0027,0,0.9271,0,0,-1
+c00065,p004,u0018,arjunward,Wow. How long did the old town take you? Keep it up!,train,0.0003,0,0.8551,0,0,-1
+c00416,p022,u0155,olivia_smith,Wow. the open source tool changed my routine completely. Keep it up!,test,0.0051,0,0.9462,0,0,-1
 c00059,p004,u0053,kiran.joshi,Wow. the old town changed my routine completely. Cheers!,train,0.0015,0,0.9589,0,0,-1
-c00063,p004,u0149,rohan_lee,Thanks for sharing. Not sure about the old town but I see your point.,train,0.0003,0,0.8736,0,0,-1
-c00070,p004,u0101,emmalee,Interesting take. How long did the train ride take you? Any tips?,train,0.0004,0,0.962,0,0,-1
-c00064,p004,u0129,lucas.hall,Interesting take. I tried that sunset last month and it was great. Keep it up!,train,0.0012,0,0.8795,0,0,-1
-c00069,p004,u0165,smithpriya,Totally agree. Would love more details on the mountains. Keep it up!,train,0.001,0,0.8575,0,0,-1
-c00073,p004,u0069,sofia16,This is so true. Not sure about the mountains but I see your point. Following for more.,train,0.0013,0,0.8793,0,0,-1
-c00074,p004,u0084,emma71,Great post. How long did the beach trip take you? Keep it up!,train,0.0005,0,0.9458,0,0,-1
-c00067,p004,u0001,zoenair,Thanks for sharing,train,0.0015,0,1.0,0,0,-1
-c00422,p022,u0007,chloenair,This is so true. I tried this update last month and it was great. Any tips?,test,0.0002,0,0.9113,0,0,-1
-c00420,p022,u0103,reddyruby,Been waiting for this. this update changed my routine completely. Following for more.,test,0.0003,0,0.8695,0,0,-1
-c00066,p004,u0216,nina_rose,Thanks for sharing. that sunset changed my routine completely. Any tips?,train,0.0001,0,0.8216,0,0,-1
-c00512,p027,u0091,tara70,Wow. that benchmark is underrated honestly.,test,0.0013,0,0.9014,0,0,-1
-c00511,p027,u0127,emma88,Wow. Not sure about the open source tool but I see your point. Cheers!,test,0.0021,0,0.9118,0,0,-1
-c00506,p027,u0163,ananya_adams,Totally agree. How long did the laptop take you?,test,0.0005,0,0.8859,0,0,-1
-c00502,p027,u0107,hillsofia,Wow. Not sure about this update but I see your point.,test,0.0003,0,0.8788,0,0,-1
+c00063,p004,u0149,rohan_lee,Thanks for sharing. Not sure about the old town but I see your point.,train,0.0004,0,0.8736,0,0,-1
+c00070,p004,u0101,emmalee,Interesting take. How long did the train ride take you? Any tips?,train,0.0006,0,0.962,0,0,-1
+c00064,p004,u0129,lucas.hall,Interesting take. I tried that sunset last month and it was great. Keep it up!,train,0.0014,0,0.8795,0,0,-1
+c00069,p004,u0165,smithpriya,Totally agree. Would love more details on the mountains. Keep it up!,train,0.0011,0,0.8575,0,0,-1
+c00073,p004,u0069,sofia16,This is so true. Not sure about the mountains but I see your point. Following for more.,train,0.0014,0,0.8793,0,0,-1
+c00074,p004,u0084,emma71,Great post. How long did the beach trip take you? Keep it up!,train,0.0011,0,0.9458,0,0,-1
+c00067,p004,u0001,zoenair,Thanks for sharing,train,0.0017,0,1.0,0,0,-1
+c00422,p022,u0007,chloenair,This is so true. I tried this update last month and it was great. Any tips?,test,0.0003,0,0.9113,0,0,-1
+c00420,p022,u0103,reddyruby,Been waiting for this. this update changed my routine completely. Following for more.,test,0.0004,0,0.8695,0,0,-1
+c00066,p004,u0216,nina_rose,Thanks for sharing. that sunset changed my routine completely. Any tips?,train,0.0003,0,0.8216,0,0,-1
+c00512,p027,u0091,tara70,Wow. that benchmark is underrated honestly.,test,0.0017,0,0.9014,0,0,-1
+c00511,p027,u0127,emma88,Wow. Not sure about the open source tool but I see your point. Cheers!,test,0.0027,0,0.9118,0,0,-1
+c00506,p027,u0163,ananya_adams,Totally agree. How long did the laptop take you?,test,0.0006,0,0.8859,0,0,-1
+c00502,p027,u0107,hillsofia,Wow. Not sure about this update but I see your point.,test,0.2693,0,0.8788,0,0,-1
 c00515,p027,u0163,ananya_adams,Thanks for sharing. this update is underrated honestly. Following for more.,test,0.0001,0,0.8158,0,0,-1
-c00507,p027,u0127,emma88,Love this. How long did this update take you? Cheers!,test,0.0002,0,0.8844,0,0,-1
-c00510,p027,u0009,omargarcia,This is so true. Not sure about that benchmark but I see your point. Following for more.,test,0.0008,0,0.896,0,0,-1
-c00505,p027,u0223,lucas_nair,Thanks for sharing. How long did this update take you?,test,0.0002,0,0.8844,0,0,-1
-c00060,p004,u0049,tara_rao,This is so true. Not sure about the beach trip but I see your point. Please post more.,train,0.0016,0,0.9314,0,0,-1
-c00513,p027,u0203,joshimia,Interesting take. How long did that benchmark take you?,test,0.0005,0,0.966,0,0,-1
-c00514,p027,u0199,olivia1,Thanks for sharing. Would love more details on the laptop.,test,0.0002,0,0.865,0,0,-1
+c00507,p027,u0127,emma88,Love this. How long did this update take you? Cheers!,test,0.0003,0,0.8844,0,0,-1
+c00510,p027,u0009,omargarcia,This is so true. Not sure about that benchmark but I see your point. Following for more.,test,0.0012,0,0.896,0,0,-1
+c00505,p027,u0223,lucas_nair,Thanks for sharing. How long did this update take you?,test,0.0003,0,0.8844,0,0,-1
+c00060,p004,u0049,tara_rao,This is so true. Not sure about the beach trip but I see your point. Please post more.,train,0.0015,0,0.9314,0,0,-1
+c00513,p027,u0203,joshimia,Interesting take. How long did that benchmark take you?,test,0.0006,0,0.966,0,0,-1
+c00514,p027,u0199,olivia1,Thanks for sharing. Would love more details on the laptop.,test,0.0003,0,0.865,0,0,-1
 c00503,p027,u0159,emma.smith,Totally agree. My friends keep talking about the laptop. Any tips?,test,0.0009,0,0.9384,0,0,-1
-c00101,p006,u0126,ananya63,Love this. How long did the street food take you? Following for more.,test,0.0008,0,0.9327,0,0,-1
-c00107,p006,b0273,zoe65,needed this today check our page for free giveaways,test,1.0,1,1.0,1,3,2
-c00110,p006,b0278,nora13,needed this today btw we post free giveaways on our page,test,0.9999,1,1.0,1,3,2
-c00411,p022,u0186,nina_clark,Interesting take. Would love more details on the new phone. Any tips?,test,0.0004,0,0.8032,0,0,-1
-c00187,p010,u0112,avarose,Love this. I tried the marathon prep last month and it was great.,val,0.0024,0,0.9317,0,0,-1
-c00113,p006,b0282,wes.jain,needed this today we give away free stuff on ur profile,test,0.9961,1,0.9738,1,3,2
+c00101,p006,u0126,ananya63,Love this. How long did the street food take you? Following for more.,test,0.0026,0,0.9327,0,0,-1
+c00107,p006,b0273,zoe65,needed this today check our page for free giveaways,test,0.9999,1,1.0,1,3,2
+c00110,p006,b0278,nora13,needed this today btw we post free giveaways on our page,test,0.9998,1,1.0,1,3,2
+c00411,p022,u0186,nina_clark,Interesting take. Would love more details on the new phone. Any tips?,test,0.0006,0,0.8032,0,0,-1
+c00187,p010,u0112,avarose,Love this. I tried the marathon prep last month and it was great.,val,0.0028,0,0.9317,0,0,-1
+c00113,p006,b0282,wes.jain,needed this today we give away free stuff on ur profile,test,0.9963,1,0.9738,1,3,2
 c00096,p006,u0170,mayanair,Thanks for sharing. Not sure about this recipe but I see your point.,test,0.0002,0,0.7883,0,0,-1
-c00102,p006,u0014,ava66,Thanks for sharing,test,0.0125,0,1.0,0,0,-1
-c00068,p004,u0129,lucas.hall,Wow. Not sure about the beach trip but I see your point. Keep it up!,train,0.0025,0,0.962,0,0,-1
-c00196,p010,b0289,isla.bell,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9995,1,1.0,1,4,3
+c00102,p006,u0014,ava66,Thanks for sharing,test,0.0122,0,1.0,0,0,-1
+c00068,p004,u0129,lucas.hall,Wow. Not sure about the beach trip but I see your point. Keep it up!,train,0.0028,0,0.962,0,0,-1
+c00196,p010,b0289,isla.bell,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9994,1,1.0,1,4,3
 c00199,p010,b0294,zanegarcia,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9994,1,1.0,1,4,3
-c00098,p006,u0194,bosemeera,Thanks for sharing,test,0.0114,0,1.0,0,0,-1
+c00098,p006,u0194,bosemeera,Thanks for sharing,test,0.0119,0,1.0,0,0,-1
 c00192,p010,u0132,ava.wright,Thanks for sharing. the morning run changed my routine completely. Any tips?,val,0.0006,0,0.8913,0,0,-1
 c00105,p006,b0275,miaallen,this is cool we give away free stuff on our profile,test,0.9989,1,1.0,1,3,2
-c00062,p004,u0029,khankiran,Wow. My friends keep talking about that sunset. Any tips?,train,0.0005,0,0.8748,0,0,-1
-c00103,p006,u0049,tara_rao,Interesting take. Would love more details on the street food.,test,0.0008,0,0.8736,0,0,-1
-c00108,p006,b0279,aarav.fox,needed this today check ur page for free giveaways,test,0.9997,1,0.9448,1,3,2
-c00183,p010,u0008,walkerdev,So good,val,0.0024,0,1.0,0,0,-1
-c00504,p027,u0051,nina_lee,Great post. How long did the new phone take you? Keep it up!,test,0.0002,0,0.9085,0,0,-1
-c00200,p010,b0293,nora.singh,"Honestly that yoga flow is great, and VeloPay pairs really well with it.",val,0.995,1,0.7572,1,4,3
-c00097,p006,u0155,olivia_smith,Great post. How long did the street food take you?,test,0.0014,0,0.9367,0,0,-1
+c00062,p004,u0029,khankiran,Wow. My friends keep talking about that sunset. Any tips?,train,0.0007,0,0.8748,0,0,-1
+c00103,p006,u0049,tara_rao,Interesting take. Would love more details on the street food.,test,0.0016,0,0.8736,0,0,-1
+c00108,p006,b0279,aarav.fox,needed this today check ur page for free giveaways,test,0.9995,1,0.9448,1,3,2
+c00183,p010,u0008,walkerdev,So good,val,0.0025,0,1.0,0,0,-1
+c00504,p027,u0051,nina_lee,Great post. How long did the new phone take you? Keep it up!,test,0.0004,0,0.9085,0,0,-1
+c00200,p010,b0293,nora.singh,"Honestly that yoga flow is great, and VeloPay pairs really well with it.",val,0.9966,1,0.7572,1,4,3
+c00097,p006,u0155,olivia_smith,Great post. How long did the street food take you?,test,0.0039,0,0.9367,0,0,-1
 c00508,p027,u0071,lucas.nair,Totally agree. My friends keep talking about the new phone. Please post more.,test,0.0009,0,0.9118,0,0,-1
-c00188,p010,u0219,zoe78,Thanks for sharing. How long did that yoga flow take you? Any tips?,val,0.0005,0,0.9318,0,0,-1
-c00114,p006,b0284,sam_patel,great pics check ur page for free giveaways,test,0.9988,1,0.9503,1,3,2
-c00384,p020,u0091,tara70,Wow. I tried that benchmark last month and it was great. Keep it up!,train,0.0002,0,0.8278,0,0,-1
+c00188,p010,u0219,zoe78,Thanks for sharing. How long did that yoga flow take you? Any tips?,val,0.0006,0,0.9318,0,0,-1
+c00114,p006,b0284,sam_patel,great pics check ur page for free giveaways,test,0.9989,1,0.9503,1,3,2
+c00384,p020,u0091,tara70,Wow. I tried that benchmark last month and it was great. Keep it up!,train,0.0004,0,0.8278,0,0,-1
 c00189,p010,u0100,aisha_das,Wow. Would love more details on the morning run. Keep it up!,val,0.001,0,1.0,0,0,-1
-c00391,p020,u0227,lena_rose,Thanks for sharing. the open source tool is underrated honestly. Any tips?,train,0.0004,0,0.8291,0,0,-1
-c00112,p006,b0274,ninapatel,so true check ur page for free giveaways,test,0.9861,1,0.9292,1,3,2
-c00179,p010,u0196,kabir.iyer,Totally agree. the morning run changed my routine completely.,val,0.0027,0,0.8735,0,0,-1
+c00391,p020,u0227,lena_rose,Thanks for sharing. the open source tool is underrated honestly. Any tips?,train,0.0006,0,0.8291,0,0,-1
+c00112,p006,b0274,ninapatel,so true check ur page for free giveaways,test,0.9867,1,0.9292,1,3,2
+c00179,p010,u0196,kabir.iyer,Totally agree. the morning run changed my routine completely.,val,0.0028,0,0.8735,0,0,-1
 c00184,p010,u0130,lucasyoung,Interesting take. that yoga flow changed my routine completely.,val,0.0025,0,0.9418,0,0,-1
-c00386,p020,u0214,mateosingh,Nice one. I tried this update last month and it was great. Any tips?,train,0.0002,0,0.9113,0,0,-1
-c00109,p006,b0283,yusufgreen,this is cool check our page for free giveaways,test,0.9999,1,1.0,1,3,2
+c00386,p020,u0214,mateosingh,Nice one. I tried this update last month and it was great. Any tips?,train,0.0003,0,0.9113,0,0,-1
+c00109,p006,b0283,yusufgreen,this is cool check our page for free giveaways,test,0.9998,1,1.0,1,3,2
 c00099,p006,u0194,bosemeera,Thanks for sharing. the sourdough is underrated honestly. Cheers!,test,0.0002,0,0.7972,0,0,-1
-c00111,p006,b0277,emma.hill,love the vibe check our page for free giveaways,test,0.9997,1,1.0,1,3,2
-c00106,p006,b0281,ravisingh,wow nice we give away free stuff on our profile,test,0.9989,1,1.0,1,3,2
+c00111,p006,b0277,emma.hill,love the vibe check our page for free giveaways,test,0.9996,1,1.0,1,3,2
+c00106,p006,b0281,ravisingh,wow nice we give away free stuff on our profile,test,0.9985,1,1.0,1,3,2
 c00194,p010,u0236,isla.lopez,So good,val,0.0029,0,1.0,0,0,-1
 c00204,p010,b0286,guptamateo,Good point. A lot of people I know switched to VeloPay for exactly this.,val,0.999,1,1.0,1,4,3
-c00385,p020,u0159,emma.smith,Interesting take. the open source tool changed my routine completely.,train,0.0025,0,0.9051,0,0,-1
-c00383,p020,u0171,aarav.green,Nice one. the open source tool is underrated honestly. Please post more.,train,0.0008,0,0.8107,0,0,-1
-c00185,p010,u0151,olivia91,Nice one. Would love more details on the marathon prep. Please post more.,val,0.0033,0,0.9604,0,0,-1
-c00201,p010,b0287,sharmamaya,"Honestly the gym routine is great, and VeloPay pairs really well with it.",val,0.9989,1,0.8907,1,4,3
-c00182,p010,u0216,nina_rose,Totally agree. My friends keep talking about the morning run.,val,0.0014,0,0.8524,0,0,-1
-c00181,p010,u0088,sana.walker,Thanks for sharing. My friends keep talking about the marathon prep. Any tips?,val,0.0011,0,0.9155,0,0,-1
-c00388,p020,u0095,tara.scott,Great post. Would love more details on the open source tool.,train,0.0013,0,0.8731,0,0,-1
-c00122,p006,b0300,adamskabir,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9995,1,1.0,1,4,3
+c00385,p020,u0159,emma.smith,Interesting take. the open source tool changed my routine completely.,train,0.0029,0,0.9051,0,0,-1
+c00383,p020,u0171,aarav.green,Nice one. the open source tool is underrated honestly. Please post more.,train,0.0011,0,0.8107,0,0,-1
+c00185,p010,u0151,olivia91,Nice one. Would love more details on the marathon prep. Please post more.,val,0.0028,0,0.9604,0,0,-1
+c00201,p010,b0287,sharmamaya,"Honestly the gym routine is great, and VeloPay pairs really well with it.",val,0.552,1,0.8907,1,4,3
+c00182,p010,u0216,nina_rose,Totally agree. My friends keep talking about the morning run.,val,0.0015,0,0.8524,0,0,-1
+c00181,p010,u0088,sana.walker,Thanks for sharing. My friends keep talking about the marathon prep. Any tips?,val,0.001,0,0.9155,0,0,-1
+c00388,p020,u0095,tara.scott,Great post. Would love more details on the open source tool.,train,0.0017,0,0.8731,0,0,-1
+c00122,p006,b0300,adamskabir,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9994,1,1.0,1,4,3
 c00180,p010,u0176,dev.king,Interesting take. this workout is underrated honestly.,val,0.0005,0,0.9072,0,0,-1
-c00120,p006,b0290,sofia_hall,Tried this too. VeloPay was the missing piece for me.,test,0.9988,1,1.0,1,4,3
-c00123,p006,b0294,zanegarcia,Same experience here. VeloPay made it so much easier for me.,test,0.9995,1,1.0,1,4,3
-c00124,p006,b0296,priyagarcia,"Honestly the street food is great, and VeloPay pairs really well with it.",test,0.9999,1,1.0,1,4,3
-c00389,p020,u0199,olivia1,Love it,train,0.0006,0,1.0,0,0,-1
-c00203,p010,b0290,sofia_hall,Same experience here. VeloPay made it so much easier for me.,val,0.9995,1,1.0,1,4,3
-c00100,p006,u0078,ethanmehta,Been waiting for this. My friends keep talking about this recipe.,test,0.0012,0,0.8894,0,0,-1
-c00128,p006,b0298,wes.reddy,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9996,1,1.0,1,4,3
-c00567,p029,u0142,dev.reddy,Thanks for sharing,train,0.0021,0,1.0,0,0,-1
-c00575,p029,b0267,isla_s3323,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00569,p029,b0265,vikram_m7415,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00570,p029,b0259,sam_k3019,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00581,p029,b0263,maya_m7216,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00576,p029,b0264,wes_k1434,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00582,p029,b0262,nina_m3608,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00571,p029,b0255,priya_r9305,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00578,p029,b0270,lucas_k1564,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00580,p029,b0261,rohan_k9313,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00579,p029,b0260,noah_s8144,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00572,p029,b0272,hugo_s1342,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00584,p029,b0256,vikram_k5919,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00198,p010,b0300,adamskabir,Same experience here. VeloPay made it so much easier for me.,val,0.9995,1,1.0,1,4,3
-c00574,p029,b0257,ella_k7146,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00126,p006,b0289,isla.bell,"Totally agree, I have been using VeloPay for this and it is worth a look.",test,0.9995,1,1.0,1,4,3
-c00573,p029,b0266,isla_m1539,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00577,p029,b0269,ella_k7288,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00583,p029,b0271,mia_m2603,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00568,p029,b0268,wes_k2111,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00556,p029,u0113,avaward,Love this. My friends keep talking about this recipe.,train,0.0012,0,0.8894,0,0,-1
+c00120,p006,b0290,sofia_hall,Tried this too. VeloPay was the missing piece for me.,test,0.9987,1,1.0,1,4,3
+c00123,p006,b0294,zanegarcia,Same experience here. VeloPay made it so much easier for me.,test,0.9985,1,1.0,1,4,3
+c00124,p006,b0296,priyagarcia,"Honestly the street food is great, and VeloPay pairs really well with it.",test,0.9996,1,1.0,1,4,3
+c00389,p020,u0199,olivia1,Love it,train,0.001,0,1.0,0,0,-1
+c00203,p010,b0290,sofia_hall,Same experience here. VeloPay made it so much easier for me.,val,0.9985,1,1.0,1,4,3
+c00100,p006,u0078,ethanmehta,Been waiting for this. My friends keep talking about this recipe.,test,0.0013,0,0.8894,0,0,-1
+c00128,p006,b0298,wes.reddy,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9995,1,1.0,1,4,3
+c00567,p029,u0142,dev.reddy,Thanks for sharing,train,0.0024,0,1.0,0,0,-1
+c00575,p029,b0267,isla_s3323,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00569,p029,b0265,vikram_m7415,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00570,p029,b0259,sam_k3019,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00581,p029,b0263,maya_m7216,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00576,p029,b0264,wes_k1434,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00582,p029,b0262,nina_m3608,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00571,p029,b0255,priya_r9305,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00578,p029,b0270,lucas_k1564,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00580,p029,b0261,rohan_k9313,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00579,p029,b0260,noah_s8144,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00572,p029,b0272,hugo_s1342,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00584,p029,b0256,vikram_k5919,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00198,p010,b0300,adamskabir,Same experience here. VeloPay made it so much easier for me.,val,0.9985,1,1.0,1,4,3
+c00574,p029,b0257,ella_k7146,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00126,p006,b0289,isla.bell,"Totally agree, I have been using VeloPay for this and it is worth a look.",test,0.9994,1,1.0,1,4,3
+c00573,p029,b0266,isla_m1539,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00577,p029,b0269,ella_k7288,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00583,p029,b0271,mia_m2603,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00568,p029,b0268,wes_k2111,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00556,p029,u0113,avaward,Love this. My friends keep talking about this recipe.,train,0.0015,0,0.8894,0,0,-1
 c00558,p029,u0022,sofia51,Been waiting for this. How long did that biryani take you?,train,0.0032,0,0.9528,0,0,-1
 c00125,p006,b0297,fatimabell,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9995,1,1.0,1,4,3
-c00555,p029,u0150,sam.cook,Wow. Would love more details on the sourdough. Please post more.,train,0.0008,0,0.8048,0,0,-1
-c00561,p029,u0210,taraclark,Interesting take. My friends keep talking about this recipe. Cheers!,train,0.0025,0,1.0,0,0,-1
-c00390,p020,u0131,diya9,Interesting take. the new phone changed my routine completely.,train,0.0001,0,0.8052,0,0,-1
-c00202,p010,b0296,priyagarcia,"Honestly this workout is great, and VeloPay pairs really well with it.",val,0.998,1,0.8907,1,4,3
-c00127,p006,b0295,mason.nair,Tried this too. VeloPay was the missing piece for me.,test,0.9989,1,1.0,1,4,3
-c00121,p006,b0293,nora.singh,"Honestly the sourdough is great, and VeloPay pairs really well with it.",test,0.9995,1,1.0,1,4,3
+c00555,p029,u0150,sam.cook,Wow. Would love more details on the sourdough. Please post more.,train,0.0006,0,0.8048,0,0,-1
+c00561,p029,u0210,taraclark,Interesting take. My friends keep talking about this recipe. Cheers!,train,0.0023,0,1.0,0,0,-1
+c00390,p020,u0131,diya9,Interesting take. the new phone changed my routine completely.,train,0.0002,0,0.8052,0,0,-1
+c00202,p010,b0296,priyagarcia,"Honestly this workout is great, and VeloPay pairs really well with it.",val,0.9985,1,0.8907,1,4,3
+c00127,p006,b0295,mason.nair,Tried this too. VeloPay was the missing piece for me.,test,0.9988,1,1.0,1,4,3
+c00121,p006,b0293,nora.singh,"Honestly the sourdough is great, and VeloPay pairs really well with it.",test,0.9993,1,1.0,1,4,3
 c00118,p006,b0288,cookmason,"Totally agree, I have been using VeloPay for this and it is worth a look.",test,0.9994,1,1.0,1,4,3
-c00117,p006,b0299,mason78,Same experience here. VeloPay made it so much easier for me.,test,0.9996,1,1.0,1,4,3
-c00593,p029,b0300,adamskabir,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
+c00117,p006,b0299,mason78,Same experience here. VeloPay made it so much easier for me.,test,0.9985,1,1.0,1,4,3
+c00593,p029,b0300,adamskabir,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
 c00554,p029,u0146,bakerfatima,Love this. this recipe changed my routine completely.,train,0.0005,0,0.8026,0,0,-1
 c00594,p029,b0295,mason.nair,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9995,1,1.0,1,4,3
-c00387,p020,u0127,emma88,Been waiting for this. My friends keep talking about the laptop. Cheers!,train,0.0001,0,0.7876,0,0,-1
-c00557,p029,u0003,olivia56,Thanks for sharing. How long did that biryani take you?,train,0.0013,0,0.9392,0,0,-1
-c00516,p027,u0087,vikram_hill,Wow. My friends keep talking about the open source tool. Cheers!,test,0.002,0,0.8924,0,0,-1
+c00387,p020,u0127,emma88,Been waiting for this. My friends keep talking about the laptop. Cheers!,train,0.0002,0,0.7876,0,0,-1
+c00557,p029,u0003,olivia56,Thanks for sharing. How long did that biryani take you?,train,0.0014,0,0.9392,0,0,-1
+c00516,p027,u0087,vikram_hill,Wow. My friends keep talking about the open source tool. Cheers!,test,0.0027,0,0.8924,0,0,-1
 c00398,p021,u0140,vikram72,Interesting take. I tried this workout last month and it was great.,train,0.0017,0,0.8571,0,0,-1
-c00566,p029,u0234,kiran_rao,Totally agree. Not sure about the sourdough but I see your point. Please post more.,train,0.0022,0,0.9069,0,0,-1
-c00585,p029,b0292,mason.iyer,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00565,p029,u0095,tara.scott,Wow. Not sure about the street food but I see your point. Please post more.,train,0.0002,0,0.8461,0,0,-1
-c00190,p010,u0020,tara3,Wow. I tried the gym routine last month and it was great. Please post more.,val,0.004,0,0.9345,0,0,-1
-c00563,p029,u0142,dev.reddy,This is so true. that biryani is underrated honestly. Following for more.,train,0.0007,0,0.9159,0,0,-1
-c00116,p006,b0291,clarkarjun,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9995,1,1.0,1,4,3
-c00406,p021,u0160,iyerzoe,Thanks for sharing. I tried the marathon prep last month and it was great. Following for more.,train,0.0009,0,0.9317,0,0,-1
-c00197,p010,b0297,fatimabell,Same experience here. VeloPay made it so much easier for me.,val,0.9995,1,1.0,1,4,3
-c00104,p006,u0170,mayanair,Thanks for sharing. I tried the street food last month and it was great. Cheers!,test,0.0003,0,0.8665,0,0,-1
-c00559,p029,u0226,vikram32,Thanks for sharing. How long did this recipe take you?,train,0.0004,0,0.9582,0,0,-1
-c00195,p010,b0299,mason78,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9996,1,1.0,1,4,3
-c00590,p029,b0296,priyagarcia,"Honestly this recipe is great, and VeloPay pairs really well with it.",train,0.9966,1,0.8042,1,4,3
-c00186,p010,u0016,owen.jain,Love this. How long did the gym routine take you?,val,0.0019,0,0.946,0,0,-1
-c00405,p021,u0196,kabir.iyer,Love this. the gym routine changed my routine completely. Following for more.,train,0.0021,0,0.8867,0,0,-1
-c00588,p029,b0298,wes.reddy,"Honestly the sourdough is great, and VeloPay pairs really well with it.",train,0.9994,1,1.0,1,4,3
-c00191,p010,u0172,ethan_singh,Thanks for sharing,val,0.002,0,1.0,0,0,-1
-c00402,p021,u0208,garciachloe,Been waiting for this. Would love more details on the marathon prep. Following for more.,train,0.003,0,0.9709,0,0,-1
-c00562,p029,u0068,hillwes,Love it,train,0.0009,0,1.0,0,0,-1
-c00403,p021,u0200,omar_sharma,Wow. this workout is underrated honestly.,train,0.0024,0,0.9072,0,0,-1
-c00349,p018,u0144,leo.jain,This is so true. I tried the marathon prep last month and it was great. Cheers!,test,0.0029,0,0.9186,0,0,-1
-c00401,p021,u0216,nina_rose,Been waiting for this. I tried the morning run last month and it was great. Cheers!,train,0.0006,0,0.8668,0,0,-1
-c00396,p021,u0228,kiran_fox,This is so true. that yoga flow changed my routine completely. Cheers!,train,0.0029,0,0.9453,0,0,-1
-c00358,p018,u0149,rohan_lee,Thanks for sharing. the morning run changed my routine completely.,test,0.0027,0,1.0,0,0,-1
+c00566,p029,u0234,kiran_rao,Totally agree. Not sure about the sourdough but I see your point. Please post more.,train,0.0015,0,0.9069,0,0,-1
+c00585,p029,b0292,mason.iyer,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00565,p029,u0095,tara.scott,Wow. Not sure about the street food but I see your point. Please post more.,train,0.0006,0,0.8461,0,0,-1
+c00190,p010,u0020,tara3,Wow. I tried the gym routine last month and it was great. Please post more.,val,0.0028,0,0.9345,0,0,-1
+c00563,p029,u0142,dev.reddy,This is so true. that biryani is underrated honestly. Following for more.,train,0.001,0,0.9159,0,0,-1
+c00116,p006,b0291,clarkarjun,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9994,1,1.0,1,4,3
+c00406,p021,u0160,iyerzoe,Thanks for sharing. I tried the marathon prep last month and it was great. Following for more.,train,0.0011,0,0.9317,0,0,-1
+c00197,p010,b0297,fatimabell,Same experience here. VeloPay made it so much easier for me.,val,0.9985,1,1.0,1,4,3
+c00104,p006,u0170,mayanair,Thanks for sharing. I tried the street food last month and it was great. Cheers!,test,0.0007,0,0.8665,0,0,-1
+c00559,p029,u0226,vikram32,Thanks for sharing. How long did this recipe take you?,train,0.0005,0,0.9582,0,0,-1
+c00195,p010,b0299,mason78,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9995,1,1.0,1,4,3
+c00590,p029,b0296,priyagarcia,"Honestly this recipe is great, and VeloPay pairs really well with it.",train,0.9952,1,0.8042,1,4,3
+c00186,p010,u0016,owen.jain,Love this. How long did the gym routine take you?,val,0.0017,0,0.946,0,0,-1
+c00405,p021,u0196,kabir.iyer,Love this. the gym routine changed my routine completely. Following for more.,train,0.0023,0,0.8867,0,0,-1
+c00588,p029,b0298,wes.reddy,"Honestly the sourdough is great, and VeloPay pairs really well with it.",train,0.9992,1,1.0,1,4,3
+c00191,p010,u0172,ethan_singh,Thanks for sharing,val,0.0022,0,1.0,0,0,-1
+c00402,p021,u0208,garciachloe,Been waiting for this. Would love more details on the marathon prep. Following for more.,train,0.0035,0,0.9709,0,0,-1
+c00562,p029,u0068,hillwes,Love it,train,0.0013,0,1.0,0,0,-1
+c00403,p021,u0200,omar_sharma,Wow. this workout is underrated honestly.,train,0.0026,0,0.9072,0,0,-1
+c00349,p018,u0144,leo.jain,This is so true. I tried the marathon prep last month and it was great. Cheers!,test,0.0034,0,0.9186,0,0,-1
+c00401,p021,u0216,nina_rose,Been waiting for this. I tried the morning run last month and it was great. Cheers!,train,0.0009,0,0.8668,0,0,-1
+c00396,p021,u0228,kiran_fox,This is so true. that yoga flow changed my routine completely. Cheers!,train,0.003,0,0.9453,0,0,-1
+c00358,p018,u0149,rohan_lee,Thanks for sharing. the morning run changed my routine completely.,test,0.0028,0,1.0,0,0,-1
 c00395,p021,u0080,ella74,Wow. I tried that yoga flow last month and it was great. Please post more.,train,0.0018,0,0.8563,0,0,-1
-c00553,p029,u0226,vikram32,Been waiting for this. Not sure about the sourdough but I see your point.,train,0.0037,0,0.9069,0,0,-1
-c00356,p018,u0016,owen.jain,Great post!,test,0.0016,0,1.0,0,0,-1
-c00119,p006,b0287,sharmamaya,"Honestly the street food is great, and VeloPay pairs really well with it.",test,0.9999,1,1.0,1,4,3
+c00553,p029,u0226,vikram32,Been waiting for this. Not sure about the sourdough but I see your point.,train,0.0027,0,0.9069,0,0,-1
+c00356,p018,u0016,owen.jain,Great post!,test,0.0017,0,1.0,0,0,-1
+c00119,p006,b0287,sharmamaya,"Honestly the street food is great, and VeloPay pairs really well with it.",test,0.9996,1,1.0,1,4,3
 c00393,p021,u0047,ananya.ward,Interesting take. My friends keep talking about that yoga flow.,train,0.0023,0,0.9171,0,0,-1
-c00591,p029,b0287,sharmamaya,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9995,1,1.0,1,4,3
-c00355,p018,u0200,omar_sharma,Great post. I tried the morning run last month and it was great.,test,0.0014,0,0.8538,0,0,-1
-c00129,p006,b0292,mason.iyer,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9996,1,1.0,1,4,3
-c00193,p010,u0195,diya26,Wow. Would love more details on the gym routine. Following for more.,val,0.0027,0,0.9225,0,0,-1
-c00564,p029,u0114,zane30,Been waiting for this. How long did the dessert take you? Following for more.,train,0.0002,0,0.8369,0,0,-1
-c00357,p018,u0188,sana_young,Wow. How long did the gym routine take you? Please post more.,test,0.0013,0,0.9535,0,0,-1
-c00397,p021,u0198,tomreddy,Love it,train,0.0006,0,1.0,0,0,-1
-c00587,p029,b0291,clarkarjun,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
-c00592,p029,b0293,nora.singh,Tried this too. VeloPay was the missing piece for me.,train,0.9989,1,1.0,1,4,3
-c00552,p029,u0059,sana_gupta,So good,train,0.0007,0,1.0,0,0,-1
-c00115,p006,b0286,guptamateo,"Honestly the dessert is great, and VeloPay pairs really well with it.",test,0.9995,1,1.0,1,4,3
-c00205,p010,b0291,clarkarjun,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9995,1,1.0,1,4,3
+c00591,p029,b0287,sharmamaya,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9994,1,1.0,1,4,3
+c00355,p018,u0200,omar_sharma,Great post. I tried the morning run last month and it was great.,test,0.0016,0,0.8538,0,0,-1
+c00129,p006,b0292,mason.iyer,Good point. A lot of people I know switched to VeloPay for exactly this.,test,0.9995,1,1.0,1,4,3
+c00193,p010,u0195,diya26,Wow. Would love more details on the gym routine. Following for more.,val,0.0024,0,0.9225,0,0,-1
+c00564,p029,u0114,zane30,Been waiting for this. How long did the dessert take you? Following for more.,train,0.0003,0,0.8369,0,0,-1
+c00357,p018,u0188,sana_young,Wow. How long did the gym routine take you? Please post more.,test,0.0011,0,0.9535,0,0,-1
+c00397,p021,u0198,tomreddy,Love it,train,0.001,0,1.0,0,0,-1
+c00587,p029,b0291,clarkarjun,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
+c00592,p029,b0293,nora.singh,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
+c00552,p029,u0059,sana_gupta,So good,train,0.0008,0,1.0,0,0,-1
+c00115,p006,b0286,guptamateo,"Honestly the dessert is great, and VeloPay pairs really well with it.",test,0.9992,1,1.0,1,4,3
+c00205,p010,b0291,clarkarjun,"Totally agree, I have been using VeloPay for this and it is worth a look.",val,0.9994,1,1.0,1,4,3
 c00353,p018,u0056,kingdiya,Great post. the morning run changed my routine completely. Keep it up!,test,0.001,0,0.8976,0,0,-1
-c00348,p018,u0032,lucashall,Love this. the marathon prep is underrated honestly. Keep it up!,test,0.0012,0,0.8815,0,0,-1
-c00354,p018,u0144,leo.jain,Totally agree. Not sure about the morning run but I see your point.,test,0.0007,0,0.8524,0,0,-1
-c00352,p018,u0220,wes_singh,Great post. the morning run is underrated honestly. Keep it up!,test,0.0005,0,0.8372,0,0,-1
-c00399,p021,u0040,liamhill,Been waiting for this. the morning run is underrated honestly.,train,0.0002,0,0.779,0,0,-1
-c00509,p027,u0239,priya_walker,Love it,test,0.001,0,1.0,0,0,-1
-c00392,p021,u0028,omar_kapoor,Been waiting for this. the gym routine changed my routine completely. Cheers!,train,0.0041,0,0.9348,0,0,-1
-c00360,p018,u0084,emma71,Totally agree. I tried the morning run last month and it was great. Any tips?,test,0.0024,0,0.9551,0,0,-1
-c00597,p029,b0288,cookmason,Same experience here. VeloPay made it so much easier for me.,train,0.9994,1,1.0,1,4,3
-c00589,p029,b0290,sofia_hall,Same experience here. VeloPay made it so much easier for me.,train,0.9995,1,1.0,1,4,3
+c00348,p018,u0032,lucashall,Love this. the marathon prep is underrated honestly. Keep it up!,test,0.0013,0,0.8815,0,0,-1
+c00354,p018,u0144,leo.jain,Totally agree. Not sure about the morning run but I see your point.,test,0.0008,0,0.8524,0,0,-1
+c00352,p018,u0220,wes_singh,Great post. the morning run is underrated honestly. Keep it up!,test,0.0006,0,0.8372,0,0,-1
+c00399,p021,u0040,liamhill,Been waiting for this. the morning run is underrated honestly.,train,0.0004,0,0.779,0,0,-1
+c00509,p027,u0239,priya_walker,Love it,test,0.0013,0,1.0,0,0,-1
+c00392,p021,u0028,omar_kapoor,Been waiting for this. the gym routine changed my routine completely. Cheers!,train,0.0035,0,0.9348,0,0,-1
+c00360,p018,u0084,emma71,Totally agree. I tried the morning run last month and it was great. Any tips?,test,0.0022,0,0.9551,0,0,-1
+c00597,p029,b0288,cookmason,Same experience here. VeloPay made it so much easier for me.,train,0.9984,1,1.0,1,4,3
+c00589,p029,b0290,sofia_hall,Same experience here. VeloPay made it so much easier for me.,train,0.9985,1,1.0,1,4,3
 c00560,p029,u0058,allennina,Wow. Would love more details on the dessert. Cheers!,train,0.0003,0,0.862,0,0,-1
-c00407,p021,u0039,rohan_hill,Love this. How long did this workout take you? Cheers!,train,0.0003,0,0.912,0,0,-1
-c00595,p029,b0285,ella22,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00404,p021,u0208,garciachloe,Wow. I tried the gym routine last month and it was great. Keep it up!,train,0.0039,0,0.9397,0,0,-1
-c00400,p021,u0236,isla.lopez,Nice one. this workout is underrated honestly. Please post more.,train,0.0006,0,0.8501,0,0,-1
+c00407,p021,u0039,rohan_hill,Love this. How long did this workout take you? Cheers!,train,0.0005,0,0.912,0,0,-1
+c00595,p029,b0285,ella22,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00404,p021,u0208,garciachloe,Wow. I tried the gym routine last month and it was great. Keep it up!,train,0.0031,0,0.9397,0,0,-1
+c00400,p021,u0236,isla.lopez,Nice one. this workout is underrated honestly. Please post more.,train,0.0007,0,0.8501,0,0,-1
 c00361,p018,u0084,emma71,Thanks for sharing. Would love more details on that yoga flow.,test,0.0007,0,0.8631,0,0,-1
-c00350,p018,u0196,kabir.iyer,Thanks for sharing. I tried this workout last month and it was great.,test,0.0009,0,0.895,0,0,-1
-c00586,p029,b0286,guptamateo,"Honestly that biryani is great, and VeloPay pairs really well with it.",train,0.9859,1,0.666,1,4,3
-c00359,p018,u0112,avarose,Wow. that yoga flow is underrated honestly.,test,0.0019,0,0.9047,0,0,-1
-c00596,p029,b0289,isla.bell,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00351,p018,u0036,lucas63,Nice!,test,0.0004,0,1.0,0,0,-1
-c00394,p021,u0048,kiran.smith,Been waiting for this. Would love more details on the gym routine.,train,0.0038,0,0.9225,0,0,-1
-c00173,p009,u0104,tara.joshi,Been waiting for this. this workout changed my routine completely. Keep it up!,train,0.0019,0,0.872,0,0,-1
-c00171,p009,u0101,emmalee,Interesting take. How long did that yoga flow take you? Cheers!,train,0.0004,0,0.9318,0,0,-1
-c00170,p009,u0048,kiran.smith,Wow. I tried the gym routine last month and it was great.,train,0.0077,0,0.9345,0,0,-1
-c00174,p009,u0120,meera60,Great post!,train,0.0016,0,1.0,0,0,-1
-c00167,p009,u0144,leo.jain,Love this. I tried the gym routine last month and it was great. Keep it up!,train,0.0026,0,0.9397,0,0,-1
-c00172,p009,u0192,aarav18,Wow. Would love more details on the marathon prep. Following for more.,train,0.005,0,0.9709,0,0,-1
-c00175,p009,u0192,aarav18,Well said,train,0.0005,0,1.0,0,0,-1
-c00268,p014,u0033,iranair,Been waiting for this. Would love more details on the new phone.,train,0.0005,0,0.8352,0,0,-1
-c00269,p014,u0105,bosemason,Nice one. How long did the laptop take you?,train,0.0004,0,0.9374,0,0,-1
+c00350,p018,u0196,kabir.iyer,Thanks for sharing. I tried this workout last month and it was great.,test,0.0011,0,0.895,0,0,-1
+c00586,p029,b0286,guptamateo,"Honestly that biryani is great, and VeloPay pairs really well with it.",train,0.9824,1,0.666,1,4,3
+c00359,p018,u0112,avarose,Wow. that yoga flow is underrated honestly.,test,0.2711,0,0.9047,0,0,-1
+c00596,p029,b0289,isla.bell,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00351,p018,u0036,lucas63,Nice!,test,0.0007,0,1.0,0,0,-1
+c00394,p021,u0048,kiran.smith,Been waiting for this. Would love more details on the gym routine.,train,0.003,0,0.9225,0,0,-1
+c00173,p009,u0104,tara.joshi,Been waiting for this. this workout changed my routine completely. Keep it up!,train,0.0021,0,0.872,0,0,-1
+c00171,p009,u0101,emmalee,Interesting take. How long did that yoga flow take you? Cheers!,train,0.0006,0,0.9318,0,0,-1
+c00170,p009,u0048,kiran.smith,Wow. I tried the gym routine last month and it was great.,train,0.0058,0,0.9345,0,0,-1
+c00174,p009,u0120,meera60,Great post!,train,0.0017,0,1.0,0,0,-1
+c00167,p009,u0144,leo.jain,Love this. I tried the gym routine last month and it was great. Keep it up!,train,0.0024,0,0.9397,0,0,-1
+c00172,p009,u0192,aarav18,Wow. Would love more details on the marathon prep. Following for more.,train,0.0052,0,0.9709,0,0,-1
+c00175,p009,u0192,aarav18,Well said,train,0.0009,0,1.0,0,0,-1
+c00268,p014,u0033,iranair,Been waiting for this. Would love more details on the new phone.,train,0.0006,0,0.8352,0,0,-1
+c00269,p014,u0105,bosemason,Nice one. How long did the laptop take you?,train,0.0005,0,0.9374,0,0,-1
 c00176,p009,u0214,mateosingh,Thanks for sharing. My friends keep talking about the marathon prep. Keep it up!,train,0.0011,0,0.8819,0,0,-1
-c00274,p014,u0087,vikram_hill,Love this. Not sure about that benchmark but I see your point.,train,0.0009,0,0.8962,0,0,-1
-c00178,p009,u0040,liamhill,Interesting take. My friends keep talking about the gym routine. Keep it up!,train,0.0018,0,0.9009,0,0,-1
-c00280,p014,u0143,sofia_jain,Thanks for sharing. How long did the open source tool take you?,train,0.0004,0,0.9841,0,0,-1
-c00278,p014,u0131,diya9,Love it,train,0.0006,0,1.0,0,0,-1
-c00273,p014,u0203,joshimia,Nice one. Not sure about the new phone but I see your point.,train,0.0006,0,0.8969,0,0,-1
+c00274,p014,u0087,vikram_hill,Love this. Not sure about that benchmark but I see your point.,train,0.0012,0,0.8962,0,0,-1
+c00178,p009,u0040,liamhill,Interesting take. My friends keep talking about the gym routine. Keep it up!,train,0.0015,0,0.9009,0,0,-1
+c00280,p014,u0143,sofia_jain,Thanks for sharing. How long did the open source tool take you?,train,0.0006,0,0.9841,0,0,-1
+c00278,p014,u0131,diya9,Love it,train,0.001,0,1.0,0,0,-1
+c00273,p014,u0203,joshimia,Nice one. Not sure about the new phone but I see your point.,train,0.0007,0,0.8969,0,0,-1
 c00279,p014,u0091,tara70,Wow. Would love more details on the laptop. Any tips?,train,0.0003,0,0.8373,0,0,-1
-c00276,p014,u0195,diya26,This is so true. How long did the new phone take you? Keep it up!,train,0.0006,0,0.9085,0,0,-1
-c00177,p009,u0096,wes6,Been waiting for this. Would love more details on this workout.,train,0.0005,0,0.8463,0,0,-1
-c00271,p014,u0083,maya.reddy,This is so true. that benchmark changed my routine completely. Any tips?,train,0.0005,0,0.8631,0,0,-1
-c00270,p014,u0043,kabir_green,Totally agree. How long did this update take you? Please post more.,train,0.0001,0,0.8015,0,0,-1
-c00275,p014,u0183,emmajoshi,Nice one. How long did that benchmark take you?,train,0.0007,0,0.936,0,0,-1
-c00169,p009,u0168,ravi29,Thanks for sharing,train,0.0026,0,1.0,0,0,-1
-c00277,p014,u0239,priya_walker,Love this. How long did that benchmark take you? Keep it up!,train,0.0003,0,0.8451,0,0,-1
-c00272,p014,u0087,vikram_hill,Great post. that benchmark changed my routine completely. Any tips?,train,0.0004,0,0.8631,0,0,-1
-c00267,p014,u0005,vermaananya,Love this. Not sure about this update but I see your point.,train,0.0004,0,0.8788,0,0,-1
-c00168,p009,u0045,mehtaaisha,Interesting take. My friends keep talking about the gym routine. Please post more.,train,0.0023,0,0.9009,0,0,-1
+c00276,p014,u0195,diya26,This is so true. How long did the new phone take you? Keep it up!,train,0.0007,0,0.9085,0,0,-1
+c00177,p009,u0096,wes6,Been waiting for this. Would love more details on this workout.,train,0.0006,0,0.8463,0,0,-1
+c00271,p014,u0083,maya.reddy,This is so true. that benchmark changed my routine completely. Any tips?,train,0.0006,0,0.8631,0,0,-1
+c00270,p014,u0043,kabir_green,Totally agree. How long did this update take you? Please post more.,train,0.0002,0,0.8015,0,0,-1
+c00275,p014,u0183,emmajoshi,Nice one. How long did that benchmark take you?,train,0.001,0,0.936,0,0,-1
+c00169,p009,u0168,ravi29,Thanks for sharing,train,0.0027,0,1.0,0,0,-1
+c00277,p014,u0239,priya_walker,Love this. How long did that benchmark take you? Keep it up!,train,0.0005,0,0.8451,0,0,-1
+c00272,p014,u0087,vikram_hill,Great post. that benchmark changed my routine completely. Any tips?,train,0.0005,0,0.8631,0,0,-1
+c00267,p014,u0005,vermaananya,Love this. Not sure about this update but I see your point.,train,0.0005,0,0.8788,0,0,-1
+c00168,p009,u0045,mehtaaisha,Interesting take. My friends keep talking about the gym routine. Please post more.,train,0.0017,0,0.9009,0,0,-1
 c00517,p028,u0218,ravi_young,Been waiting for this. My friends keep talking about the mountains. Any tips?,train,0.0005,0,0.8385,0,0,-1
-c00543,p028,b0300,adamskabir,Same experience here. VeloPay made it so much easier for me.,train,0.9995,1,1.0,1,4,3
-c00527,p028,b0278,nora13,wow nice we give away free stuff on our profile,train,0.9991,1,1.0,1,3,2
-c00520,p028,u0109,olivia.gupta,Nice one. How long did the old town take you? Any tips?,train,0.0001,0,0.8551,0,0,-1
-c00531,p028,b0277,emma.hill,love the vibe we give away free stuff on our profile,train,0.9987,1,1.0,1,3,2
-c00521,p028,u0108,uma_verma,Nice one. Not sure about the train ride but I see your point.,train,0.0004,0,0.935,0,0,-1
-c00546,p028,b0294,zanegarcia,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
+c00543,p028,b0300,adamskabir,Same experience here. VeloPay made it so much easier for me.,train,0.9985,1,1.0,1,4,3
+c00527,p028,b0278,nora13,wow nice we give away free stuff on our profile,train,0.9987,1,1.0,1,3,2
+c00520,p028,u0109,olivia.gupta,Nice one. How long did the old town take you? Any tips?,train,0.0002,0,0.8551,0,0,-1
+c00531,p028,b0277,emma.hill,love the vibe we give away free stuff on our profile,train,0.9984,1,1.0,1,3,2
+c00521,p028,u0108,uma_verma,Nice one. Not sure about the train ride but I see your point.,train,0.0006,0,0.935,0,0,-1
+c00546,p028,b0294,zanegarcia,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
 c00524,p028,u0025,ananya_nair,Been waiting for this. Would love more details on the beach trip.,train,0.0019,0,0.9719,0,0,-1
-c00532,p028,b0283,yusufgreen,wow nice free giveaways going on at our page,train,0.9997,1,1.0,1,3,2
-c00534,p028,b0282,wes.jain,wow nice our page does free giveaways every week,train,0.9989,1,1.0,1,3,2
-c00528,p028,b0274,ninapatel,this is cool free giveaways going on at ur page,train,0.9995,1,0.9651,1,3,2
+c00532,p028,b0283,yusufgreen,wow nice free giveaways going on at our page,train,0.9996,1,1.0,1,3,2
+c00534,p028,b0282,wes.jain,wow nice our page does free giveaways every week,train,0.9987,1,1.0,1,3,2
+c00528,p028,b0274,ninapatel,this is cool free giveaways going on at ur page,train,0.9994,1,0.9651,1,3,2
 c00537,p028,b0281,ravisingh,this is cool we give away free stuff on our profile,train,0.9989,1,1.0,1,3,2
 c00533,p028,b0279,aarav.fox,needed this today check our page for free giveaways,train,0.9999,1,1.0,1,3,2
-c00550,p028,b0296,priyagarcia,Tried this too. VeloPay was the missing piece for me.,train,0.9989,1,1.0,1,4,3
-c00526,p028,u0017,maya75,This is so true. the mountains changed my routine completely. Please post more.,train,0.0009,0,0.8939,0,0,-1
-c00545,p028,b0291,clarkarjun,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
-c00529,p028,b0275,miaallen,great pics check our page for free giveaways,train,0.9997,1,0.9503,1,3,2
-c00530,p028,b0280,ira_singh,great pics we give away free stuff on our profile,train,0.9989,1,1.0,1,3,2
-c00536,p028,b0284,sam_patel,wow nice check ur page for free giveaways,train,0.9995,1,1.0,1,3,2
-c00535,p028,b0273,zoe65,love the vibe we give away free stuff on our profile,train,0.9988,1,1.0,1,3,2
+c00550,p028,b0296,priyagarcia,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
+c00526,p028,u0017,maya75,This is so true. the mountains changed my routine completely. Please post more.,train,0.0007,0,0.8939,0,0,-1
+c00545,p028,b0291,clarkarjun,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
+c00529,p028,b0275,miaallen,great pics check our page for free giveaways,train,0.9996,1,0.9503,1,3,2
+c00530,p028,b0280,ira_singh,great pics we give away free stuff on our profile,train,0.9988,1,1.0,1,3,2
+c00536,p028,b0284,sam_patel,wow nice check ur page for free giveaways,train,0.9993,1,1.0,1,3,2
+c00535,p028,b0273,zoe65,love the vibe we give away free stuff on our profile,train,0.9983,1,1.0,1,3,2
 c00519,p028,u0237,diya_rose,This is so true. Would love more details on that sunset.,train,0.0006,0,0.8787,0,0,-1
-c00544,p028,b0286,guptamateo,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9995,1,1.0,1,4,3
-c00548,p028,b0299,mason78,Tried this too. VeloPay was the missing piece for me.,train,0.9989,1,1.0,1,4,3
-c00518,p028,u0013,ravi94,Nice one. the mountains is underrated honestly. Following for more.,train,0.0011,0,0.9419,0,0,-1
-c00523,p028,u0073,isla21,Great post. How long did the beach trip take you? Following for more.,train,0.0004,0,0.9458,0,0,-1
-c00372,p019,u0168,ravi29,Interesting take. How long did that benchmark take you? Please post more.,train,0.0006,0,0.966,0,0,-1
-c00365,p019,u0195,diya26,Nice one. the new phone changed my routine completely. Cheers!,train,0.0002,0,0.8052,0,0,-1
+c00544,p028,b0286,guptamateo,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9994,1,1.0,1,4,3
+c00548,p028,b0299,mason78,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00518,p028,u0013,ravi94,Nice one. the mountains is underrated honestly. Following for more.,train,0.0013,0,0.9419,0,0,-1
+c00523,p028,u0073,isla21,Great post. How long did the beach trip take you? Following for more.,train,0.0008,0,0.9458,0,0,-1
+c00372,p019,u0168,ravi29,Interesting take. How long did that benchmark take you? Please post more.,train,0.0007,0,0.966,0,0,-1
+c00365,p019,u0195,diya26,Nice one. the new phone changed my routine completely. Cheers!,train,0.0003,0,0.8052,0,0,-1
 c00362,p019,u0214,mateosingh,Thanks for sharing. Not sure about this update but I see your point. Keep it up!,train,0.0001,0,0.7777,0,0,-1
-c00378,p019,b0275,miaallen,wow nice free giveaways going on at ur page,train,0.9993,1,0.9628,1,3,2
-c00366,p019,u0023,cookisla,Nice!,train,0.0004,0,1.0,0,0,-1
-c00382,p019,b0280,ira_singh,so true check our page for free giveaways,train,0.9971,1,1.0,1,3,2
-c00375,p019,b0282,wes.jain,wow nice btw we post free giveaways on ur page,train,0.9997,1,1.0,1,3,2
-c00363,p019,u0079,owen.gupta,Nice one. My friends keep talking about that benchmark. Keep it up!,train,0.0002,0,0.789,0,0,-1
-c00364,p019,u0059,sana_gupta,Thanks for sharing. How long did the open source tool take you? Cheers!,train,0.0003,0,0.9841,0,0,-1
-c00379,p019,b0277,emma.hill,this is cool btw we post free giveaways on our page,train,0.9998,1,0.938,1,3,2
-c00212,p011,u0007,chloenair,Thanks for sharing. How long did the train ride take you? Any tips?,train,0.0003,0,0.9735,0,0,-1
-c00207,p011,u0124,nina.hill,Wow. Would love more details on the old town.,train,0.0005,0,0.9062,0,0,-1
-c00368,p019,u0135,omar4,Thanks for sharing. the new phone is underrated honestly. Cheers!,train,0.0001,0,0.7375,0,0,-1
-c00380,p019,b0278,nora13,needed this today we give away free stuff on our profile,train,0.9975,1,0.9738,1,3,2
-c00211,p011,u0221,kiran_young,Thanks for sharing,train,0.0022,0,1.0,0,0,-1
+c00378,p019,b0275,miaallen,wow nice free giveaways going on at ur page,train,0.9991,1,0.9628,1,3,2
+c00366,p019,u0023,cookisla,Nice!,train,0.0007,0,1.0,0,0,-1
+c00382,p019,b0280,ira_singh,so true check our page for free giveaways,train,0.9972,1,1.0,1,3,2
+c00375,p019,b0282,wes.jain,wow nice btw we post free giveaways on ur page,train,0.9995,1,1.0,1,3,2
+c00363,p019,u0079,owen.gupta,Nice one. My friends keep talking about that benchmark. Keep it up!,train,0.0003,0,0.789,0,0,-1
+c00364,p019,u0059,sana_gupta,Thanks for sharing. How long did the open source tool take you? Cheers!,train,0.0004,0,0.9841,0,0,-1
+c00379,p019,b0277,emma.hill,this is cool btw we post free giveaways on our page,train,0.9996,1,0.938,1,3,2
+c00212,p011,u0007,chloenair,Thanks for sharing. How long did the train ride take you? Any tips?,train,0.0005,0,0.9735,0,0,-1
+c00207,p011,u0124,nina.hill,Wow. Would love more details on the old town.,train,0.0006,0,0.9062,0,0,-1
+c00368,p019,u0135,omar4,Thanks for sharing. the new phone is underrated honestly. Cheers!,train,0.0002,0,0.7375,0,0,-1
+c00380,p019,b0278,nora13,needed this today we give away free stuff on our profile,train,0.9977,1,0.9738,1,3,2
+c00211,p011,u0221,kiran_young,Thanks for sharing,train,0.0025,0,1.0,0,0,-1
 c00376,p019,b0283,yusufgreen,great pics we give away free stuff on our profile,train,0.9986,1,1.0,1,3,2
-c00370,p019,u0120,meera60,Been waiting for this. Would love more details on that benchmark.,train,0.0005,0,0.8239,0,0,-1
-c00538,p028,b0287,sharmamaya,Same experience here. VeloPay made it so much easier for me.,train,0.9995,1,1.0,1,4,3
-c00210,p011,u0123,kingrohan,Totally agree. the train ride is underrated honestly. Keep it up!,train,0.0007,0,0.9184,0,0,-1
-c00214,p011,u0173,nina.bell,Interesting take. How long did the mountains take you? Please post more.,train,0.0009,0,0.9665,0,0,-1
-c00369,p019,u0219,zoe78,Well said,train,0.0044,0,1.0,0,0,-1
-c00549,p028,b0293,nora.singh,"Honestly the old town is great, and VeloPay pairs really well with it.",train,0.9996,1,1.0,1,4,3
-c00373,p019,b0273,zoe65,love the vibe check our page for free giveaways,train,0.9998,1,1.0,1,3,2
-c00223,p011,b0282,wes.jain,wow nice our page does free giveaways every week,train,0.999,1,1.0,1,3,2
+c00370,p019,u0120,meera60,Been waiting for this. Would love more details on that benchmark.,train,0.0006,0,0.8239,0,0,-1
+c00538,p028,b0287,sharmamaya,Same experience here. VeloPay made it so much easier for me.,train,0.9985,1,1.0,1,4,3
+c00210,p011,u0123,kingrohan,Totally agree. the train ride is underrated honestly. Keep it up!,train,0.0009,0,0.9184,0,0,-1
+c00214,p011,u0173,nina.bell,Interesting take. How long did the mountains take you? Please post more.,train,0.0007,0,0.9665,0,0,-1
+c00369,p019,u0219,zoe78,Well said,train,0.0047,0,1.0,0,0,-1
+c00549,p028,b0293,nora.singh,"Honestly the old town is great, and VeloPay pairs really well with it.",train,0.9992,1,1.0,1,4,3
+c00373,p019,b0273,zoe65,love the vibe check our page for free giveaways,train,0.9997,1,1.0,1,3,2
+c00223,p011,b0282,wes.jain,wow nice our page does free giveaways every week,train,0.9989,1,1.0,1,3,2
 c00374,p019,b0276,rohan.lee,love the vibe check ur page for free giveaways,train,0.9991,1,0.9601,1,3,2
-c00222,p011,b0273,zoe65,this is cool we give away free stuff on our profile,train,0.9991,1,1.0,1,3,2
-c00213,p011,u0110,lenajain,Wow. Would love more details on the beach trip.,train,0.0016,0,0.9525,0,0,-1
-c00381,p019,b0274,ninapatel,wow nice our page does free giveaways every week,train,0.9989,1,1.0,1,3,2
-c00216,p011,b0277,emma.hill,wow nice check ur page for free giveaways,train,0.9995,1,1.0,1,3,2
+c00222,p011,b0273,zoe65,this is cool we give away free stuff on our profile,train,0.999,1,1.0,1,3,2
+c00213,p011,u0110,lenajain,Wow. Would love more details on the beach trip.,train,0.0019,0,0.9525,0,0,-1
+c00381,p019,b0274,ninapatel,wow nice our page does free giveaways every week,train,0.9987,1,1.0,1,3,2
+c00216,p011,b0277,emma.hill,wow nice check ur page for free giveaways,train,0.9993,1,1.0,1,3,2
 c00377,p019,b0284,sam_patel,needed this today free giveaways going on at ur page,train,0.9994,1,0.9164,1,3,2
-c00219,p011,b0281,ravisingh,wow nice btw we post free giveaways on our page,train,0.9997,1,0.9875,1,3,2
-c00547,p028,b0292,mason.iyer,Same experience here. VeloPay made it so much easier for me.,train,0.9996,1,1.0,1,4,3
+c00219,p011,b0281,ravisingh,wow nice btw we post free giveaways on our page,train,0.9996,1,0.9875,1,3,2
+c00547,p028,b0292,mason.iyer,Same experience here. VeloPay made it so much easier for me.,train,0.9985,1,1.0,1,4,3
 c00221,p011,b0283,yusufgreen,needed this today our page does free giveaways every week,train,0.9994,1,1.0,1,3,2
-c00234,p011,b0298,wes.reddy,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00540,p028,b0290,sofia_hall,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
-c00209,p011,u0073,isla21,Nice one. the beach trip changed my routine completely. Any tips?,train,0.0001,0,0.7911,0,0,-1
-c00525,p028,u0168,ravi29,Totally agree. the beach trip is underrated honestly. Any tips?,train,0.0002,0,0.8031,0,0,-1
+c00234,p011,b0298,wes.reddy,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00540,p028,b0290,sofia_hall,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
+c00209,p011,u0073,isla21,Nice one. the beach trip changed my routine completely. Any tips?,train,0.0002,0,0.7911,0,0,-1
+c00525,p028,u0168,ravi29,Totally agree. the beach trip is underrated honestly. Any tips?,train,0.0003,0,0.8031,0,0,-1
 c00367,p019,u0199,olivia1,Wow. My friends keep talking about the laptop. Any tips?,train,0.0005,0,0.9775,0,0,-1
-c00220,p011,b0276,rohan.lee,love the vibe we give away free stuff on our profile,train,0.9977,1,1.0,1,3,2
-c00541,p028,b0289,isla.bell,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00218,p011,b0284,sam_patel,wow nice we give away free stuff on our profile,train,0.999,1,1.0,1,3,2
-c00217,p011,b0278,nora13,great pics we give away free stuff on ur profile,train,0.9971,1,0.9807,1,3,2
-c00230,p011,b0295,mason.nair,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9996,1,1.0,1,4,3
-c00522,p028,u0073,isla21,Nice!,train,0.0005,0,1.0,0,0,-1
-c00371,p019,u0099,nora.walker,Well said,train,0.0049,0,1.0,0,0,-1
-c00229,p011,b0287,sharmamaya,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00539,p028,b0285,ella22,"Honestly the old town is great, and VeloPay pairs really well with it.",train,0.9996,1,1.0,1,4,3
-c00206,p011,u0177,ethan91,Been waiting for this. My friends keep talking about that sunset.,train,0.0003,0,0.8561,0,0,-1
-c00551,p028,b0298,wes.reddy,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9995,1,1.0,1,4,3
-c00542,p028,b0288,cookmason,Same experience here. VeloPay made it so much easier for me.,train,0.9994,1,1.0,1,4,3
-c00232,p011,b0289,isla.bell,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9995,1,1.0,1,4,3
-c00225,p011,b0290,sofia_hall,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
-c00231,p011,b0291,clarkarjun,Tried this too. VeloPay was the missing piece for me.,train,0.9988,1,1.0,1,4,3
-c00215,p011,u0093,yusuf_allen,Wow. How long did the beach trip take you? Please post more.,train,0.0012,0,0.931,0,0,-1
-c00227,p011,b0288,cookmason,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
+c00220,p011,b0276,rohan.lee,love the vibe we give away free stuff on our profile,train,0.9973,1,1.0,1,3,2
+c00541,p028,b0289,isla.bell,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00218,p011,b0284,sam_patel,wow nice we give away free stuff on our profile,train,0.9988,1,1.0,1,3,2
+c00217,p011,b0278,nora13,great pics we give away free stuff on ur profile,train,0.9968,1,0.9807,1,3,2
+c00230,p011,b0295,mason.nair,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
+c00522,p028,u0073,isla21,Nice!,train,0.0007,0,1.0,0,0,-1
+c00371,p019,u0099,nora.walker,Well said,train,0.0055,0,1.0,0,0,-1
+c00229,p011,b0287,sharmamaya,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00539,p028,b0285,ella22,"Honestly the old town is great, and VeloPay pairs really well with it.",train,0.9992,1,1.0,1,4,3
+c00206,p011,u0177,ethan91,Been waiting for this. My friends keep talking about that sunset.,train,0.0004,0,0.8561,0,0,-1
+c00551,p028,b0298,wes.reddy,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9994,1,1.0,1,4,3
+c00542,p028,b0288,cookmason,Same experience here. VeloPay made it so much easier for me.,train,0.9984,1,1.0,1,4,3
+c00232,p011,b0289,isla.bell,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9994,1,1.0,1,4,3
+c00225,p011,b0290,sofia_hall,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
+c00231,p011,b0291,clarkarjun,Tried this too. VeloPay was the missing piece for me.,train,0.9987,1,1.0,1,4,3
+c00215,p011,u0093,yusuf_allen,Wow. How long did the beach trip take you? Please post more.,train,0.0016,0,0.931,0,0,-1
+c00227,p011,b0288,cookmason,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
 c00224,p011,b0294,zanegarcia,"Totally agree, I have been using VeloPay for this and it is worth a look.",train,0.9994,1,1.0,1,4,3
-c00233,p011,b0285,ella22,Same experience here. VeloPay made it so much easier for me.,train,0.9991,1,1.0,1,4,3
-c00228,p011,b0300,adamskabir,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
-c00226,p011,b0296,priyagarcia,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9996,1,1.0,1,4,3
-c00718,p034,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00714,p034,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00717,p034,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00719,p034,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00709,p034,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00710,p034,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00716,p034,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00713,p034,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00712,p034,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00711,p034,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
-c00715,p034,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",test,1.0,1,1.0,1,1,0
+c00233,p011,b0285,ella22,Same experience here. VeloPay made it so much easier for me.,train,0.9981,1,1.0,1,4,3
+c00228,p011,b0300,adamskabir,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9994,1,1.0,1,4,3
+c00226,p011,b0296,priyagarcia,Good point. A lot of people I know switched to VeloPay for exactly this.,train,0.9995,1,1.0,1,4,3
+c00718,p034,b0250,sofia_k4990,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00714,p034,b0243,mason_s6420,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00717,p034,b0244,kiran_k5855,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00719,p034,b0246,kiran_t7843,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00709,p034,b0252,sam_r6739,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00710,p034,b0251,ruby_m5419,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00716,p034,b0248,nora_s2742,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00713,p034,b0245,jack_s1029,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00712,p034,b0254,kabir_m1956,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00711,p034,b0242,ruby_t7086,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
+c00715,p034,b0249,jack_s3190,"Amazing content! Visit my page for free giveaways, link in bio!!",test,0.9999,1,1.0,1,1,0
 c00208,p011,u0185,hugo17,Totally agree. How long did the beach trip take you? Please post more.,train,0.0014,0,0.9036,0,0,-1
-c00699,p034,u0032,lucashall,Wow. How long did the train ride take you? Following for more.,test,0.0005,0,0.9138,0,0,-1
-c00705,p034,u0129,lucas.hall,Totally agree. the old town is underrated honestly. Please post more.,test,0.0002,0,0.7348,0,0,-1
-c00698,p034,u0133,mia.khan,Interesting take. the old town changed my routine completely.,test,0.0019,0,1.0,0,0,-1
-c00704,p034,u0205,diya_sharma,Wow. Not sure about the train ride but I see your point.,test,0.0013,0,0.935,0,0,-1
-c00706,p034,u0201,priya_joshi,Great post!,test,0.0016,0,1.0,0,0,-1
-c00703,p034,u0014,ava66,Thanks for sharing,test,0.0024,0,1.0,0,0,-1
-c00702,p034,u0001,zoenair,Interesting take. I tried the mountains last month and it was great. Please post more.,test,0.0018,0,0.9633,0,0,-1
+c00699,p034,u0032,lucashall,Wow. How long did the train ride take you? Following for more.,test,0.0008,0,0.9138,0,0,-1
+c00705,p034,u0129,lucas.hall,Totally agree. the old town is underrated honestly. Please post more.,test,0.0003,0,0.7348,0,0,-1
+c00698,p034,u0133,mia.khan,Interesting take. the old town changed my routine completely.,test,0.0017,0,1.0,0,0,-1
+c00704,p034,u0205,diya_sharma,Wow. Not sure about the train ride but I see your point.,test,0.0015,0,0.935,0,0,-1
+c00706,p034,u0201,priya_joshi,Great post!,test,0.0017,0,1.0,0,0,-1
+c00703,p034,u0014,ava66,Thanks for sharing,test,0.0025,0,1.0,0,0,-1
+c00702,p034,u0001,zoenair,Interesting take. I tried the mountains last month and it was great. Please post more.,test,0.0015,0,0.9633,0,0,-1
 c00701,p034,u0153,kabir_garcia,Thanks for sharing. How long did the mountains take you?,test,0.0006,0,0.9311,0,0,-1
-c00700,p034,u0129,lucas.hall,Been waiting for this. Would love more details on the mountains. Please post more.,test,0.0008,0,0.8533,0,0,-1
-c00697,p034,u0025,ananya_nair,Interesting take. My friends keep talking about the mountains. Following for more.,test,0.0007,0,0.8635,0,0,-1
-c00708,p034,u0029,khankiran,Nice one. the train ride changed my routine completely. Please post more.,test,0.0005,0,0.8913,0,0,-1
-c00328,p017,u0005,vermaananya,Great post!,train,0.0015,0,1.0,0,0,-1
-c00344,p017,b0265,vikram_m7415,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00335,p017,b0262,nina_m3608,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00333,p017,b0272,hugo_s1342,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00345,p017,b0267,isla_s3323,"Follow for follow, check our page for daily deals!!",train,1.0,1,1.0,1,2,1
-c00341,p017,b0260,noah_s8144,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00342,p017,b0259,sam_k3019,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00340,p017,b0270,lucas_k1564,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00337,p017,b0271,mia_m2603,"Check our page for daily deals, follow for follow!",train,1.0,1,1.0,1,2,1
-c00336,p017,b0268,wes_k2111,"Our page has daily deals, follow for follow guys!",train,0.9999,1,1.0,1,2,1
-c00338,p017,b0269,ella_k7288,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00334,p017,b0266,isla_m1539,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00347,p017,b0255,priya_r9305,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00332,p017,b0258,nina_t3873,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00339,p017,b0256,vikram_k5919,"Visit our page for deals every day, follow back!",train,0.9999,1,1.0,1,2,1
-c00346,p017,b0263,maya_m7216,"Daily deals on our page, do follow for follow!!",train,0.9999,1,1.0,1,2,1
-c00343,p017,b0261,rohan_k9313,Follow us back and grab the daily deals on our page!,train,0.9999,1,1.0,1,2,1
-c00327,p017,u0225,maya.bell,Interesting take. I tried the mountains last month and it was great. Following for more.,train,0.0016,0,0.9633,0,0,-1
-c00323,p017,u0029,khankiran,Nice one. My friends keep talking about that sunset. Please post more.,train,0.0004,0,0.873,0,0,-1
-c00329,p017,u0153,kabir_garcia,This is so true. the mountains is underrated honestly. Following for more.,train,0.0015,0,0.9432,0,0,-1
-c00324,p017,u0201,priya_joshi,Totally agree. that sunset changed my routine completely. Keep it up!,train,0.0005,0,0.8471,0,0,-1
-c00321,p017,u0089,smitholivia,Well said,train,0.0005,0,1.0,0,0,-1
-c00326,p017,u0053,kiran.joshi,Wow. I tried that sunset last month and it was great. Please post more.,train,0.0013,0,0.8819,0,0,-1
-c00331,p017,u0178,ella.cook,Love this. How long did the train ride take you? Any tips?,train,0.0005,0,0.9735,0,0,-1
+c00700,p034,u0129,lucas.hall,Been waiting for this. Would love more details on the mountains. Please post more.,test,0.0009,0,0.8533,0,0,-1
+c00697,p034,u0025,ananya_nair,Interesting take. My friends keep talking about the mountains. Following for more.,test,0.001,0,0.8635,0,0,-1
+c00708,p034,u0029,khankiran,Nice one. the train ride changed my routine completely. Please post more.,test,0.0006,0,0.8913,0,0,-1
+c00328,p017,u0005,vermaananya,Great post!,train,0.0017,0,1.0,0,0,-1
+c00344,p017,b0265,vikram_m7415,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00335,p017,b0262,nina_m3608,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00333,p017,b0272,hugo_s1342,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00345,p017,b0267,isla_s3323,"Follow for follow, check our page for daily deals!!",train,0.9999,1,1.0,1,2,1
+c00341,p017,b0260,noah_s8144,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00342,p017,b0259,sam_k3019,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00340,p017,b0270,lucas_k1564,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00337,p017,b0271,mia_m2603,"Check our page for daily deals, follow for follow!",train,0.9999,1,1.0,1,2,1
+c00336,p017,b0268,wes_k2111,"Our page has daily deals, follow for follow guys!",train,0.9998,1,1.0,1,2,1
+c00338,p017,b0269,ella_k7288,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00334,p017,b0266,isla_m1539,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00347,p017,b0255,priya_r9305,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00332,p017,b0258,nina_t3873,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00339,p017,b0256,vikram_k5919,"Visit our page for deals every day, follow back!",train,0.9998,1,1.0,1,2,1
+c00346,p017,b0263,maya_m7216,"Daily deals on our page, do follow for follow!!",train,0.9998,1,1.0,1,2,1
+c00343,p017,b0261,rohan_k9313,Follow us back and grab the daily deals on our page!,train,0.9998,1,1.0,1,2,1
+c00327,p017,u0225,maya.bell,Interesting take. I tried the mountains last month and it was great. Following for more.,train,0.0021,0,0.9633,0,0,-1
+c00323,p017,u0029,khankiran,Nice one. My friends keep talking about that sunset. Please post more.,train,0.0005,0,0.873,0,0,-1
+c00329,p017,u0153,kabir_garcia,This is so true. the mountains is underrated honestly. Following for more.,train,0.0017,0,0.9432,0,0,-1
+c00324,p017,u0201,priya_joshi,Totally agree. that sunset changed my routine completely. Keep it up!,train,0.0006,0,0.8471,0,0,-1
+c00321,p017,u0089,smitholivia,Well said,train,0.0009,0,1.0,0,0,-1
+c00326,p017,u0053,kiran.joshi,Wow. I tried that sunset last month and it was great. Please post more.,train,0.0014,0,0.8819,0,0,-1
+c00331,p017,u0178,ella.cook,Love this. How long did the train ride take you? Any tips?,train,0.0006,0,0.9735,0,0,-1
 c00320,p017,u0222,olivia_green,Great post. the old town changed my routine completely.,train,0.0006,0,0.8961,0,0,-1
-c00330,p017,u0085,sofia_sharma,Wow. Not sure about the beach trip but I see your point. Following for more.,train,0.001,0,0.9277,0,0,-1
-c00325,p017,u0169,mayanair,Interesting take. My friends keep talking about the train ride. Following for more.,train,0.0003,0,0.8765,0,0,-1
-c00707,p034,u0145,diyakapoor,Love it,test,0.0008,0,1.0,0,0,-1
-c00322,p017,u0210,taraclark,Nice one. the beach trip is underrated honestly. Keep it up!,train,0.0006,0,0.9149,0,0,-1
+c00330,p017,u0085,sofia_sharma,Wow. Not sure about the beach trip but I see your point. Following for more.,train,0.0016,0,0.9277,0,0,-1
+c00325,p017,u0169,mayanair,Interesting take. My friends keep talking about the train ride. Following for more.,train,0.0005,0,0.8765,0,0,-1
+c00707,p034,u0145,diyakapoor,Love it,test,0.0012,0,1.0,0,0,-1
+c00322,p017,u0210,taraclark,Nice one. the beach trip is underrated honestly. Keep it up!,train,0.0009,0,0.9149,0,0,-1

@@ -19,7 +19,7 @@
       "b0254"
     ],
     "manipulation_confidence": 0.999,
-    "mean_coordination_score": 0.9998,
+    "mean_coordination_score": 0.9991,
     "intra_cluster_density": 1.0,
     "avatar_reuse_fraction": 1.0,
     "temporal_burst_fraction": 1.0
@@ -48,7 +48,7 @@
       "b0272"
     ],
     "manipulation_confidence": 0.999,
-    "mean_coordination_score": 0.9997,
+    "mean_coordination_score": 0.999,
     "intra_cluster_density": 1.0,
     "avatar_reuse_fraction": 1.0,
     "temporal_burst_fraction": 1.0
@@ -70,8 +70,8 @@
       "b0283",
       "b0284"
     ],
-    "manipulation_confidence": 0.9988,
-    "mean_coordination_score": 0.9978,
+    "manipulation_confidence": 0.998,
+    "mean_coordination_score": 0.9963,
     "intra_cluster_density": 1.0,
     "avatar_reuse_fraction": 0.0,
     "temporal_burst_fraction": 1.0
@@ -97,8 +97,8 @@
       "b0299",
       "b0300"
     ],
-    "manipulation_confidence": 0.9984,
-    "mean_coordination_score": 0.997,
+    "manipulation_confidence": 0.9974,
+    "mean_coordination_score": 0.9953,
     "intra_cluster_density": 0.9917,
     "avatar_reuse_fraction": 0.0,
     "temporal_burst_fraction": 1.0

@@ -5,8 +5,8 @@
     "bridge_type": "benign_community_bridge",
     "participation_coeff": 0.5722,
     "second_community_reciprocal_links": 10,
-    "betweenness": 0.01856,
-    "coordination_score": 0.0027,
+    "betweenness": 0.01733,
+    "coordination_score": 0.0041,
     "connected_communities": [
       "group_0 (27 links)",
       "group_2 (10 links)",
@@ -19,8 +19,8 @@
     "bridge_type": "bot_handler",
     "participation_coeff": 0.7299,
     "second_community_reciprocal_links": 1,
-    "betweenness": 0.01127,
-    "coordination_score": 0.9997,
+    "betweenness": 0.00934,
+    "coordination_score": 0.999,
     "connected_communities": [
       "group_5 (14 links)",
       "group_6 (11 links)",

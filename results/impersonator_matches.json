@@ -4,10 +4,10 @@
     "impersonator_handle": "ravi_youngg",
     "target": "u0166",
     "target_handle": "ravi_young",
-    "confidence": 0.9937,
+    "confidence": 0.992,
     "handle_similarity": 1.0,
     "display_name_similarity": 1.0,
-    "avatar_similarity": 0.979
+    "avatar_similarity": 0.9732
   },
   {
     "impersonator": "i0302",
@@ -17,46 +17,46 @@
     "confidence": 0.9905,
     "handle_similarity": 1.0,
     "display_name_similarity": 1.0,
-    "avatar_similarity": 0.9685
+    "avatar_similarity": 0.9682
   },
   {
     "impersonator": "i0305",
     "impersonator_handle": "real_aarav.green",
     "target": "u0171",
     "target_handle": "aarav.green",
-    "confidence": 0.9862,
+    "confidence": 0.9851,
     "handle_similarity": 1.0,
     "display_name_similarity": 1.0,
-    "avatar_similarity": 0.9539
-  },
-  {
-    "impersonator": "i0306",
-    "impersonator_handle": "hug017",
-    "target": "u0185",
-    "target_handle": "hugo17",
-    "confidence": 0.9767,
-    "handle_similarity": 1.0,
-    "display_name_similarity": 1.0,
-    "avatar_similarity": 0.9225
+    "avatar_similarity": 0.9504
   },
   {
     "impersonator": "i0303",
     "impersonator_handle": "islahill_",
     "target": "u0217",
     "target_handle": "islahill",
-    "confidence": 0.9762,
+    "confidence": 0.9782,
     "handle_similarity": 1.0,
     "display_name_similarity": 1.0,
-    "avatar_similarity": 0.9206
+    "avatar_similarity": 0.9273
   },
   {
     "impersonator": "i0304",
     "impersonator_handle": "s4na_gupta",
     "target": "u0059",
     "target_handle": "sana_gupta",
-    "confidence": 0.9752,
+    "confidence": 0.9759,
     "handle_similarity": 1.0,
     "display_name_similarity": 1.0,
-    "avatar_similarity": 0.9174
+    "avatar_similarity": 0.9196
+  },
+  {
+    "impersonator": "i0306",
+    "impersonator_handle": "hug017",
+    "target": "u0185",
+    "target_handle": "hugo17",
+    "confidence": 0.9756,
+    "handle_similarity": 1.0,
+    "display_name_similarity": 1.0,
+    "avatar_similarity": 0.9186
   }
 ]

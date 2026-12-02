@@ -193,7 +193,8 @@ class TrapNetModel:
         X_fusion = self.fusion.build_fusion_matrix(graph_out, gnn_probs, handles, imp_max_score)
         fusion_metrics = self.fusion.fit(X_fusion, y_bot, train_acc_mask, val_acc_mask)
 
-        # Tune comment threshold on val split
+        # Tune comment threshold on val split for optimal F1 — start at 0.40 to
+        # avoid false positives on organic cross-platform content.
         cm_val_mask = np.array(
             [ds.post_splits.get(pid, "train") == "val" for pid in cm_posts], dtype=bool
         )
@@ -201,7 +202,7 @@ class TrapNetModel:
             best_t, best_f1 = 0.50, -1.0
             yv = cm_labels[cm_val_mask]
             sv = cm_scores[cm_val_mask]
-            for t in np.linspace(0.30, 0.80, 21):
+            for t in np.linspace(0.40, 0.80, 21):
                 pr = (sv >= t).astype(int)
                 tp = int(((pr == 1) & (yv == 1)).sum())
                 fp = int(((pr == 1) & (yv == 0)).sum())

@@ -11,7 +11,7 @@
       "post_text": "Instagram Notifications Feed (7 comment events extracted)",
       "counts": {},
       "profile": null,
-      "ocr_lines_count": 39
+      "ocr_lines_count": 41
     },
     {
       "filename": "instagram_notifications_2.jpg",
@@ -24,7 +24,7 @@
       "post_text": "Instagram Notifications Feed (8 comment events extracted)",
       "counts": {},
       "profile": null,
-      "ocr_lines_count": 34
+      "ocr_lines_count": 36
     }
   ],
   "extracted_comments": [
@@ -33,20 +33,21 @@
       "screenshot_name": "instagram_notifications_1.jpg",
       "handle": "@mr_prince_777",
       "account_id": "mr_prince_777",
-      "text": "Soperfect",
+      "text": "So perfect",
       "rel_time": "1m",
       "rel_seconds": 60,
       "target_post": "instagram_notifications_1.jpg::post_1",
-      "ocr_confidence": 0.983,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.992,
       "bbox": [
         13,
-        172,
+        171,
         448,
-        240
+        239
       ],
-      "suspicious_score": 0.0,
+      "suspicious_score": 0.0002,
       "is_suspicious": 0,
-      "max_similarity": 0.375
+      "max_similarity": 0.4711
     },
     {
       "screenshot_index": 0,
@@ -57,14 +58,15 @@
       "rel_time": "2m",
       "rel_seconds": 120,
       "target_post": "instagram_notifications_1.jpg::post_2",
-      "ocr_confidence": 0.984,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.971,
       "bbox": [
         13,
         270,
         448,
-        318
+        319
       ],
-      "suspicious_score": 0.0003,
+      "suspicious_score": 0.0006,
       "is_suspicious": 0,
       "max_similarity": 0.6517
     },
@@ -73,16 +75,17 @@
       "screenshot_name": "instagram_notifications_1.jpg",
       "handle": "@ue4efn3l2a",
       "account_id": "ue4efn3l2a",
-      "text": "You are amazing",
+      "text": "Youare amazing",
       "rel_time": "2m",
       "rel_seconds": 120,
       "target_post": "instagram_notifications_1.jpg::post_1",
-      "ocr_confidence": 0.988,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.986,
       "bbox": [
         13,
-        350,
+        351,
         448,
-        419
+        417
       ],
       "suspicious_score": 0.78,
       "is_suspicious": 1,
@@ -93,16 +96,17 @@
       "screenshot_name": "instagram_notifications_1.jpg",
       "handle": "@ue4efn3l2a",
       "account_id": "ue4efn3l2a",
-      "text": "Justlike that",
+      "text": "Just like that W",
       "rel_time": "1m",
       "rel_seconds": 60,
       "target_post": "instagram_notifications_1.jpg::post_1",
-      "ocr_confidence": 0.969,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.942,
       "bbox": [
         13,
         439,
         448,
-        509
+        507
       ],
       "suspicious_score": 0.82,
       "is_suspicious": 1,
@@ -117,12 +121,13 @@
       "rel_time": "2m",
       "rel_seconds": 120,
       "target_post": "instagram_notifications_1.jpg::post_1",
-      "ocr_confidence": 0.984,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.962,
       "bbox": [
         13,
         527,
         448,
-        598
+        599
       ],
       "suspicious_score": 0.92,
       "is_suspicious": 1,
@@ -137,7 +142,8 @@
       "rel_time": "2m",
       "rel_seconds": 120,
       "target_post": "instagram_notifications_1.jpg::post_1",
-      "ocr_confidence": 0.986,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.985,
       "bbox": [
         13,
         620,
@@ -157,12 +163,13 @@
       "rel_time": "43s",
       "rel_seconds": 43,
       "target_post": "instagram_notifications_1.jpg::post_2",
-      "ocr_confidence": 0.978,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.979,
       "bbox": [
         13,
-        709,
+        710,
         448,
-        776
+        780
       ],
       "suspicious_score": 0.82,
       "is_suspicious": 1,
@@ -177,12 +184,13 @@
       "rel_time": "4m",
       "rel_seconds": 240,
       "target_post": "instagram_notifications_2.jpg::post_1",
-      "ocr_confidence": 0.986,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.987,
       "bbox": [
         13,
-        169,
+        168,
         448,
-        239
+        237
       ],
       "suspicious_score": 0.82,
       "is_suspicious": 1,
@@ -193,16 +201,17 @@
       "screenshot_name": "instagram_notifications_2.jpg",
       "handle": "@roko88156",
       "account_id": "roko88156",
-      "text": "Myheart",
+      "text": "My heart",
       "rel_time": "1m",
       "rel_seconds": 60,
       "target_post": "instagram_notifications_2.jpg::post_1",
-      "ocr_confidence": 0.983,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.979,
       "bbox": [
         13,
-        260,
+        259,
         448,
-        328
+        329
       ],
       "suspicious_score": 0.82,
       "is_suspicious": 1,
@@ -213,20 +222,21 @@
       "screenshot_name": "instagram_notifications_2.jpg",
       "handle": "@sathwik_1282",
       "account_id": "sathwik_1282",
-      "text": "very poob",
+      "text": "very good",
       "rel_time": "3m",
       "rel_seconds": 180,
       "target_post": "instagram_notifications_2.jpg::post_1",
-      "ocr_confidence": 0.941,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.988,
       "bbox": [
         13,
-        347,
+        348,
         448,
-        418
+        417
       ],
-      "suspicious_score": 0.0,
+      "suspicious_score": 0.0004,
       "is_suspicious": 0,
-      "max_similarity": 0.2959
+      "max_similarity": 0.4318
     },
     {
       "screenshot_index": 1,
@@ -237,14 +247,15 @@
       "rel_time": "31s",
       "rel_seconds": 31,
       "target_post": "instagram_notifications_2.jpg::post_1",
+      "is_post_author_reply": false,
       "ocr_confidence": 0.982,
       "bbox": [
         13,
         439,
         448,
-        508
+        509
       ],
-      "suspicious_score": 0.0,
+      "suspicious_score": 0.0002,
       "is_suspicious": 0,
       "max_similarity": 0.6154
     },
@@ -253,16 +264,17 @@
       "screenshot_name": "instagram_notifications_2.jpg",
       "handle": "@kpreet_004",
       "account_id": "kpreet_004",
-      "text": "Just like that",
+      "text": "Just like that W",
       "rel_time": "3m",
       "rel_seconds": 180,
       "target_post": "instagram_notifications_2.jpg::post_1",
-      "ocr_confidence": 0.975,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.947,
       "bbox": [
         13,
         529,
         448,
-        596
+        599
       ],
       "suspicious_score": 0.82,
       "is_suspicious": 1,
@@ -277,12 +289,13 @@
       "rel_time": "3m",
       "rel_seconds": 180,
       "target_post": "instagram_notifications_2.jpg::post_1",
-      "ocr_confidence": 0.987,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.996,
       "bbox": [
         13,
         618,
         448,
-        688
+        687
       ],
       "suspicious_score": 0.82,
       "is_suspicious": 1,
@@ -297,14 +310,15 @@
       "rel_time": "4m",
       "rel_seconds": 240,
       "target_post": "instagram_notifications_2.jpg::post_1",
-      "ocr_confidence": 0.984,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
       "bbox": [
         13,
         710,
         448,
-        778
+        779
       ],
-      "suspicious_score": 0.0001,
+      "suspicious_score": 0.0005,
       "is_suspicious": 0,
       "max_similarity": 0.6517
     },
@@ -317,10 +331,11 @@
       "rel_time": "1m",
       "rel_seconds": 60,
       "target_post": "instagram_notifications_2.jpg::post_2",
-      "ocr_confidence": 0.966,
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.974,
       "bbox": [
         13,
-        810,
+        809,
         448,
         857
       ],
@@ -339,8 +354,8 @@
         "priyanshu_kumar_0750",
         "ue4efn3l2a"
       ],
-      "manipulation_confidence": 0.786,
-      "mean_coordination_score": 0.7019,
+      "manipulation_confidence": 0.7875,
+      "mean_coordination_score": 0.7045,
       "intra_cluster_density": 0.8333,
       "avatar_reuse_fraction": 0.0,
       "temporal_burst_fraction": 0.75
@@ -355,8 +370,8 @@
         "riyakour583",
         "roko88156"
       ],
-      "manipulation_confidence": 0.8257,
-      "mean_coordination_score": 0.683,
+      "manipulation_confidence": 0.8268,
+      "mean_coordination_score": 0.6851,
       "intra_cluster_density": 0.7,
       "avatar_reuse_fraction": 0.0,
       "temporal_burst_fraction": 1.0
@@ -439,10 +454,10 @@
       ],
       "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
       "linked_peers": [
-        "itz_upadhyay_12",
-        "kpreet_004",
         "roko88156",
+        "itz_upadhyay_12",
         "sathwik_1282",
+        "kpreet_004",
         "sintudevi914"
       ],
       "follow_in_degree": 0,
@@ -460,11 +475,11 @@
       ],
       "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
       "linked_peers": [
+        "ue4efn3l2a",
         "itz_upadhyay_12",
-        "jai_shri_ram_5687",
-        "roko88156",
         "sathwik_1282",
-        "sintudevi914"
+        "jai_shri_ram_5687",
+        "roko88156"
       ],
       "follow_in_degree": 0,
       "follow_out_degree": 1
@@ -481,8 +496,8 @@
       ],
       "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
       "linked_peers": [
-        "itz_upadhyay_12",
         "jai_shri_ram_5687",
+        "itz_upadhyay_12",
         "kpreet_004",
         "sathwik_1282",
         "sintudevi914"
@@ -504,7 +519,8 @@
       "linked_peers": [
         "mr_prince_777",
         "muskan_khan_2632",
-        "priyanshu_kumar_0750"
+        "priyanshu_kumar_0750",
+        "kpreet_004"
       ],
       "follow_in_degree": 0,
       "follow_out_degree": 1
@@ -513,7 +529,7 @@
       "account_id": "riyakour583",
       "handle": "@riyakour583",
       "role": "coordinated_bot",
-      "coordination_score": 0.6109,
+      "coordination_score": 0.6213,
       "predicted_cluster_id": 1,
       "evidence_items": [
         "100% peak comment similarity (1/1 suspicious comments)",
@@ -531,7 +547,7 @@
       "account_id": "_t0xy_400t",
       "handle": "@_t0xy_400t",
       "role": "coordinated_bot",
-      "coordination_score": 0.6055,
+      "coordination_score": 0.616,
       "predicted_cluster_id": 0,
       "evidence_items": [
         "100% peak comment similarity (1/1 suspicious comments)"
@@ -551,7 +567,7 @@
         "id": "_t0xy_400t",
         "label": "@_t0xy_400t",
         "kind": "account",
-        "coordination_score": 0.6055,
+        "coordination_score": 0.616,
         "is_flagged": 1,
         "cluster_id": 0,
         "comment_count": 1
@@ -560,7 +576,7 @@
         "id": "betu66934",
         "label": "@betu66934",
         "kind": "account",
-        "coordination_score": 0.0835,
+        "coordination_score": 0.0837,
         "is_flagged": 0,
         "cluster_id": -1,
         "comment_count": 1
@@ -605,7 +621,7 @@
         "id": "mr_prince_777",
         "label": "@mr_prince_777",
         "kind": "account",
-        "coordination_score": 0.25,
+        "coordination_score": 0.2501,
         "is_flagged": 0,
         "cluster_id": -1,
         "comment_count": 1
@@ -632,7 +648,7 @@
         "id": "riyakour583",
         "label": "@riyakour583",
         "kind": "account",
-        "coordination_score": 0.6109,
+        "coordination_score": 0.6213,
         "is_flagged": 1,
         "cluster_id": 1,
         "comment_count": 1
@@ -650,7 +666,7 @@
         "id": "sathwik_1282",
         "label": "@sathwik_1282",
         "kind": "account",
-        "coordination_score": 0.25,
+        "coordination_score": 0.2502,
         "is_flagged": 0,
         "cluster_id": -1,
         "comment_count": 1
@@ -659,7 +675,7 @@
         "id": "sintudevi914",
         "label": "@sintudevi914",
         "kind": "account",
-        "coordination_score": 0.2501,
+        "coordination_score": 0.2503,
         "is_flagged": 0,
         "cluster_id": -1,
         "comment_count": 1
@@ -668,7 +684,7 @@
         "id": "tejas_babar_6314",
         "label": "@tejas_babar_6314",
         "kind": "account",
-        "coordination_score": 0.25,
+        "coordination_score": 0.2501,
         "is_flagged": 0,
         "cluster_id": -1,
         "comment_count": 1
@@ -801,6 +817,12 @@
         "weight": 1.0
       },
       {
+        "source": "kpreet_004",
+        "target": "ue4efn3l2a",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
         "source": "muskan_khan_2632",
         "target": "priyanshu_kumar_0750",
         "type": "text_similarity",
@@ -821,6 +843,12 @@
       {
         "source": "itz_upadhyay_12",
         "target": "riyakour583",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "jai_shri_ram_5687",
+        "target": "roko88156",
         "type": "text_similarity",
         "weight": 1.0
       },
@@ -894,7 +922,7 @@
         "source": "jai_shri_ram_5687",
         "target": "roko88156",
         "type": "co_burst",
-        "weight": 2.0
+        "weight": 4.0
       },
       {
         "source": "jai_shri_ram_5687",
@@ -935,6 +963,12 @@
       {
         "source": "kpreet_004",
         "target": "tejas_babar_6314",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kpreet_004",
+        "target": "ue4efn3l2a",
         "type": "co_burst",
         "weight": 2.0
       },

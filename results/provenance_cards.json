@@ -3,7 +3,7 @@
     "account_id": "b0242",
     "handle": "ruby_t7086",
     "role": "coordinated_bot",
-    "coordination_score": 0.9999,
+    "coordination_score": 0.9992,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -25,7 +25,7 @@
     "account_id": "b0250",
     "handle": "sofia_k4990",
     "role": "coordinated_bot",
-    "coordination_score": 0.9999,
+    "coordination_score": 0.9992,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -47,7 +47,7 @@
     "account_id": "b0251",
     "handle": "ruby_m5419",
     "role": "coordinated_bot",
-    "coordination_score": 0.9999,
+    "coordination_score": 0.9992,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -69,7 +69,7 @@
     "account_id": "b0265",
     "handle": "vikram_m7415",
     "role": "coordinated_bot",
-    "coordination_score": 0.9999,
+    "coordination_score": 0.9992,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -88,32 +88,10 @@
     "follow_out_degree": 21
   },
   {
-    "account_id": "b0245",
-    "handle": "jack_s1029",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9998,
-    "predicted_cluster_id": 0,
-    "evidence_items": [
-      "100% peak comment similarity (6/6 suspicious comments)",
-      "Visual avatar match (1.00 sim across 4 account(s))",
-      "4 reciprocal follows; 85 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (6/6 suspicious comments); Visual avatar match (1.00 sim across 4 account(s)); 4 reciprocal follows; 85 tight co-commenting burst links",
-    "linked_peers": [
-      "b0251",
-      "b0253",
-      "b0254",
-      "b0250",
-      "b0246"
-    ],
-    "follow_in_degree": 8,
-    "follow_out_degree": 26
-  },
-  {
     "account_id": "b0246",
     "handle": "kiran_t7843",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -135,7 +113,7 @@
     "account_id": "b0247",
     "handle": "ravi_m1746",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -157,7 +135,7 @@
     "account_id": "b0248",
     "handle": "nora_s2742",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -179,7 +157,7 @@
     "account_id": "b0253",
     "handle": "isla_k1720",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -201,7 +179,7 @@
     "account_id": "b0254",
     "handle": "kabir_m1956",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -223,7 +201,7 @@
     "account_id": "b0255",
     "handle": "priya_r9305",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -245,7 +223,7 @@
     "account_id": "b0256",
     "handle": "vikram_k5919",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -267,7 +245,7 @@
     "account_id": "b0259",
     "handle": "sam_k3019",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -289,7 +267,7 @@
     "account_id": "b0261",
     "handle": "rohan_k9313",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -308,54 +286,10 @@
     "follow_out_degree": 21
   },
   {
-    "account_id": "b0262",
-    "handle": "nina_m3608",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9998,
-    "predicted_cluster_id": 1,
-    "evidence_items": [
-      "100% peak comment similarity (5/5 suspicious comments)",
-      "Visual avatar match (1.00 sim across 6 account(s))",
-      "6 reciprocal follows; 94 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 6 reciprocal follows; 94 tight co-commenting burst links",
-    "linked_peers": [
-      "b0269",
-      "b0261",
-      "b0267",
-      "b0263",
-      "b0272"
-    ],
-    "follow_in_degree": 9,
-    "follow_out_degree": 25
-  },
-  {
-    "account_id": "b0263",
-    "handle": "maya_m7216",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9998,
-    "predicted_cluster_id": 1,
-    "evidence_items": [
-      "100% peak comment similarity (6/6 suspicious comments)",
-      "Visual avatar match (1.00 sim across 3 account(s))",
-      "6 reciprocal follows; 111 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (6/6 suspicious comments); Visual avatar match (1.00 sim across 3 account(s)); 6 reciprocal follows; 111 tight co-commenting burst links",
-    "linked_peers": [
-      "b0272",
-      "b0271",
-      "b0259",
-      "b0261",
-      "b0270"
-    ],
-    "follow_in_degree": 8,
-    "follow_out_degree": 25
-  },
-  {
     "account_id": "b0267",
     "handle": "isla_s3323",
     "role": "coordinated_bot",
-    "coordination_score": 0.9998,
+    "coordination_score": 0.9991,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -377,7 +311,7 @@
     "account_id": "b0241",
     "handle": "noah_s8422",
     "role": "bot_handler_bridge",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.999,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -397,10 +331,142 @@
     "follow_out_degree": 31
   },
   {
+    "account_id": "b0245",
+    "handle": "jack_s1029",
+    "role": "coordinated_bot",
+    "coordination_score": 0.999,
+    "predicted_cluster_id": 0,
+    "evidence_items": [
+      "100% peak comment similarity (6/6 suspicious comments)",
+      "Visual avatar match (1.00 sim across 4 account(s))",
+      "4 reciprocal follows; 85 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (6/6 suspicious comments); Visual avatar match (1.00 sim across 4 account(s)); 4 reciprocal follows; 85 tight co-commenting burst links",
+    "linked_peers": [
+      "b0251",
+      "b0253",
+      "b0254",
+      "b0250",
+      "b0246"
+    ],
+    "follow_in_degree": 8,
+    "follow_out_degree": 26
+  },
+  {
+    "account_id": "b0258",
+    "handle": "nina_t3873",
+    "role": "coordinated_bot",
+    "coordination_score": 0.999,
+    "predicted_cluster_id": 1,
+    "evidence_items": [
+      "100% peak comment similarity (5/5 suspicious comments)",
+      "Visual avatar match (1.00 sim across 6 account(s))",
+      "3 reciprocal follows; 95 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 3 reciprocal follows; 95 tight co-commenting burst links",
+    "linked_peers": [
+      "b0261",
+      "b0269",
+      "b0265",
+      "b0256",
+      "b0266"
+    ],
+    "follow_in_degree": 6,
+    "follow_out_degree": 22
+  },
+  {
+    "account_id": "b0262",
+    "handle": "nina_m3608",
+    "role": "coordinated_bot",
+    "coordination_score": 0.999,
+    "predicted_cluster_id": 1,
+    "evidence_items": [
+      "100% peak comment similarity (5/5 suspicious comments)",
+      "Visual avatar match (1.00 sim across 6 account(s))",
+      "6 reciprocal follows; 94 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 6 reciprocal follows; 94 tight co-commenting burst links",
+    "linked_peers": [
+      "b0269",
+      "b0261",
+      "b0267",
+      "b0263",
+      "b0272"
+    ],
+    "follow_in_degree": 9,
+    "follow_out_degree": 25
+  },
+  {
+    "account_id": "b0263",
+    "handle": "maya_m7216",
+    "role": "coordinated_bot",
+    "coordination_score": 0.999,
+    "predicted_cluster_id": 1,
+    "evidence_items": [
+      "100% peak comment similarity (6/6 suspicious comments)",
+      "Visual avatar match (1.00 sim across 3 account(s))",
+      "6 reciprocal follows; 111 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (6/6 suspicious comments); Visual avatar match (1.00 sim across 3 account(s)); 6 reciprocal follows; 111 tight co-commenting burst links",
+    "linked_peers": [
+      "b0272",
+      "b0271",
+      "b0259",
+      "b0261",
+      "b0270"
+    ],
+    "follow_in_degree": 8,
+    "follow_out_degree": 25
+  },
+  {
+    "account_id": "b0266",
+    "handle": "isla_m1539",
+    "role": "coordinated_bot",
+    "coordination_score": 0.999,
+    "predicted_cluster_id": 1,
+    "evidence_items": [
+      "100% peak comment similarity (5/5 suspicious comments)",
+      "Visual avatar match (1.00 sim across 6 account(s))",
+      "4 reciprocal follows; 96 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 4 reciprocal follows; 96 tight co-commenting burst links",
+    "linked_peers": [
+      "b0261",
+      "b0269",
+      "b0270",
+      "b0272",
+      "b0256"
+    ],
+    "follow_in_degree": 9,
+    "follow_out_degree": 23
+  },
+  {
+    "account_id": "b0269",
+    "handle": "ella_k7288",
+    "role": "coordinated_bot",
+    "coordination_score": 0.999,
+    "predicted_cluster_id": 1,
+    "evidence_items": [
+      "100% peak comment similarity (6/6 suspicious comments)",
+      "Visual avatar match (1.00 sim across 6 account(s))",
+      "5 reciprocal follows; 111 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (6/6 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 5 reciprocal follows; 111 tight co-commenting burst links",
+    "linked_peers": [
+      "b0261",
+      "b0262",
+      "b0267",
+      "b0256",
+      "b0266"
+    ],
+    "follow_in_degree": 13,
+    "follow_out_degree": 20
+  },
+  {
     "account_id": "b0243",
     "handle": "mason_s6420",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -422,7 +488,7 @@
     "account_id": "b0244",
     "handle": "kiran_k5855",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -444,7 +510,7 @@
     "account_id": "b0249",
     "handle": "jack_s3190",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -466,7 +532,7 @@
     "account_id": "b0252",
     "handle": "sam_r6739",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 0,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -485,32 +551,10 @@
     "follow_out_degree": 19
   },
   {
-    "account_id": "b0258",
-    "handle": "nina_t3873",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9997,
-    "predicted_cluster_id": 1,
-    "evidence_items": [
-      "100% peak comment similarity (5/5 suspicious comments)",
-      "Visual avatar match (1.00 sim across 6 account(s))",
-      "3 reciprocal follows; 95 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 3 reciprocal follows; 95 tight co-commenting burst links",
-    "linked_peers": [
-      "b0261",
-      "b0269",
-      "b0265",
-      "b0256",
-      "b0266"
-    ],
-    "follow_in_degree": 6,
-    "follow_out_degree": 22
-  },
-  {
     "account_id": "b0260",
     "handle": "noah_s8144",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -532,7 +576,7 @@
     "account_id": "b0264",
     "handle": "wes_k1434",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (3/3 suspicious comments)",
@@ -551,32 +595,10 @@
     "follow_out_degree": 19
   },
   {
-    "account_id": "b0266",
-    "handle": "isla_m1539",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9997,
-    "predicted_cluster_id": 1,
-    "evidence_items": [
-      "100% peak comment similarity (5/5 suspicious comments)",
-      "Visual avatar match (1.00 sim across 6 account(s))",
-      "4 reciprocal follows; 96 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 4 reciprocal follows; 96 tight co-commenting burst links",
-    "linked_peers": [
-      "b0261",
-      "b0269",
-      "b0270",
-      "b0272",
-      "b0256"
-    ],
-    "follow_in_degree": 9,
-    "follow_out_degree": 23
-  },
-  {
     "account_id": "b0268",
     "handle": "wes_k2111",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -595,32 +617,10 @@
     "follow_out_degree": 20
   },
   {
-    "account_id": "b0269",
-    "handle": "ella_k7288",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9997,
-    "predicted_cluster_id": 1,
-    "evidence_items": [
-      "100% peak comment similarity (6/6 suspicious comments)",
-      "Visual avatar match (1.00 sim across 6 account(s))",
-      "5 reciprocal follows; 111 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (6/6 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 5 reciprocal follows; 111 tight co-commenting burst links",
-    "linked_peers": [
-      "b0261",
-      "b0262",
-      "b0267",
-      "b0256",
-      "b0266"
-    ],
-    "follow_in_degree": 13,
-    "follow_out_degree": 20
-  },
-  {
     "account_id": "b0272",
     "handle": "hugo_s1342",
     "role": "coordinated_bot",
-    "coordination_score": 0.9997,
+    "coordination_score": 0.9989,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -639,32 +639,10 @@
     "follow_out_degree": 18
   },
   {
-    "account_id": "b0257",
-    "handle": "ella_k7146",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9996,
-    "predicted_cluster_id": 1,
-    "evidence_items": [
-      "100% peak comment similarity (5/5 suspicious comments)",
-      "Visual avatar match (1.00 sim across 6 account(s))",
-      "6 reciprocal follows; 93 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 6 reciprocal follows; 93 tight co-commenting burst links",
-    "linked_peers": [
-      "b0265",
-      "b0259",
-      "b0270",
-      "b0256",
-      "b0255"
-    ],
-    "follow_in_degree": 10,
-    "follow_out_degree": 23
-  },
-  {
     "account_id": "b0271",
     "handle": "mia_m2603",
     "role": "coordinated_bot",
-    "coordination_score": 0.9996,
+    "coordination_score": 0.9988,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -683,10 +661,32 @@
     "follow_out_degree": 21
   },
   {
+    "account_id": "b0257",
+    "handle": "ella_k7146",
+    "role": "coordinated_bot",
+    "coordination_score": 0.9987,
+    "predicted_cluster_id": 1,
+    "evidence_items": [
+      "100% peak comment similarity (5/5 suspicious comments)",
+      "Visual avatar match (1.00 sim across 6 account(s))",
+      "6 reciprocal follows; 93 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 6 reciprocal follows; 93 tight co-commenting burst links",
+    "linked_peers": [
+      "b0265",
+      "b0259",
+      "b0270",
+      "b0256",
+      "b0255"
+    ],
+    "follow_in_degree": 10,
+    "follow_out_degree": 23
+  },
+  {
     "account_id": "b0270",
     "handle": "lucas_k1564",
     "role": "coordinated_bot",
-    "coordination_score": 0.9995,
+    "coordination_score": 0.9987,
     "predicted_cluster_id": 1,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -708,7 +708,7 @@
     "account_id": "b0290",
     "handle": "sofia_hall",
     "role": "coordinated_bot",
-    "coordination_score": 0.9991,
+    "coordination_score": 0.9981,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -729,7 +729,7 @@
     "account_id": "b0274",
     "handle": "ninapatel",
     "role": "coordinated_bot",
-    "coordination_score": 0.999,
+    "coordination_score": 0.998,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -750,7 +750,7 @@
     "account_id": "b0283",
     "handle": "yusufgreen",
     "role": "coordinated_bot",
-    "coordination_score": 0.9988,
+    "coordination_score": 0.9978,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -771,7 +771,7 @@
     "account_id": "b0282",
     "handle": "wes.jain",
     "role": "coordinated_bot",
-    "coordination_score": 0.9987,
+    "coordination_score": 0.9976,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -792,7 +792,7 @@
     "account_id": "b0296",
     "handle": "priyagarcia",
     "role": "coordinated_bot",
-    "coordination_score": 0.9986,
+    "coordination_score": 0.9974,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -813,7 +813,7 @@
     "account_id": "b0278",
     "handle": "nora13",
     "role": "coordinated_bot",
-    "coordination_score": 0.9984,
+    "coordination_score": 0.9972,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -834,7 +834,7 @@
     "account_id": "b0297",
     "handle": "fatimabell",
     "role": "coordinated_bot",
-    "coordination_score": 0.9983,
+    "coordination_score": 0.997,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (2/2 suspicious comments)",
@@ -855,7 +855,7 @@
     "account_id": "b0280",
     "handle": "ira_singh",
     "role": "coordinated_bot",
-    "coordination_score": 0.9982,
+    "coordination_score": 0.9969,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (3/3 suspicious comments)",
@@ -873,31 +873,10 @@
     "follow_out_degree": 21
   },
   {
-    "account_id": "b0295",
-    "handle": "mason.nair",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9981,
-    "predicted_cluster_id": 3,
-    "evidence_items": [
-      "100% peak comment similarity (4/4 suspicious comments)",
-      "2 reciprocal follows; 4 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (4/4 suspicious comments); 2 reciprocal follows; 4 tight co-commenting burst links",
-    "linked_peers": [
-      "b0293",
-      "b0287",
-      "b0288",
-      "b0289",
-      "b0291"
-    ],
-    "follow_in_degree": 7,
-    "follow_out_degree": 20
-  },
-  {
     "account_id": "b0273",
     "handle": "zoe65",
     "role": "coordinated_bot",
-    "coordination_score": 0.998,
+    "coordination_score": 0.9968,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -918,7 +897,7 @@
     "account_id": "b0276",
     "handle": "rohan.lee",
     "role": "coordinated_bot",
-    "coordination_score": 0.998,
+    "coordination_score": 0.9966,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -936,10 +915,31 @@
     "follow_out_degree": 16
   },
   {
+    "account_id": "b0295",
+    "handle": "mason.nair",
+    "role": "coordinated_bot",
+    "coordination_score": 0.9966,
+    "predicted_cluster_id": 3,
+    "evidence_items": [
+      "100% peak comment similarity (4/4 suspicious comments)",
+      "2 reciprocal follows; 4 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (4/4 suspicious comments); 2 reciprocal follows; 4 tight co-commenting burst links",
+    "linked_peers": [
+      "b0293",
+      "b0287",
+      "b0288",
+      "b0289",
+      "b0291"
+    ],
+    "follow_in_degree": 7,
+    "follow_out_degree": 20
+  },
+  {
     "account_id": "b0284",
     "handle": "sam_patel",
     "role": "coordinated_bot",
-    "coordination_score": 0.9979,
+    "coordination_score": 0.9965,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -960,7 +960,7 @@
     "account_id": "b0275",
     "handle": "miaallen",
     "role": "coordinated_bot",
-    "coordination_score": 0.9978,
+    "coordination_score": 0.9963,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -978,31 +978,10 @@
     "follow_out_degree": 17
   },
   {
-    "account_id": "b0292",
-    "handle": "mason.iyer",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9975,
-    "predicted_cluster_id": 3,
-    "evidence_items": [
-      "100% peak comment similarity (4/4 suspicious comments)",
-      "2 reciprocal follows; 6 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (4/4 suspicious comments); 2 reciprocal follows; 6 tight co-commenting burst links",
-    "linked_peers": [
-      "b0289",
-      "b0290",
-      "b0288",
-      "b0293",
-      "b0287"
-    ],
-    "follow_in_degree": 5,
-    "follow_out_degree": 17
-  },
-  {
     "account_id": "b0299",
     "handle": "mason78",
     "role": "coordinated_bot",
-    "coordination_score": 0.9975,
+    "coordination_score": 0.9961,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -1020,10 +999,31 @@
     "follow_out_degree": 21
   },
   {
+    "account_id": "b0292",
+    "handle": "mason.iyer",
+    "role": "coordinated_bot",
+    "coordination_score": 0.996,
+    "predicted_cluster_id": 3,
+    "evidence_items": [
+      "100% peak comment similarity (4/4 suspicious comments)",
+      "2 reciprocal follows; 6 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (4/4 suspicious comments); 2 reciprocal follows; 6 tight co-commenting burst links",
+    "linked_peers": [
+      "b0289",
+      "b0290",
+      "b0288",
+      "b0293",
+      "b0287"
+    ],
+    "follow_in_degree": 5,
+    "follow_out_degree": 17
+  },
+  {
     "account_id": "b0281",
     "handle": "ravisingh",
     "role": "coordinated_bot",
-    "coordination_score": 0.9974,
+    "coordination_score": 0.9958,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -1041,31 +1041,10 @@
     "follow_out_degree": 20
   },
   {
-    "account_id": "b0289",
-    "handle": "isla.bell",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9972,
-    "predicted_cluster_id": 3,
-    "evidence_items": [
-      "100% peak comment similarity (6/6 suspicious comments)",
-      "4 reciprocal follows; 3 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (6/6 suspicious comments); 4 reciprocal follows; 3 tight co-commenting burst links",
-    "linked_peers": [
-      "b0290",
-      "b0294",
-      "b0293",
-      "b0298",
-      "b0292"
-    ],
-    "follow_in_degree": 8,
-    "follow_out_degree": 24
-  },
-  {
     "account_id": "b0294",
     "handle": "zanegarcia",
     "role": "coordinated_bot",
-    "coordination_score": 0.9972,
+    "coordination_score": 0.9957,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -1086,7 +1065,7 @@
     "account_id": "b0285",
     "handle": "ella22",
     "role": "coordinated_bot",
-    "coordination_score": 0.9971,
+    "coordination_score": 0.9956,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -1104,10 +1083,31 @@
     "follow_out_degree": 20
   },
   {
+    "account_id": "b0289",
+    "handle": "isla.bell",
+    "role": "coordinated_bot",
+    "coordination_score": 0.9955,
+    "predicted_cluster_id": 3,
+    "evidence_items": [
+      "100% peak comment similarity (6/6 suspicious comments)",
+      "4 reciprocal follows; 3 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (6/6 suspicious comments); 4 reciprocal follows; 3 tight co-commenting burst links",
+    "linked_peers": [
+      "b0290",
+      "b0294",
+      "b0293",
+      "b0298",
+      "b0292"
+    ],
+    "follow_in_degree": 8,
+    "follow_out_degree": 24
+  },
+  {
     "account_id": "b0288",
     "handle": "cookmason",
     "role": "coordinated_bot",
-    "coordination_score": 0.9969,
+    "coordination_score": 0.9952,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -1128,7 +1128,7 @@
     "account_id": "b0300",
     "handle": "adamskabir",
     "role": "coordinated_bot",
-    "coordination_score": 0.9968,
+    "coordination_score": 0.9951,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (6/6 suspicious comments)",
@@ -1146,31 +1146,10 @@
     "follow_out_degree": 22
   },
   {
-    "account_id": "b0287",
-    "handle": "sharmamaya",
-    "role": "coordinated_bot",
-    "coordination_score": 0.9963,
-    "predicted_cluster_id": 3,
-    "evidence_items": [
-      "100% peak comment similarity (5/5 suspicious comments)",
-      "4 reciprocal follows; 4 tight co-commenting burst links"
-    ],
-    "summary": "100% peak comment similarity (5/5 suspicious comments); 4 reciprocal follows; 4 tight co-commenting burst links",
-    "linked_peers": [
-      "b0293",
-      "b0286",
-      "b0290",
-      "b0295",
-      "b0289"
-    ],
-    "follow_in_degree": 8,
-    "follow_out_degree": 21
-  },
-  {
     "account_id": "b0286",
     "handle": "guptamateo",
     "role": "coordinated_bot",
-    "coordination_score": 0.9962,
+    "coordination_score": 0.9944,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -1191,7 +1170,7 @@
     "account_id": "b0279",
     "handle": "aarav.fox",
     "role": "coordinated_bot",
-    "coordination_score": 0.9961,
+    "coordination_score": 0.9939,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (3/3 suspicious comments)",
@@ -1212,7 +1191,7 @@
     "account_id": "b0298",
     "handle": "wes.reddy",
     "role": "coordinated_bot",
-    "coordination_score": 0.9959,
+    "coordination_score": 0.9939,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (4/4 suspicious comments)",
@@ -1230,16 +1209,38 @@
     "follow_out_degree": 19
   },
   {
-    "account_id": "b0293",
-    "handle": "nora.singh",
+    "account_id": "b0287",
+    "handle": "sharmamaya",
     "role": "coordinated_bot",
-    "coordination_score": 0.9955,
+    "coordination_score": 0.9937,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
+      "4 reciprocal follows; 4 tight co-commenting burst links"
+    ],
+    "summary": "100% peak comment similarity (5/5 suspicious comments); 4 reciprocal follows; 4 tight co-commenting burst links",
+    "linked_peers": [
+      "b0293",
+      "b0286",
+      "b0290",
+      "b0295",
+      "b0289"
+    ],
+    "follow_in_degree": 8,
+    "follow_out_degree": 21
+  },
+  {
+    "account_id": "b0293",
+    "handle": "nora.singh",
+    "role": "coordinated_bot",
+    "coordination_score": 0.9931,
+    "predicted_cluster_id": 3,
+    "evidence_items": [
+      "100% peak comment similarity (5/5 suspicious comments)",
+      "Visual avatar match (0.88 sim across 1 account(s))",
       "1 reciprocal follows; 5 tight co-commenting burst links"
     ],
-    "summary": "100% peak comment similarity (5/5 suspicious comments); 1 reciprocal follows; 5 tight co-commenting burst links",
+    "summary": "100% peak comment similarity (5/5 suspicious comments); Visual avatar match (0.88 sim across 1 account(s)); 1 reciprocal follows; 5 tight co-commenting burst links",
     "linked_peers": [
       "b0287",
       "b0288",
@@ -1254,7 +1255,7 @@
     "account_id": "b0277",
     "handle": "emma.hill",
     "role": "coordinated_bot",
-    "coordination_score": 0.9949,
+    "coordination_score": 0.9924,
     "predicted_cluster_id": 2,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -1275,7 +1276,7 @@
     "account_id": "b0291",
     "handle": "clarkarjun",
     "role": "coordinated_bot",
-    "coordination_score": 0.9943,
+    "coordination_score": 0.9917,
     "predicted_cluster_id": 3,
     "evidence_items": [
       "100% peak comment similarity (5/5 suspicious comments)",
@@ -1297,7 +1298,7 @@
     "account_id": "u0173",
     "handle": "nina.bell",
     "role": "benign_bridge",
-    "coordination_score": 0.0027,
+    "coordination_score": 0.0041,
     "predicted_cluster_id": -1,
     "evidence_items": [
       "97% peak comment similarity (0/3 suspicious comments)",
@@ -1319,13 +1320,13 @@
     "account_id": "i0303",
     "handle": "islahill_",
     "role": "impersonator",
-    "coordination_score": 0.0019,
+    "coordination_score": 0.0026,
     "predicted_cluster_id": -1,
     "evidence_items": [
-      "Visual avatar match (0.92 sim across 1 account(s))",
-      "Impersonates @islahill (handle sim 1.00, avatar sim 0.92)"
+      "Visual avatar match (0.93 sim across 1 account(s))",
+      "Impersonates @islahill (handle sim 1.00, avatar sim 0.93)"
     ],
-    "summary": "Visual avatar match (0.92 sim across 1 account(s)); Impersonates @islahill (handle sim 1.00, avatar sim 0.92)",
+    "summary": "Visual avatar match (0.93 sim across 1 account(s)); Impersonates @islahill (handle sim 1.00, avatar sim 0.93)",
     "linked_peers": [
       "u0217"
     ],
@@ -1336,13 +1337,13 @@
     "account_id": "i0301",
     "handle": "ravi_youngg",
     "role": "impersonator",
-    "coordination_score": 0.0009,
+    "coordination_score": 0.0013,
     "predicted_cluster_id": -1,
     "evidence_items": [
-      "Visual avatar match (0.98 sim across 1 account(s))",
-      "Impersonates @ravi_young (handle sim 1.00, avatar sim 0.98)"
+      "Visual avatar match (0.97 sim across 1 account(s))",
+      "Impersonates @ravi_young (handle sim 1.00, avatar sim 0.97)"
     ],
-    "summary": "Visual avatar match (0.98 sim across 1 account(s)); Impersonates @ravi_young (handle sim 1.00, avatar sim 0.98)",
+    "summary": "Visual avatar match (0.97 sim across 1 account(s)); Impersonates @ravi_young (handle sim 1.00, avatar sim 0.97)",
     "linked_peers": [
       "u0166"
     ],
@@ -1353,7 +1354,7 @@
     "account_id": "i0306",
     "handle": "hug017",
     "role": "impersonator",
-    "coordination_score": 0.0007,
+    "coordination_score": 0.0011,
     "predicted_cluster_id": -1,
     "evidence_items": [
       "Visual avatar match (0.92 sim across 1 account(s))",
@@ -1367,27 +1368,10 @@
     "follow_out_degree": 6
   },
   {
-    "account_id": "i0305",
-    "handle": "real_aarav.green",
-    "role": "impersonator",
-    "coordination_score": 0.0006,
-    "predicted_cluster_id": -1,
-    "evidence_items": [
-      "Visual avatar match (0.95 sim across 1 account(s))",
-      "Impersonates @aarav.green (handle sim 1.00, avatar sim 0.95)"
-    ],
-    "summary": "Visual avatar match (0.95 sim across 1 account(s)); Impersonates @aarav.green (handle sim 1.00, avatar sim 0.95)",
-    "linked_peers": [
-      "u0171"
-    ],
-    "follow_in_degree": 0,
-    "follow_out_degree": 6
-  },
-  {
     "account_id": "i0304",
     "handle": "s4na_gupta",
     "role": "impersonator",
-    "coordination_score": 0.0005,
+    "coordination_score": 0.0009,
     "predicted_cluster_id": -1,
     "evidence_items": [
       "Visual avatar match (0.92 sim across 1 account(s))",
@@ -1401,10 +1385,27 @@
     "follow_out_degree": 6
   },
   {
+    "account_id": "i0305",
+    "handle": "real_aarav.green",
+    "role": "impersonator",
+    "coordination_score": 0.0009,
+    "predicted_cluster_id": -1,
+    "evidence_items": [
+      "Visual avatar match (0.95 sim across 1 account(s))",
+      "Impersonates @aarav.green (handle sim 1.00, avatar sim 0.95)"
+    ],
+    "summary": "Visual avatar match (0.95 sim across 1 account(s)); Impersonates @aarav.green (handle sim 1.00, avatar sim 0.95)",
+    "linked_peers": [
+      "u0171"
+    ],
+    "follow_in_degree": 0,
+    "follow_out_degree": 6
+  },
+  {
     "account_id": "i0302",
     "handle": "uma_verma_",
     "role": "impersonator",
-    "coordination_score": 0.0003,
+    "coordination_score": 0.0005,
     "predicted_cluster_id": -1,
     "evidence_items": [
       "Visual avatar match (0.97 sim across 1 account(s))",

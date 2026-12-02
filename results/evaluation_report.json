@@ -102,10 +102,10 @@
   "ocr_benchmark": {
     "test_post_screenshots_evaluated": 8,
     "test_profile_screenshots_evaluated": 8,
-    "post_comment_extraction_recall": 0.811,
-    "post_comment_text_similarity": 0.8741,
-    "post_engagement_count_accuracy": 0.75,
-    "profile_handle_accuracy": 1.0,
+    "post_comment_extraction_recall": 0.7946,
+    "post_comment_text_similarity": 0.8519,
+    "post_engagement_count_accuracy": 0.5,
+    "profile_handle_accuracy": 0.75,
     "profile_followers_accuracy": 1.0
   },
   "unseen_world_zero_shot_benchmark": {
@@ -151,15 +151,15 @@
       "account_accuracy": 1.0,
       "exact_pairs_found": 6,
       "true_pairs": 6,
-      "avatar_match_precision": 0.9565,
+      "avatar_match_precision": 0.9167,
       "avatar_match_recall": 1.0
     },
     "comment_classification": {
       "overall": {
-        "precision": 0.9967,
+        "precision": 0.9933,
         "recall": 1.0,
-        "f1": 0.9983,
-        "accuracy": 0.9987
+        "f1": 0.9967,
+        "accuracy": 0.9973
       },
       "heldout_test": {
         "precision": 1.0,
@@ -167,41 +167,41 @@
         "f1": 1.0,
         "accuracy": 1.0
       },
-      "predicted_suspicious_count": 301,
-      "true_suspicious_count": 300
+      "predicted_suspicious_count": 300,
+      "true_suspicious_count": 298
     },
     "adversarial_difficulty_ladder": {
       "level_1": {
         "description": "identical copy-paste",
-        "total_bot_comments": 73,
-        "detected_bot_comments": 73,
+        "total_bot_comments": 74,
+        "detected_bot_comments": 74,
         "recall": 1.0,
-        "f1_vs_organic": 0.9932,
-        "precision_vs_organic": 0.9865
+        "f1_vs_organic": 0.9867,
+        "precision_vs_organic": 0.9737
       },
       "level_2": {
         "description": "paraphrased templates, tight timing",
         "total_bot_comments": 86,
         "detected_bot_comments": 86,
         "recall": 1.0,
-        "f1_vs_organic": 0.9942,
-        "precision_vs_organic": 0.9885
+        "f1_vs_organic": 0.9885,
+        "precision_vs_organic": 0.9773
       },
       "level_3": {
         "description": "human-like prefix, staggered timing, realistic accounts",
-        "total_bot_comments": 58,
-        "detected_bot_comments": 58,
+        "total_bot_comments": 57,
+        "detected_bot_comments": 57,
         "recall": 1.0,
-        "f1_vs_organic": 0.9915,
-        "precision_vs_organic": 0.9831
+        "f1_vs_organic": 0.9828,
+        "precision_vs_organic": 0.9661
       },
       "level_4": {
         "description": "on-topic comments with subtle promotion, spread over 12h",
-        "total_bot_comments": 83,
-        "detected_bot_comments": 83,
+        "total_bot_comments": 81,
+        "detected_bot_comments": 81,
         "recall": 1.0,
-        "f1_vs_organic": 0.994,
-        "precision_vs_organic": 0.9881
+        "f1_vs_organic": 0.9878,
+        "precision_vs_organic": 0.9759
       }
     },
     "provenance_verification": {

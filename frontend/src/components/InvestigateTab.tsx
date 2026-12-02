@@ -652,63 +652,100 @@ const ScreenshotPanel: React.FC<{
           {/* Summary KPIs */}
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
             {[
-              ['Accounts Found', result.summary.accounts_extracted, 'tn-text-main'],
-              ['Comments Read', result.summary.comments_extracted, 'tn-text-main'],
-              ['Suspicious', result.summary.suspicious_comments, 'text-rose-600'],
-              ['Flagged Accounts', result.summary.flagged_accounts, 'text-amber-600'],
-              ['Bot Clusters', result.summary.clusters_found, 'text-indigo-600'],
-            ].map(([label, val, colour]) => (
-              <div key={label as string} className="rounded-xl tn-card p-4 text-center">
-                <div className="text-2xl font-extrabold tabular-nums" style={{ color: colour as string === 'tn-text-main' ? undefined : undefined }} >
-                  <span className={colour as string}>{val as number}</span>
-                </div>
-                <div className="text-[11px] tn-text-muted mt-0.5">{label as string}</div>
+              { label: 'Accounts found',  val: result.summary.accounts_extracted,  color: '#0d9488' },
+              { label: 'Comments read',   val: result.summary.comments_extracted,  color: '#0d9488' },
+              { label: 'Suspicious',      val: result.summary.suspicious_comments, color: '#e11d48' },
+              { label: 'Flagged accounts',val: result.summary.flagged_accounts,    color: '#d97706' },
+              { label: 'Bot rings',       val: result.summary.clusters_found,      color: '#6366f1' },
+            ].map(({ label, val, color }) => (
+              <div key={label} className="rounded-2xl tn-card p-4 text-center">
+                <div className="text-3xl font-black tabular-nums" style={{ color }}>{val}</div>
+                <div className="text-[11px] tn-text-faint mt-1">{label}</div>
               </div>
             ))}
           </div>
 
+          {/* Plain-English summary */}
+          <div className={`rounded-2xl border p-4 text-sm leading-relaxed ${
+            result.summary.suspicious_comments > 0
+              ? 'border-rose-200 bg-rose-50 text-rose-800'
+              : 'border-emerald-200 bg-emerald-50 text-emerald-800'
+          }`}>
+            {result.summary.suspicious_comments > 0 ? (
+              <>
+                <strong>⚠ Suspicious activity detected.</strong>{' '}
+                TrapNet found <strong>{result.summary.suspicious_comments}</strong> suspicious comment{result.summary.suspicious_comments !== 1 ? 's' : ''} from{' '}
+                <strong>{result.summary.flagged_accounts}</strong> flagged account{result.summary.flagged_accounts !== 1 ? 's' : ''}, grouped into{' '}
+                <strong>{result.summary.clusters_found}</strong> coordinated ring{result.summary.clusters_found !== 1 ? 's' : ''}.
+                Scroll down to see which comments are flagged (red) and which are safe (green).
+              </>
+            ) : (
+              <>
+                <strong>✓ No suspicious activity found.</strong>{' '}
+                All <strong>{result.summary.comments_extracted}</strong> comments extracted from this screenshot appear to be genuine human reactions.
+              </>
+            )}
+          </div>
+
           {/* Graph */}
-          <div className="rounded-xl tn-card p-5">
-            <h3 className="mb-1 text-sm font-bold tn-text-main">Hidden Bot Network Map</h3>
-            <p className="mb-3 text-xs tn-text-muted">
-              <span className="inline-block h-2.5 w-2.5 rounded-full bg-rose-500 mr-1" />Flagged bot account &nbsp;
-              <span className="inline-block h-2.5 w-2.5 rounded-full bg-teal-500 mr-1" />Organic account &nbsp;
-              <span className="inline-block h-2.5 w-2.5 rounded-sm bg-indigo-500 mr-1" />Post node &nbsp;
-              <span className="inline-block h-2 w-4 rounded bg-orange-400 mr-1" />Coordinated link
+          <div className="rounded-2xl tn-card p-5">
+            <h3 className="text-sm font-bold tn-text-main">Hidden Bot Network Map</h3>
+            <p className="mt-1 mb-3 text-xs tn-text-muted">
+              This map shows how the accounts in this screenshot are connected.
+              Accounts that posted similar comments at similar times are linked together — that pattern reveals coordination.
             </p>
+            <div className="flex flex-wrap gap-4 mb-3 text-[11px]">
+              {[
+                { color: '#f43f5e', shape: 'rounded-full', label: 'Suspicious / bot account' },
+                { color: '#0d9488', shape: 'rounded-full', label: 'Looks organic / safe' },
+                { color: '#6366f1', shape: 'rounded-sm',   label: 'Post node' },
+                { color: '#f97316', shape: 'rounded',      label: 'Coordinated link (suspicious)' },
+              ].map(({ color, shape, label }) => (
+                <span key={label} className="flex items-center gap-1.5 tn-text-muted">
+                  <span className={`inline-block h-3 w-3 ${shape}`} style={{ backgroundColor: color }} />
+                  {label}
+                </span>
+              ))}
+            </div>
             <div ref={cyRef} className="h-72 w-full rounded-xl tn-subtle" />
           </div>
 
           {/* Comments table */}
           <div className="rounded-xl tn-card p-5">
-            <h3 className="mb-3 text-sm font-bold tn-text-main">Comments Extracted from Screenshots</h3>
-            <div className="max-h-72 overflow-auto">
-              <table className="w-full text-left text-xs">
-                <thead className="sticky top-0 tn-card">
-                  <tr className="border-b tn-text-muted" style={{ borderColor: 'var(--border-card)' }}>
-                    <th className="py-2 pr-3">Handle</th>
-                    <th className="py-2 pr-3">Comment</th>
-                    <th className="py-2 pr-3">Time</th>
-                    <th className="py-2 pr-3">Score</th>
-                    <th className="py-2">Status</th>
-                  </tr>
-                </thead>
-                <tbody>
+            <h3 className="mb-1 text-sm font-bold tn-text-main">Every comment — labelled safe or suspicious</h3>
+            <p className="mb-3 text-xs tn-text-muted">
+              Each row shows what was read from the screenshot.
+              <span className="inline-flex items-center gap-1 ml-2 rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-bold text-rose-600">⚠ Suspicious</span> means TrapNet flagged it as likely bot-generated.
+              <span className="inline-flex items-center gap-1 ml-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-700">✓ Safe</span> means it looks like a real human comment.
+            </p>
+            <div className="max-h-80 overflow-auto rounded-xl tn-subtle">
+              {result.extracted_comments.length === 0 ? (
+                <div className="p-6 text-center text-xs tn-text-faint">No comments extracted.</div>
+              ) : (
+                <div className="divide-y divide-[var(--border-card)]">
                   {result.extracted_comments.map((c, i) => (
-                    <tr key={i} className="border-b" style={{ borderColor: 'var(--border-card)' }}>
-                      <td className="py-2 pr-3 font-mono font-semibold text-teal-600">{c.handle}</td>
-                      <td className="py-2 pr-3 tn-text-main max-w-xs truncate">{c.text}</td>
-                      <td className="py-2 pr-3 tn-text-faint">{c.rel_time}</td>
-                      <td className="py-2 pr-3 font-mono">{pct(c.suspicious_score)}</td>
-                      <td className="py-2">
-                        <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${c.is_suspicious ? 'bg-rose-50 text-rose-600 border border-rose-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'}`}>
-                          {c.is_suspicious ? '⚠ BOT' : '✓ OK'}
-                        </span>
-                      </td>
-                    </tr>
+                    <div key={i} className={`flex items-start gap-3 px-4 py-3 ${c.is_suspicious ? 'bg-rose-50/60' : ''}`}>
+                      {/* Status dot */}
+                      <span className={`mt-1 h-2 w-2 shrink-0 rounded-full ${c.is_suspicious ? 'bg-rose-500' : 'bg-emerald-500'}`} />
+                      <div className="flex-1 min-w-0">
+                        <div className="flex flex-wrap items-center gap-2 mb-0.5">
+                          <span className="text-xs font-bold text-teal-700">{c.handle}</span>
+                          <span className="text-[10px] tn-text-faint">{c.rel_time || '—'}</span>
+                          {/* Score pill */}
+                          <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold border ${
+                            c.is_suspicious
+                              ? 'bg-rose-50 text-rose-600 border-rose-200'
+                              : 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                          }`}>
+                            {c.is_suspicious ? '⚠ Suspicious' : '✓ Safe'} {Math.round(c.suspicious_score * 100)}%
+                          </span>
+                        </div>
+                        <p className="text-xs tn-text-main leading-snug">{c.text || <span className="tn-text-faint italic">No text extracted</span>}</p>
+                      </div>
+                    </div>
                   ))}
-                </tbody>
-              </table>
+                </div>
+              )}
             </div>
           </div>
 
