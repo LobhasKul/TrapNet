@@ -1,0 +1,87 @@
+{
+  "facebook": {
+    "platform": "Facebook",
+    "detected_layouts": [
+      "facebook"
+    ],
+    "screenshots_count": 4,
+    "comments_extracted": 16,
+    "true_comments": 29,
+    "predicted_suspicious": 13,
+    "true_suspicious": 15,
+    "precision": 0.7692,
+    "recall": 0.6667,
+    "f1": 0.7143,
+    "clusters_found": 1,
+    "sample_attack_image": "TrapNet_CrossPlatform/facebook/images/facebook_attack_00.png",
+    "sample_organic_image": "TrapNet_CrossPlatform/facebook/images/facebook_organic_03.png"
+  },
+  "whatsapp": {
+    "platform": "Whatsapp",
+    "detected_layouts": [
+      "whatsapp_chat"
+    ],
+    "screenshots_count": 4,
+    "comments_extracted": 29,
+    "true_comments": 29,
+    "predicted_suspicious": 24,
+    "true_suspicious": 15,
+    "precision": 0.625,
+    "recall": 1.0,
+    "f1": 0.7692,
+    "clusters_found": 3,
+    "sample_attack_image": "TrapNet_CrossPlatform/whatsapp/images/whatsapp_attack_00.png",
+    "sample_organic_image": "TrapNet_CrossPlatform/whatsapp/images/whatsapp_organic_03.png"
+  },
+  "instagram": {
+    "platform": "Instagram",
+    "detected_layouts": [
+      "notifications_feed"
+    ],
+    "screenshots_count": 4,
+    "comments_extracted": 29,
+    "true_comments": 29,
+    "predicted_suspicious": 21,
+    "true_suspicious": 15,
+    "precision": 0.7143,
+    "recall": 1.0,
+    "f1": 0.8333,
+    "clusters_found": 2,
+    "sample_attack_image": "TrapNet_CrossPlatform/instagram/images/instagram_attack_00.png",
+    "sample_organic_image": "TrapNet_CrossPlatform/instagram/images/instagram_organic_03.png"
+  },
+  "twitter": {
+    "platform": "Twitter",
+    "detected_layouts": [
+      "twitter_x"
+    ],
+    "screenshots_count": 4,
+    "comments_extracted": 29,
+    "true_comments": 29,
+    "predicted_suspicious": 21,
+    "true_suspicious": 15,
+    "precision": 0.7143,
+    "recall": 1.0,
+    "f1": 0.8333,
+    "clusters_found": 2,
+    "sample_attack_image": "TrapNet_CrossPlatform/twitter/images/twitter_attack_00.png",
+    "sample_organic_image": "TrapNet_CrossPlatform/twitter/images/twitter_organic_03.png"
+  },
+  "snapchat": {
+    "platform": "Snapchat",
+    "detected_layouts": [
+      "snapchat"
+    ],
+    "screenshots_count": 4,
+    "comments_extracted": 33,
+    "true_comments": 29,
+    "predicted_suspicious": 26,
+    "true_suspicious": 15,
+    "precision": 0.5769,
+    "recall": 1.0,
+    "f1": 0.7317,
+    "clusters_found": 3,
+    "sample_attack_image": "TrapNet_CrossPlatform/snapchat/images/snapchat_attack_00.png",
+    "sample_organic_image": "TrapNet_CrossPlatform/snapchat/images/snapchat_organic_03.png"
+  }
+}

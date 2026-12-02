@@ -1,0 +1,5 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+tw_p00,twitter,twitter_attack_00.png,Community launch update #1 on Twitter,5,8
+tw_p01,twitter,twitter_attack_01.png,Community launch update #2 on Twitter,5,8
+tw_p02,twitter,twitter_attack_02.png,Community launch update #3 on Twitter,5,8
+tw_p03,twitter,twitter_organic_03.png,Community launch update #4 on Twitter,0,5

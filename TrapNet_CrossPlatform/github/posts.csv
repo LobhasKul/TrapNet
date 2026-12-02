@@ -1,0 +1,4 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+gi_p00,github,github_attack_00.png,Github engineering release notes #1,4,7
+gi_p01,github,github_attack_01.png,Github engineering release notes #2,4,7
+gi_p02,github,github_organic_02.png,Github engineering release notes #3,0,5

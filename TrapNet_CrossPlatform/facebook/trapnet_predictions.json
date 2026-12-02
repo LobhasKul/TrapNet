@@ -1,0 +1,1026 @@
+{
+  "screenshots": [
+    {
+      "filename": "facebook_attack_00.png",
+      "layout_type": "facebook",
+      "image_size": [
+        680,
+        1032
+      ],
+      "post_author": "@facebook_thread",
+      "post_text": "Community launch update #1 onFacebook",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 28
+    },
+    {
+      "filename": "facebook_attack_01.png",
+      "layout_type": "facebook",
+      "image_size": [
+        680,
+        1032
+      ],
+      "post_author": "@facebook_thread",
+      "post_text": "Community launch update #2on Facebook",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 28
+    },
+    {
+      "filename": "facebook_attack_02.png",
+      "layout_type": "facebook",
+      "image_size": [
+        680,
+        1032
+      ],
+      "post_author": "@facebook_thread",
+      "post_text": "Community launch update #3 on Facebook",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 28
+    },
+    {
+      "filename": "facebook_organic_03.png",
+      "layout_type": "facebook",
+      "image_size": [
+        680,
+        720
+      ],
+      "post_author": "@facebook_thread",
+      "post_text": "Community launch update #4 on Facebook",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 19
+    }
+  ],
+  "extracted_comments": [
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "facebook_attack_00.png",
+      "handle": "@kabir_deals",
+      "account_id": "kabir_deals",
+      "text": "Amazing content! Visit my page for free giveaways, link in bio!! Isla Deals Amazing content! Visit my page for free giveaways, link in bio!!",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.983,
+      "bbox": [
+        12,
+        141,
+        188,
+        302
+      ],
+      "suspicious_score": 0.92,
+      "is_suspicious": 1,
+      "max_similarity": 0.9677
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "facebook_attack_00.png",
+      "handle": "@sam_deals",
+      "account_id": "sam_deals",
+      "text": "Amazing content! Visit my page for free giveaways, link in bio!!",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.974,
+      "bbox": [
+        13,
+        309,
+        188,
+        386
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 0.8566
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "facebook_attack_00.png",
+      "handle": "@tara_deals",
+      "account_id": "tara_deals",
+      "text": "Amazing content! Visit my page for free giveaways, link in bio!! Zoe Deals Amazing content! Visit my page for free giveaways, link in bio!!",
+      "rel_time": "2m",
+      "rel_seconds": 120,
+      "target_post": "facebook_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.975,
+      "bbox": [
+        12,
+        393,
+        188,
+        554
+      ],
+      "suspicious_score": 0.92,
+      "is_suspicious": 1,
+      "max_similarity": 0.9677
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "facebook_attack_00.png",
+      "handle": "@vikram_singh",
+      "account_id": "vikram_singh",
+      "text": "Love this. Appreciate the clear examples here. Cheers!",
+      "rel_time": "2h",
+      "rel_seconds": 7200,
+      "target_post": "facebook_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.968,
+      "bbox": [
+        12,
+        562,
+        183,
+        638
+      ],
+      "suspicious_score": 0.5471,
+      "is_suspicious": 1,
+      "max_similarity": 0.7216
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "facebook_attack_00.png",
+      "handle": "@zoe_green",
+      "account_id": "zoe_green",
+      "text": "Really helpful. I tested this last week and it worked smoothly.",
+      "rel_time": "4h",
+      "rel_seconds": 14400,
+      "target_post": "facebook_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.972,
+      "bbox": [
+        12,
+        644,
+        184,
+        722
+      ],
+      "suspicious_score": 0.5472,
+      "is_suspicious": 1,
+      "max_similarity": 0.4118
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "facebook_attack_00.png",
+      "handle": "@isla_joshi",
+      "account_id": "isla_joshi",
+      "text": "Well explained. My team was just discussing this topic. Cheers!",
+      "rel_time": "6h",
+      "rel_seconds": 21600,
+      "target_post": "facebook_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.975,
+      "bbox": [
+        12,
+        729,
+        184,
+        806
+      ],
+      "suspicious_score": 0.5471,
+      "is_suspicious": 1,
+      "max_similarity": 0.4884
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "facebook_attack_01.png",
+      "handle": "@ethan_deals",
+      "account_id": "ethan_deals",
+      "text": "Checkourpagefor daily deals!! Followforfollow guys!! Sam Deals Check our page for daily deals!! Follow for follow guys!!",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.968,
+      "bbox": [
+        13,
+        141,
+        188,
+        302
+      ],
+      "suspicious_score": 0.8351,
+      "is_suspicious": 1,
+      "max_similarity": 0.8666
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "facebook_attack_01.png",
+      "handle": "@isla_deals",
+      "account_id": "isla_deals",
+      "text": "Checkourpagefor dailydeals!! Followforfollowguys!!",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.963,
+      "bbox": [
+        12,
+        309,
+        186,
+        386
+      ],
+      "suspicious_score": 0.82,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "facebook_attack_01.png",
+      "handle": "@ruby_deals",
+      "account_id": "ruby_deals",
+      "text": "Check our page for daily deals!! Follow for follow guys!!",
+      "rel_time": "2m",
+      "rel_seconds": 120,
+      "target_post": "facebook_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.97,
+      "bbox": [
+        13,
+        393,
+        188,
+        469
+      ],
+      "suspicious_score": 0.9257,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "facebook_attack_01.png",
+      "handle": "@sam_deals",
+      "account_id": "sam_deals",
+      "text": "Check ourpage for daily deals!! Follow forfollowguys!! Zoe Green Really helpful. This matches what we observed too. Thanks for sharing! Sana Singh Interesting take. This matches what we observed too. Ethan Bose Well explained. Appreciate the clear examples here.",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.975,
+      "bbox": [
+        13,
+        477,
+        184,
+        806
+      ],
+      "suspicious_score": 0.78,
+      "is_suspicious": 1,
+      "max_similarity": 0.6302
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "facebook_attack_02.png",
+      "handle": "@kabir_deals",
+      "account_id": "kabir_deals",
+      "text": "Amazing content! Visit my page for free giveaways, link in bio!! Isla Deals Amazing content! Visit my page for free giveaways, link in bio!!",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.98,
+      "bbox": [
+        13,
+        142,
+        188,
+        302
+      ],
+      "suspicious_score": 0.92,
+      "is_suspicious": 1,
+      "max_similarity": 0.9677
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "facebook_attack_02.png",
+      "handle": "@sam_deals",
+      "account_id": "sam_deals",
+      "text": "Amazing content! Visit my page for free giveaways, link in bio!!",
+      "rel_time": "1m",
+      "rel_seconds": 60,
+      "target_post": "facebook_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        13,
+        309,
+        188,
+        386
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 0.8566
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "facebook_attack_02.png",
+      "handle": "@tara_deals",
+      "account_id": "tara_deals",
+      "text": "Amazing content! Visit my page for free giveaways, link in bio!! Zoe Deals Amazing content! Visit my page for free giveaways, link in bio!!",
+      "rel_time": "2m",
+      "rel_seconds": 120,
+      "target_post": "facebook_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.972,
+      "bbox": [
+        12,
+        393,
+        187,
+        554
+      ],
+      "suspicious_score": 0.92,
+      "is_suspicious": 1,
+      "max_similarity": 0.9677
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "facebook_attack_02.png",
+      "handle": "@sana_singh",
+      "account_id": "sana_singh",
+      "text": "Great perspective. My team was just discussing this topic. Keep it up! Meera Baker So clean. My team was just discussing this topic. Thanks for sharing!",
+      "rel_time": "2h",
+      "rel_seconds": 7200,
+      "target_post": "facebook_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.965,
+      "bbox": [
+        13,
+        562,
+        184,
+        722
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.4958
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "facebook_attack_02.png",
+      "handle": "@priya_cook",
+      "account_id": "priya_cook",
+      "text": "Interesting take.Appreciate the clear examples here.Keep it up!",
+      "rel_time": "6h",
+      "rel_seconds": 21600,
+      "target_post": "facebook_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.967,
+      "bbox": [
+        13,
+        730,
+        184,
+        806
+      ],
+      "suspicious_score": 0.0001,
+      "is_suspicious": 0,
+      "max_similarity": 0.7216
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "facebook_organic_03.png",
+      "handle": "@uma_cook",
+      "account_id": "uma_cook",
+      "text": "Interesting take. This matches what we observed too. Thanks for sharing! Meera Baker Nice breakdown. Would love a follow-up post on this. Keep it up! Vikram Rao Interesting take. Appreciate the clear examples here. Kabir Walker Well explained. I tested this last week and it worked smoothly. Thanks for sharing! Isla Joshi Love this. Would love a follow-up post on this.",
+      "rel_time": "2h",
+      "rel_seconds": 7200,
+      "target_post": "facebook_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.971,
+      "bbox": [
+        13,
+        141,
+        190,
+        554
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.4958
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "size": 7,
+      "members": [
+        "ethan_deals",
+        "isla_deals",
+        "kabir_deals",
+        "ruby_deals",
+        "sam_deals",
+        "tara_deals",
+        "vikram_singh"
+      ],
+      "manipulation_confidence": 0.9323,
+      "mean_coordination_score": 0.877,
+      "intra_cluster_density": 0.6667,
+      "avatar_reuse_fraction": 1.0,
+      "temporal_burst_fraction": 0.8571
+    }
+  ],
+  "impersonators": [],
+  "bridges": [],
+  "reference_platform_matches": [
+    {
+      "extracted_handle": "@ethan_deals",
+      "matched_platform_account": "u0081",
+      "matched_platform_handle": "@ethan_das",
+      "handle_similarity": 0.9,
+      "avatar_similarity": 0.563
+    },
+    {
+      "extracted_handle": "@sana_singh",
+      "matched_platform_account": "u0141",
+      "matched_platform_handle": "@sam_singh",
+      "handle_similarity": 0.842,
+      "avatar_similarity": 0.461
+    },
+    {
+      "extracted_handle": "@vikram_singh",
+      "matched_platform_account": "b0280",
+      "matched_platform_handle": "@ira_singh",
+      "handle_similarity": 0.857,
+      "avatar_similarity": 0.547
+    }
+  ],
+  "provenance_cards": [
+    {
+      "account_id": "kabir_deals",
+      "handle": "@kabir_deals",
+      "role": "coordinated_bot",
+      "coordination_score": 0.956,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "97% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 4 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "97% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 4 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "sam_deals",
+        "tara_deals",
+        "isla_deals",
+        "ethan_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "tara_deals",
+      "handle": "@tara_deals",
+      "role": "coordinated_bot",
+      "coordination_score": 0.956,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "97% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 4 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "97% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 4 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "kabir_deals",
+        "sam_deals",
+        "ethan_deals",
+        "isla_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "sam_deals",
+      "handle": "@sam_deals",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9438,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "86% peak comment similarity (3/3 suspicious comments)",
+        "Visual avatar match (0.99 sim across 4 account(s))",
+        "0 reciprocal follows; 7 tight co-commenting burst links"
+      ],
+      "summary": "86% peak comment similarity (3/3 suspicious comments); Visual avatar match (0.99 sim across 4 account(s)); 0 reciprocal follows; 7 tight co-commenting burst links",
+      "linked_peers": [
+        "kabir_deals",
+        "tara_deals",
+        "isla_deals",
+        "ethan_deals",
+        "ruby_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ruby_deals",
+      "handle": "@ruby_deals",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9406,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.91 sim across 2 account(s))",
+        "0 reciprocal follows; 3 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.91 sim across 2 account(s)); 0 reciprocal follows; 3 tight co-commenting burst links",
+      "linked_peers": [
+        "ethan_deals",
+        "priya_cook",
+        "sana_singh",
+        "sam_deals",
+        "isla_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ethan_deals",
+      "handle": "@ethan_deals",
+      "role": "coordinated_bot",
+      "coordination_score": 0.8947,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "87% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.93 sim across 3 account(s))",
+        "0 reciprocal follows; 3 tight co-commenting burst links"
+      ],
+      "summary": "87% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.93 sim across 3 account(s)); 0 reciprocal follows; 3 tight co-commenting burst links",
+      "linked_peers": [
+        "sam_deals",
+        "ruby_deals",
+        "kabir_deals",
+        "tara_deals",
+        "isla_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "isla_deals",
+      "handle": "@isla_deals",
+      "role": "coordinated_bot",
+      "coordination_score": 0.8821,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.91 sim across 4 account(s))",
+        "0 reciprocal follows; 3 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.91 sim across 4 account(s)); 0 reciprocal follows; 3 tight co-commenting burst links",
+      "linked_peers": [
+        "sam_deals",
+        "kabir_deals",
+        "vikram_singh",
+        "tara_deals",
+        "ethan_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "vikram_singh",
+      "handle": "@vikram_singh",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5653,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "72% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.91 sim across 1 account(s))"
+      ],
+      "summary": "72% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.91 sim across 1 account(s))",
+      "linked_peers": [
+        "isla_deals"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "isla_joshi",
+      "handle": "@isla_joshi",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5625,
+      "predicted_cluster_id": -1,
+      "evidence_items": [
+        "49% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.88 sim across 1 account(s))"
+      ],
+      "summary": "49% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.88 sim across 1 account(s))",
+      "linked_peers": [],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "zoe_green",
+      "handle": "@zoe_green",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5619,
+      "predicted_cluster_id": -1,
+      "evidence_items": [
+        "41% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.89 sim across 1 account(s))"
+      ],
+      "summary": "41% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.89 sim across 1 account(s))",
+      "linked_peers": [],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "ethan_deals",
+        "label": "@ethan_deals",
+        "kind": "account",
+        "coordination_score": 0.8947,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "facebook_thread",
+        "label": "@facebook_thread",
+        "kind": "account",
+        "coordination_score": 0.25,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 0
+      },
+      {
+        "id": "isla_deals",
+        "label": "@isla_deals",
+        "kind": "account",
+        "coordination_score": 0.8821,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "isla_joshi",
+        "label": "@isla_joshi",
+        "kind": "account",
+        "coordination_score": 0.5625,
+        "is_flagged": 1,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "kabir_deals",
+        "label": "@kabir_deals",
+        "kind": "account",
+        "coordination_score": 0.956,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "priya_cook",
+        "label": "@priya_cook",
+        "kind": "account",
+        "coordination_score": 0.1826,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "ruby_deals",
+        "label": "@ruby_deals",
+        "kind": "account",
+        "coordination_score": 0.9406,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "sam_deals",
+        "label": "@sam_deals",
+        "kind": "account",
+        "coordination_score": 0.9438,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 3
+      },
+      {
+        "id": "sana_singh",
+        "label": "@sana_singh",
+        "kind": "account",
+        "coordination_score": 0.1826,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "tara_deals",
+        "label": "@tara_deals",
+        "kind": "account",
+        "coordination_score": 0.956,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "uma_cook",
+        "label": "@uma_cook",
+        "kind": "account",
+        "coordination_score": 0.0012,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "vikram_singh",
+        "label": "@vikram_singh",
+        "kind": "account",
+        "coordination_score": 0.5653,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "zoe_green",
+        "label": "@zoe_green",
+        "kind": "account",
+        "coordination_score": 0.5619,
+        "is_flagged": 1,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "facebook_attack_00.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "facebook_attack_01.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "facebook_attack_02.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "facebook_organic_03.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      }
+    ],
+    "edges": [
+      {
+        "source": "kabir_deals",
+        "target": "facebook_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sam_deals",
+        "target": "facebook_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "tara_deals",
+        "target": "facebook_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_singh",
+        "target": "facebook_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "zoe_green",
+        "target": "facebook_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_joshi",
+        "target": "facebook_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ethan_deals",
+        "target": "facebook_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "facebook_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ruby_deals",
+        "target": "facebook_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sam_deals",
+        "target": "facebook_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "kabir_deals",
+        "target": "facebook_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sam_deals",
+        "target": "facebook_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "tara_deals",
+        "target": "facebook_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sana_singh",
+        "target": "facebook_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_cook",
+        "target": "facebook_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "uma_cook",
+        "target": "facebook_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "kabir_deals",
+        "target": "sam_deals",
+        "type": "text_similarity",
+        "weight": 0.857
+      },
+      {
+        "source": "kabir_deals",
+        "target": "tara_deals",
+        "type": "text_similarity",
+        "weight": 0.835
+      },
+      {
+        "source": "sam_deals",
+        "target": "tara_deals",
+        "type": "text_similarity",
+        "weight": 0.825
+      },
+      {
+        "source": "ethan_deals",
+        "target": "ruby_deals",
+        "type": "text_similarity",
+        "weight": 0.867
+      },
+      {
+        "source": "ethan_deals",
+        "target": "isla_deals",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ethan_deals",
+        "target": "kabir_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ethan_deals",
+        "target": "ruby_deals",
+        "type": "co_burst",
+        "weight": 3.73
+      },
+      {
+        "source": "ethan_deals",
+        "target": "sam_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ethan_deals",
+        "target": "tara_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "kabir_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "ruby_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "sam_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "tara_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "vikram_singh",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_deals",
+        "target": "zoe_green",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "isla_joshi",
+        "target": "vikram_singh",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "kabir_deals",
+        "target": "sam_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "kabir_deals",
+        "target": "tara_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_cook",
+        "target": "ruby_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_cook",
+        "target": "sana_singh",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_cook",
+        "target": "vikram_singh",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ruby_deals",
+        "target": "sam_deals",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ruby_deals",
+        "target": "sana_singh",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ruby_deals",
+        "target": "vikram_singh",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "sam_deals",
+        "target": "tara_deals",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      }
+    ]
+  },
+  "summary": {
+    "accounts_extracted": 13,
+    "comments_extracted": 16,
+    "suspicious_comments": 13,
+    "flagged_accounts": 9,
+    "clusters_found": 1
+  }
+}

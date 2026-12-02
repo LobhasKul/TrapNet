@@ -1,0 +1,2546 @@
+{
+  "screenshots": [
+    {
+      "filename": "snapchat_attack_00.png",
+      "layout_type": "snapchat",
+      "image_size": [
+        620,
+        630
+      ],
+      "post_author": "@snapchat_thread",
+      "post_text": "Snapchat (10 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 19
+    },
+    {
+      "filename": "snapchat_attack_01.png",
+      "layout_type": "snapchat",
+      "image_size": [
+        620,
+        610
+      ],
+      "post_author": "@snapchat_thread",
+      "post_text": "Snapchat (8 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 18
+    },
+    {
+      "filename": "snapchat_attack_02.png",
+      "layout_type": "snapchat",
+      "image_size": [
+        620,
+        610
+      ],
+      "post_author": "@snapchat_thread",
+      "post_text": "Snapchat (9 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 18
+    },
+    {
+      "filename": "snapchat_organic_03.png",
+      "layout_type": "snapchat",
+      "image_size": [
+        620,
+        430
+      ],
+      "post_author": "@snapchat_thread",
+      "post_text": "Snapchat (6 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 12
+    }
+  ],
+  "extracted_comments": [
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@ravi_promo_97510",
+      "account_id": "ravi_promo_97510",
+      "text": "20 AM Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.988,
+      "bbox": [
+        12,
+        69,
+        454,
+        120
+      ],
+      "suspicious_score": 0.9727,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@mia_promo_920",
+      "account_id": "mia_promo_920",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.981,
+      "bbox": [
+        12,
+        128,
+        454,
+        179
+      ],
+      "suspicious_score": 0.9888,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@meera_promo_167",
+      "account_id": "meera_promo_167",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        12,
+        189,
+        454,
+        239
+      ],
+      "suspicious_score": 0.9901,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@vikram_promo_973",
+      "account_id": "vikram_promo_973",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.971,
+      "bbox": [
+        12,
+        249,
+        454,
+        299
+      ],
+      "suspicious_score": 0.9907,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@aarav_promo_72910",
+      "account_id": "aarav_promo_72910",
+      "text": "20 AM Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.973,
+      "bbox": [
+        12,
+        309,
+        454,
+        359
+      ],
+      "suspicious_score": 0.9743,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@sam.khan52",
+      "account_id": "sam.khan52",
+      "text": "[emoji]",
+      "rel_time": "07:15 AM",
+      "rel_seconds": 11160,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.954,
+      "bbox": [
+        12,
+        369,
+        240,
+        394
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.2144
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@great_perspective.i_tested_t",
+      "account_id": "great_perspective.i_tested_t",
+      "text": "sharing!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.984,
+      "bbox": [
+        11,
+        392,
+        137,
+        440
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.375
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@zoe.baker4308",
+      "account_id": "zoe.baker4308",
+      "text": "15AM Interestingtake.Appreciate theclearexampleshere.Cheers!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.99,
+      "bbox": [
+        12,
+        449,
+        483,
+        498
+      ],
+      "suspicious_score": 0.72,
+      "is_suspicious": 1,
+      "max_similarity": 0.7843
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@kabir.bose4709",
+      "account_id": "kabir.bose4709",
+      "text": "15 AM Nice breakdown. Would love a follow-up post on this. Keep it up!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.974,
+      "bbox": [
+        12,
+        509,
+        516,
+        558
+      ],
+      "suspicious_score": 0.72,
+      "is_suspicious": 1,
+      "max_similarity": 0.8882
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "snapchat_attack_00.png",
+      "handle": "@senda",
+      "account_id": "senda",
+      "text": "Senda chat",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.959,
+      "bbox": [
+        12,
+        588,
+        108,
+        611
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.375
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@priya_promo_615",
+      "account_id": "priya_promo_615",
+      "text": "Check my story link for free giveaways right now!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.977,
+      "bbox": [
+        12,
+        68,
+        411,
+        119
+      ],
+      "suspicious_score": 0.9971,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@priya_promo_200",
+      "account_id": "priya_promo_200",
+      "text": "Check my story link for free giveaways right now!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        12,
+        128,
+        411,
+        179
+      ],
+      "suspicious_score": 0.9971,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@ruby_promo_878",
+      "account_id": "ruby_promo_878",
+      "text": "Check my story link for free giveaways right now!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.985,
+      "bbox": [
+        12,
+        188,
+        410,
+        241
+      ],
+      "suspicious_score": 0.9969,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@ravi_promo_319",
+      "account_id": "ravi_promo_319",
+      "text": "Check my story link for free giveaways right now!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.977,
+      "bbox": [
+        12,
+        249,
+        411,
+        301
+      ],
+      "suspicious_score": 0.9969,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@nora_promo_265",
+      "account_id": "nora_promo_265",
+      "text": "Check my story link for free giveaways right now!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.977,
+      "bbox": [
+        12,
+        308,
+        411,
+        359
+      ],
+      "suspicious_score": 0.9969,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@nora.singh1307",
+      "account_id": "nora.singh1307",
+      "text": "15AM So clean. Appreciate the clear examples here.",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.995,
+      "bbox": [
+        12,
+        370,
+        386,
+        421
+      ],
+      "suspicious_score": 0.78,
+      "is_suspicious": 1,
+      "max_similarity": 0.7816
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@ravi.iyer1808",
+      "account_id": "ravi.iyer1808",
+      "text": "15AM Nice breakdown. My team was just discussing this topic. Keep it up!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.983,
+      "bbox": [
+        12,
+        430,
+        529,
+        480
+      ],
+      "suspicious_score": 0.72,
+      "is_suspicious": 1,
+      "max_similarity": 0.8882
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "snapchat_attack_01.png",
+      "handle": "@mia.singh15",
+      "account_id": "mia.singh15",
+      "text": "Great perspective. Appreciate the clear examples here.",
+      "rel_time": "09:15 AM",
+      "rel_seconds": 3960,
+      "target_post": "snapchat_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.994,
+      "bbox": [
+        12,
+        489,
+        444,
+        540
+      ],
+      "suspicious_score": 0.5483,
+      "is_suspicious": 1,
+      "max_similarity": 0.8214
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@ravi_promo_975",
+      "account_id": "ravi_promo_975",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.981,
+      "bbox": [
+        12,
+        68,
+        455,
+        121
+      ],
+      "suspicious_score": 0.99,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@mia_promo_920",
+      "account_id": "mia_promo_920",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.982,
+      "bbox": [
+        12,
+        129,
+        454,
+        179
+      ],
+      "suspicious_score": 0.9888,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@meera_promo_167",
+      "account_id": "meera_promo_167",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.988,
+      "bbox": [
+        12,
+        188,
+        454,
+        241
+      ],
+      "suspicious_score": 0.9901,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@vikram_promo_973",
+      "account_id": "vikram_promo_973",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.974,
+      "bbox": [
+        12,
+        249,
+        454,
+        299
+      ],
+      "suspicious_score": 0.9907,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@aarav_promo_729",
+      "account_id": "aarav_promo_729",
+      "text": "Free gift link on my profile!! Add back for daily rewards!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.98,
+      "bbox": [
+        12,
+        308,
+        454,
+        359
+      ],
+      "suspicious_score": 0.9906,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@nora.singh1307",
+      "account_id": "nora.singh1307",
+      "text": "15AM Nice breakdown. Appreciate the clear examples here.",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.992,
+      "bbox": [
+        12,
+        369,
+        436,
+        419
+      ],
+      "suspicious_score": 0.78,
+      "is_suspicious": 1,
+      "max_similarity": 0.7921
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@sam.khan52",
+      "account_id": "sam.khan52",
+      "text": "So clean. Would love a follow-up post on this.",
+      "rel_time": "08:15AM",
+      "rel_seconds": 7560,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.982,
+      "bbox": [
+        12,
+        429,
+        388,
+        478
+      ],
+      "suspicious_score": 0.5468,
+      "is_suspicious": 1,
+      "max_similarity": 0.7317
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@diya.cook9909",
+      "account_id": "diya.cook9909",
+      "text": "15 AM Well explained. Curious how this scales next quarter.",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        12,
+        489,
+        429,
+        538
+      ],
+      "suspicious_score": 0.5496,
+      "is_suspicious": 1,
+      "max_similarity": 0.7369
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "snapchat_attack_02.png",
+      "handle": "@senda",
+      "account_id": "senda",
+      "text": "Senda chat",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.976,
+      "bbox": [
+        12,
+        567,
+        109,
+        592
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.375
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "snapchat_organic_03.png",
+      "handle": "@omar.patel44",
+      "account_id": "omar.patel44",
+      "text": "Well explained. I tested this last week and it worked smoothly. Keep it up!",
+      "rel_time": "07:15 AM",
+      "rel_seconds": 7200,
+      "target_post": "snapchat_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.993,
+      "bbox": [
+        12,
+        68,
+        570,
+        121
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.486
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "snapchat_organic_03.png",
+      "handle": "@tara.singh3408",
+      "account_id": "tara.singh3408",
+      "text": "15AM Interesting take.Would love a follow-upposton this.",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.979,
+      "bbox": [
+        12,
+        130,
+        434,
+        178
+      ],
+      "suspicious_score": 0.5472,
+      "is_suspicious": 1,
+      "max_similarity": 0.76
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "snapchat_organic_03.png",
+      "handle": "@meera.singh95",
+      "account_id": "meera.singh95",
+      "text": "Interesting take. Curious how this scales next quarter. Thanks for sharing!",
+      "rel_time": "09:15 AM",
+      "rel_seconds": 1,
+      "target_post": "snapchat_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.987,
+      "bbox": [
+        12,
+        189,
+        559,
+        239
+      ],
+      "suspicious_score": 0.0001,
+      "is_suspicious": 0,
+      "max_similarity": 0.7369
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "snapchat_organic_03.png",
+      "handle": "@nora.singh13",
+      "account_id": "nora.singh13",
+      "text": "010:15 AM Love this.This matches what we observed too.Cheers!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.973,
+      "bbox": [
+        12,
+        248,
+        441,
+        298
+      ],
+      "suspicious_score": 0.5471,
+      "is_suspicious": 1,
+      "max_similarity": 0.4808
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "snapchat_organic_03.png",
+      "handle": "@vikram.baker50011",
+      "account_id": "vikram.baker50011",
+      "text": "15AM Great perspective. Appreciate the clear examples here. Thanks for sharing!",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.986,
+      "bbox": [
+        12,
+        309,
+        573,
+        359
+      ],
+      "suspicious_score": 0.72,
+      "is_suspicious": 1,
+      "max_similarity": 0.8214
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "snapchat_organic_03.png",
+      "handle": "@senda",
+      "account_id": "senda",
+      "text": "Senda chat",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "snapchat_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.971,
+      "bbox": [
+        12,
+        387,
+        109,
+        412
+      ],
+      "suspicious_score": 0.0,
+      "is_suspicious": 0,
+      "max_similarity": 0.375
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "size": 10,
+      "members": [
+        "aarav_promo_729",
+        "aarav_promo_72910",
+        "diya.cook9909",
+        "kabir.bose4709",
+        "meera_promo_167",
+        "mia_promo_920",
+        "ravi_promo_975",
+        "ravi_promo_97510",
+        "vikram_promo_973",
+        "zoe.baker4308"
+      ],
+      "manipulation_confidence": 0.9453,
+      "mean_coordination_score": 0.9005,
+      "intra_cluster_density": 0.8222,
+      "avatar_reuse_fraction": 0.8,
+      "temporal_burst_fraction": 1.0
+    },
+    {
+      "cluster_id": 1,
+      "size": 7,
+      "members": [
+        "nora.singh1307",
+        "nora_promo_265",
+        "priya_promo_200",
+        "priya_promo_615",
+        "ravi.iyer1808",
+        "ravi_promo_319",
+        "ruby_promo_878"
+      ],
+      "manipulation_confidence": 0.9106,
+      "mean_coordination_score": 0.8374,
+      "intra_cluster_density": 1.0,
+      "avatar_reuse_fraction": 0.2857,
+      "temporal_burst_fraction": 1.0
+    },
+    {
+      "cluster_id": 2,
+      "size": 3,
+      "members": [
+        "nora.singh13",
+        "tara.singh3408",
+        "vikram.baker50011"
+      ],
+      "manipulation_confidence": 0.8703,
+      "mean_coordination_score": 0.7642,
+      "intra_cluster_density": 1.0,
+      "avatar_reuse_fraction": 0.6667,
+      "temporal_burst_fraction": 1.0
+    }
+  ],
+  "impersonators": [],
+  "bridges": [],
+  "reference_platform_matches": [
+    {
+      "extracted_handle": "@nora.singh13",
+      "matched_platform_account": "b0293",
+      "matched_platform_handle": "@nora.singh",
+      "handle_similarity": 0.909,
+      "avatar_similarity": 0.46
+    },
+    {
+      "extracted_handle": "@nora.singh1307",
+      "matched_platform_account": "b0293",
+      "matched_platform_handle": "@nora.singh",
+      "handle_similarity": 0.833,
+      "avatar_similarity": 0.483
+    }
+  ],
+  "provenance_cards": [
+    {
+      "account_id": "vikram_promo_973",
+      "handle": "@vikram_promo_973",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9949,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 15 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 15 tight co-commenting burst links",
+      "linked_peers": [
+        "meera_promo_167",
+        "mia_promo_920",
+        "aarav_promo_729",
+        "ravi_promo_975",
+        "ravi_promo_97510"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "aarav_promo_729",
+      "handle": "@aarav_promo_729",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9948,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 7 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 7 tight co-commenting burst links",
+      "linked_peers": [
+        "meera_promo_167",
+        "mia_promo_920",
+        "vikram_promo_973",
+        "ravi_promo_975",
+        "aarav_promo_72910"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "meera_promo_167",
+      "handle": "@meera_promo_167",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9946,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 15 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 15 tight co-commenting burst links",
+      "linked_peers": [
+        "mia_promo_920",
+        "vikram_promo_973",
+        "ravi_promo_975",
+        "aarav_promo_729",
+        "aarav_promo_72910"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ravi_promo_975",
+      "handle": "@ravi_promo_975",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9945,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 7 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 7 tight co-commenting burst links",
+      "linked_peers": [
+        "aarav_promo_729",
+        "meera_promo_167",
+        "mia_promo_920",
+        "vikram_promo_973",
+        "ravi_promo_97510"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "mia_promo_920",
+      "handle": "@mia_promo_920",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9939,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 15 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 15 tight co-commenting burst links",
+      "linked_peers": [
+        "meera_promo_167",
+        "vikram_promo_973",
+        "ravi_promo_975",
+        "aarav_promo_729",
+        "aarav_promo_72910"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "aarav_promo_72910",
+      "handle": "@aarav_promo_72910",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9858,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "ravi_promo_97510",
+        "meera_promo_167",
+        "vikram_promo_973",
+        "mia_promo_920",
+        "aarav_promo_729"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ravi_promo_97510",
+      "handle": "@ravi_promo_97510",
+      "role": "coordinated_bot",
+      "coordination_score": 0.985,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (1.00 sim across 6 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (1.00 sim across 6 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "aarav_promo_72910",
+        "meera_promo_167",
+        "mia_promo_920",
+        "vikram_promo_973",
+        "ravi_promo_975"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "priya_promo_615",
+      "handle": "@priya_promo_615",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9796,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.91 sim across 1 account(s))",
+        "0 reciprocal follows; 6 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.91 sim across 1 account(s)); 0 reciprocal follows; 6 tight co-commenting burst links",
+      "linked_peers": [
+        "priya_promo_200",
+        "nora_promo_265",
+        "ruby_promo_878",
+        "ravi_promo_319",
+        "vikram.baker50011"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ruby_promo_878",
+      "handle": "@ruby_promo_878",
+      "role": "coordinated_bot",
+      "coordination_score": 0.975,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.88 sim across 1 account(s))",
+        "0 reciprocal follows; 6 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.88 sim across 1 account(s)); 0 reciprocal follows; 6 tight co-commenting burst links",
+      "linked_peers": [
+        "priya_promo_200",
+        "priya_promo_615",
+        "nora_promo_265",
+        "ravi_promo_319",
+        "ravi.iyer1808"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "nora.singh1307",
+      "handle": "@nora.singh1307",
+      "role": "coordinated_bot",
+      "coordination_score": 0.8659,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "79% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (0.93 sim across 1 account(s))",
+        "0 reciprocal follows; 13 tight co-commenting burst links"
+      ],
+      "summary": "79% peak comment similarity (2/2 suspicious comments); Visual avatar match (0.93 sim across 1 account(s)); 0 reciprocal follows; 13 tight co-commenting burst links",
+      "linked_peers": [
+        "ravi.iyer1808",
+        "nora.singh13",
+        "aarav_promo_729",
+        "diya.cook9909",
+        "mia_promo_920"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "zoe.baker4308",
+      "handle": "@zoe.baker4308",
+      "role": "coordinated_bot",
+      "coordination_score": 0.8305,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "78% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.92 sim across 1 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "78% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.92 sim across 1 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "sam.khan52",
+        "aarav_promo_72910",
+        "meera_promo_167",
+        "great_perspective.i_tested_t",
+        "mia_promo_920"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "vikram.baker50011",
+      "handle": "@vikram.baker50011",
+      "role": "coordinated_bot",
+      "coordination_score": 0.8272,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "82% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.91 sim across 1 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "82% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.91 sim across 1 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "priya_promo_615",
+        "meera.singh95",
+        "nora.singh13",
+        "tara.singh3408",
+        "senda"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "priya_promo_200",
+      "handle": "@priya_promo_200",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7986,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 6 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
+      "linked_peers": [
+        "priya_promo_615",
+        "nora_promo_265",
+        "ruby_promo_878",
+        "ravi_promo_319",
+        "nora.singh1307"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "nora_promo_265",
+      "handle": "@nora_promo_265",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7985,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 6 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
+      "linked_peers": [
+        "priya_promo_200",
+        "priya_promo_615",
+        "ruby_promo_878",
+        "ravi_promo_319",
+        "ravi.iyer1808"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ravi_promo_319",
+      "handle": "@ravi_promo_319",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7985,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 6 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
+      "linked_peers": [
+        "priya_promo_200",
+        "priya_promo_615",
+        "nora_promo_265",
+        "ruby_promo_878",
+        "ravi.iyer1808"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "nora.singh13",
+      "handle": "@nora.singh13",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7378,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "48% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.93 sim across 1 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "48% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.93 sim across 1 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "nora.singh1307",
+        "meera.singh95",
+        "senda",
+        "tara.singh3408",
+        "vikram.baker50011"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "tara.singh3408",
+      "handle": "@tara.singh3408",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7277,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "76% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.88 sim across 1 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "76% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.88 sim across 1 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "meera.singh95",
+        "nora.singh13",
+        "vikram.baker50011",
+        "senda"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "kabir.bose4709",
+      "handle": "@kabir.bose4709",
+      "role": "coordinated_bot",
+      "coordination_score": 0.6462,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "89% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "89% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "aarav_promo_72910",
+        "great_perspective.i_tested_t",
+        "meera_promo_167",
+        "mia_promo_920",
+        "vikram_promo_973"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ravi.iyer1808",
+      "handle": "@ravi.iyer1808",
+      "role": "coordinated_bot",
+      "coordination_score": 0.6461,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "89% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 6 tight co-commenting burst links"
+      ],
+      "summary": "89% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 6 tight co-commenting burst links",
+      "linked_peers": [
+        "nora.singh1307",
+        "priya_promo_200",
+        "nora_promo_265",
+        "priya_promo_615",
+        "ruby_promo_878"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "diya.cook9909",
+      "handle": "@diya.cook9909",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5851,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "74% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 7 tight co-commenting burst links"
+      ],
+      "summary": "74% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 7 tight co-commenting burst links",
+      "linked_peers": [
+        "aarav_promo_729",
+        "meera_promo_167",
+        "nora.singh1307",
+        "mia_promo_920",
+        "senda"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "mia.singh15",
+      "handle": "@mia.singh15",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5751,
+      "predicted_cluster_id": -1,
+      "evidence_items": [
+        "82% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.88 sim across 1 account(s))"
+      ],
+      "summary": "82% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.88 sim across 1 account(s))",
+      "linked_peers": [],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "aarav_promo_729",
+        "label": "@aarav_promo_729",
+        "kind": "account",
+        "coordination_score": 0.9948,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "aarav_promo_72910",
+        "label": "@aarav_promo_72910",
+        "kind": "account",
+        "coordination_score": 0.9858,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "diya.cook9909",
+        "label": "@diya.cook9909",
+        "kind": "account",
+        "coordination_score": 0.5851,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "great_perspective.i_tested_t",
+        "label": "@great_perspective.i_tested_t",
+        "kind": "account",
+        "coordination_score": 0.25,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "kabir.bose4709",
+        "label": "@kabir.bose4709",
+        "kind": "account",
+        "coordination_score": 0.6462,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "meera.singh95",
+        "label": "@meera.singh95",
+        "kind": "account",
+        "coordination_score": 0.25,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "meera_promo_167",
+        "label": "@meera_promo_167",
+        "kind": "account",
+        "coordination_score": 0.9946,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "mia.singh15",
+        "label": "@mia.singh15",
+        "kind": "account",
+        "coordination_score": 0.5751,
+        "is_flagged": 1,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "mia_promo_920",
+        "label": "@mia_promo_920",
+        "kind": "account",
+        "coordination_score": 0.9939,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "nora.singh13",
+        "label": "@nora.singh13",
+        "kind": "account",
+        "coordination_score": 0.7378,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "nora.singh1307",
+        "label": "@nora.singh1307",
+        "kind": "account",
+        "coordination_score": 0.8659,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 2
+      },
+      {
+        "id": "nora_promo_265",
+        "label": "@nora_promo_265",
+        "kind": "account",
+        "coordination_score": 0.7985,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "omar.patel44",
+        "label": "@omar.patel44",
+        "kind": "account",
+        "coordination_score": 0.0024,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "priya_promo_200",
+        "label": "@priya_promo_200",
+        "kind": "account",
+        "coordination_score": 0.7986,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "priya_promo_615",
+        "label": "@priya_promo_615",
+        "kind": "account",
+        "coordination_score": 0.9796,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "ravi.iyer1808",
+        "label": "@ravi.iyer1808",
+        "kind": "account",
+        "coordination_score": 0.6461,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "ravi_promo_319",
+        "label": "@ravi_promo_319",
+        "kind": "account",
+        "coordination_score": 0.7985,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "ravi_promo_975",
+        "label": "@ravi_promo_975",
+        "kind": "account",
+        "coordination_score": 0.9945,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "ravi_promo_97510",
+        "label": "@ravi_promo_97510",
+        "kind": "account",
+        "coordination_score": 0.985,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "ruby_promo_878",
+        "label": "@ruby_promo_878",
+        "kind": "account",
+        "coordination_score": 0.975,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "sam.khan52",
+        "label": "@sam.khan52",
+        "kind": "account",
+        "coordination_score": 0.3348,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 2
+      },
+      {
+        "id": "senda",
+        "label": "@senda",
+        "kind": "account",
+        "coordination_score": 0.25,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 3
+      },
+      {
+        "id": "snapchat_thread",
+        "label": "@snapchat_thread",
+        "kind": "account",
+        "coordination_score": 0.25,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 0
+      },
+      {
+        "id": "tara.singh3408",
+        "label": "@tara.singh3408",
+        "kind": "account",
+        "coordination_score": 0.7277,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "vikram.baker50011",
+        "label": "@vikram.baker50011",
+        "kind": "account",
+        "coordination_score": 0.8272,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "vikram_promo_973",
+        "label": "@vikram_promo_973",
+        "kind": "account",
+        "coordination_score": 0.9949,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "zoe.baker4308",
+        "label": "@zoe.baker4308",
+        "kind": "account",
+        "coordination_score": 0.8305,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 1
+      },
+      {
+        "id": "snapchat_attack_00.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "snapchat_attack_01.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "snapchat_attack_02.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "snapchat_organic_03.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      }
+    ],
+    "edges": [
+      {
+        "source": "ravi_promo_97510",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_promo_973",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sam.khan52",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "zoe.baker4308",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "senda",
+        "target": "snapchat_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ruby_promo_878",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_319",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi.iyer1808",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "mia.singh15",
+        "target": "snapchat_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_975",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_promo_973",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sam.khan52",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "senda",
+        "target": "snapchat_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "omar.patel44",
+        "target": "snapchat_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "tara.singh3408",
+        "target": "snapchat_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "meera.singh95",
+        "target": "snapchat_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "nora.singh13",
+        "target": "snapchat_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram.baker50011",
+        "target": "snapchat_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "senda",
+        "target": "snapchat_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "ravi_promo_97510",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "ravi_promo_97510",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "ravi_promo_97510",
+        "target": "vikram_promo_973",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "ravi_promo_97510",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_975",
+        "target": "ravi_promo_97510",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "ravi_promo_97510",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "mia_promo_920",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "vikram_promo_973",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "mia_promo_920",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "ravi_promo_975",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "mia_promo_920",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "vikram_promo_973",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "meera_promo_167",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "ravi_promo_975",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "meera_promo_167",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "vikram_promo_973",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "ravi_promo_975",
+        "target": "vikram_promo_973",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "vikram_promo_973",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "ravi_promo_975",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "aarav_promo_72910",
+        "type": "text_similarity",
+        "weight": 0.911
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "ravi.iyer1808",
+        "type": "text_similarity",
+        "weight": 0.888
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "priya_promo_615",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "ruby_promo_878",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "ravi_promo_319",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "priya_promo_615",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "ruby_promo_878",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "ravi_promo_319",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "priya_promo_200",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_319",
+        "target": "ruby_promo_878",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "ruby_promo_878",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "ravi_promo_319",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "ravi.iyer1808",
+        "type": "text_similarity",
+        "weight": 0.792
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "ravi_promo_975",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "aarav_promo_72910",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "diya.cook9909",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "meera_promo_167",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "mia_promo_920",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "nora.singh1307",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "ravi_promo_975",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "ravi_promo_97510",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "aarav_promo_729",
+        "target": "vikram_promo_973",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "great_perspective.i_tested_t",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "kabir.bose4709",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "meera_promo_167",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "mia_promo_920",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "ravi_promo_975",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "ravi_promo_97510",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "vikram_promo_973",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "aarav_promo_72910",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "meera_promo_167",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "mia_promo_920",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "nora.singh1307",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "ravi_promo_975",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "diya.cook9909",
+        "target": "vikram_promo_973",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "kabir.bose4709",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "meera_promo_167",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "mia_promo_920",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "ravi_promo_97510",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "vikram_promo_973",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "great_perspective.i_tested_t",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "meera_promo_167",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "mia_promo_920",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "ravi_promo_97510",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "vikram_promo_973",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "kabir.bose4709",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "meera.singh95",
+        "target": "nora.singh13",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "meera.singh95",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "meera.singh95",
+        "target": "tara.singh3408",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "meera.singh95",
+        "target": "vikram.baker50011",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "mia_promo_920",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "nora.singh1307",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "ravi_promo_975",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "ravi_promo_97510",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "vikram_promo_973",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "meera_promo_167",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "mia.singh15",
+        "target": "tara.singh3408",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "nora.singh1307",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "ravi_promo_975",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "ravi_promo_97510",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "vikram_promo_973",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_promo_920",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh13",
+        "target": "nora.singh1307",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "nora.singh13",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh13",
+        "target": "tara.singh3408",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh13",
+        "target": "vikram.baker50011",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "nora_promo_265",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "priya_promo_200",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "priya_promo_615",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "ravi.iyer1808",
+        "type": "co_burst",
+        "weight": 3.58
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "ravi_promo_319",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "ravi_promo_975",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "ruby_promo_878",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora.singh1307",
+        "target": "vikram_promo_973",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "priya_promo_200",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "priya_promo_615",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "ravi.iyer1808",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "ravi_promo_319",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "nora_promo_265",
+        "target": "ruby_promo_878",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "priya_promo_615",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "ravi.iyer1808",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "ravi_promo_319",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "priya_promo_200",
+        "target": "ruby_promo_878",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "ravi.iyer1808",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "ravi_promo_319",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "ruby_promo_878",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "priya_promo_615",
+        "target": "vikram.baker50011",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi.iyer1808",
+        "target": "ravi_promo_319",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ravi.iyer1808",
+        "target": "ruby_promo_878",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ravi_promo_319",
+        "target": "ruby_promo_878",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "ravi_promo_975",
+        "target": "ravi_promo_97510",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_975",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ravi_promo_975",
+        "target": "vikram_promo_973",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_97510",
+        "target": "senda",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ravi_promo_97510",
+        "target": "vikram_promo_973",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "ravi_promo_97510",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "ruby_promo_878",
+        "target": "tara.singh3408",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "sam.khan52",
+        "target": "zoe.baker4308",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "senda",
+        "target": "tara.singh3408",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "senda",
+        "target": "vikram.baker50011",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "senda",
+        "target": "vikram_promo_973",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "senda",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "tara.singh3408",
+        "target": "vikram.baker50011",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "vikram_promo_973",
+        "target": "zoe.baker4308",
+        "type": "co_burst",
+        "weight": 2.0
+      }
+    ]
+  },
+  "summary": {
+    "accounts_extracted": 27,
+    "comments_extracted": 33,
+    "suspicious_comments": 26,
+    "flagged_accounts": 21,
+    "clusters_found": 3
+  }
+}

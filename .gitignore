@@ -1,0 +1,21 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend build dependencies (dist/ is served by FastAPI)
+frontend/node_modules/
+
+# Ephemeral runtime uploads, databases, & scratch synthetic runs
+results/uploads/
+results/trapnet_cases.db
+results/_unseen_world_seed*/
+results/_live_world_seed*/
+
+# OS / Editor files & Archives
+.DS_Store
+Thumbs.db
+*.log
+*.zip

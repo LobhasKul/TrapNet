@@ -1,0 +1,37 @@
+{
+  "platform": "snapchat",
+  "total_accounts": 28,
+  "bot_accounts": [
+    "sn_b000",
+    "sn_b001",
+    "sn_b002",
+    "sn_b003",
+    "sn_b004",
+    "sn_b005",
+    "sn_b006",
+    "sn_b007",
+    "sn_b008",
+    "sn_b009"
+  ],
+  "coordinated_account_count": 10,
+  "true_suspicious_comments": 15,
+  "total_comments": 29,
+  "screenshots": {
+    "snapchat_attack_00.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "snapchat_attack_01.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "snapchat_attack_02.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "snapchat_organic_03.png": {
+      "true_total": 5,
+      "true_suspicious": 0
+    }
+  }
+}

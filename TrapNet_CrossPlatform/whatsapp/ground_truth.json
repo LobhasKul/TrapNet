@@ -1,0 +1,37 @@
+{
+  "platform": "whatsapp",
+  "total_accounts": 28,
+  "bot_accounts": [
+    "wh_b000",
+    "wh_b001",
+    "wh_b002",
+    "wh_b003",
+    "wh_b004",
+    "wh_b005",
+    "wh_b006",
+    "wh_b007",
+    "wh_b008",
+    "wh_b009"
+  ],
+  "coordinated_account_count": 10,
+  "true_suspicious_comments": 15,
+  "total_comments": 29,
+  "screenshots": {
+    "whatsapp_attack_00.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "whatsapp_attack_01.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "whatsapp_attack_02.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "whatsapp_organic_03.png": {
+      "true_total": 5,
+      "true_suspicious": 0
+    }
+  }
+}

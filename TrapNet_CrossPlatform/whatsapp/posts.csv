@@ -1,0 +1,5 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+wh_p00,whatsapp,whatsapp_attack_00.png,Community launch update #1 on Whatsapp,5,8
+wh_p01,whatsapp,whatsapp_attack_01.png,Community launch update #2 on Whatsapp,5,8
+wh_p02,whatsapp,whatsapp_attack_02.png,Community launch update #3 on Whatsapp,5,8
+wh_p03,whatsapp,whatsapp_organic_03.png,Community launch update #4 on Whatsapp,0,5

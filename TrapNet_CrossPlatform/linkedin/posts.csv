@@ -1,0 +1,4 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+li_p00,linkedin,linkedin_attack_00.png,Linkedin engineering release notes #1,4,7
+li_p01,linkedin,linkedin_attack_01.png,Linkedin engineering release notes #2,4,7
+li_p02,linkedin,linkedin_organic_02.png,Linkedin engineering release notes #3,0,5

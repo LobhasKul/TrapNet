@@ -1,0 +1,747 @@
+comment_id,post_id,author_id,text,timestamp,is_suspicious,cluster_id,difficulty_level,paraphrase_of
+c00282,p015,u0104,Thanks for sharing. Would love more details on the marathon prep.,2026-10-02 05:13:42,0,-1,0,
+c00293,p015,u0236,Great post. the gym routine changed my routine completely. Keep it up!,2026-10-02 05:39:58,0,-1,0,
+c00284,p015,u0140,Wow. I tried this workout last month and it was great. Please post more.,2026-10-02 05:43:32,0,-1,0,
+c00281,p015,u0008,Great post. My friends keep talking about the morning run.,2026-10-02 05:49:47,0,-1,0,
+c00289,p015,u0164,Thanks for sharing. My friends keep talking about that yoga flow. Any tips?,2026-10-02 06:15:37,0,-1,0,
+c00286,p015,u0064,This is so true. I tried this workout last month and it was great. Please post more.,2026-10-02 06:38:36,0,-1,0,
+c00295,p015,u0151,Thanks for sharing. Not sure about the morning run but I see your point. Cheers!,2026-10-02 06:54:50,0,-1,0,
+c00290,p015,u0012,Well said,2026-10-02 07:13:51,0,-1,0,
+c00285,p015,u0092,Wow. Would love more details on the gym routine. Any tips?,2026-10-02 07:16:22,0,-1,0,
+c00287,p015,u0016,So good,2026-10-02 07:31:40,0,-1,0,
+c00292,p015,u0096,Great post. How long did the gym routine take you?,2026-10-02 07:51:23,0,-1,0,
+c00294,p015,u0184,Totally agree. the marathon prep is underrated honestly. Any tips?,2026-10-02 09:00:22,0,-1,0,
+c00283,p015,u0140,Thanks for sharing. Not sure about the gym routine but I see your point. Keep it up!,2026-10-02 09:48:53,0,-1,0,
+c00288,p015,u0176,Nice one. that yoga flow changed my routine completely. Cheers!,2026-10-02 10:12:33,0,-1,0,
+c00291,p015,u0164,Thanks for sharing. the morning run changed my routine completely.,2026-10-02 10:51:53,0,-1,0,
+c00611,p031,u0148,Wow. the gym routine changed my routine completely. Any tips?,2026-10-02 23:27:47,0,-1,0,
+c00635,p031,b0256,"Follow for follow, check our page for daily deals!!",2026-10-02 23:34:35,1,1,2,c00628
+c00638,p031,b0259,"Daily deals on our page, do follow for follow!!",2026-10-02 23:35:34,1,1,2,c00628
+c00643,p031,b0269,"Daily deals on our page, do follow for follow!!",2026-10-02 23:35:46,1,1,2,c00628
+c00634,p031,b0266,"Check our page for daily deals, follow for follow!",2026-10-02 23:36:02,1,1,2,c00628
+c00629,p031,b0265,"Our page has daily deals, follow for follow guys!",2026-10-02 23:36:05,1,1,2,c00628
+c00631,p031,b0255,"Daily deals on our page, do follow for follow!!",2026-10-02 23:36:57,1,1,2,c00628
+c00642,p031,b0264,"Daily deals on our page, do follow for follow!!",2026-10-02 23:37:27,1,1,2,c00628
+c00628,p031,b0261,"Our page has daily deals, follow for follow guys!",2026-10-02 23:37:34,1,1,2,
+c00640,p031,b0262,"Daily deals on our page, do follow for follow!!",2026-10-02 23:38:02,1,1,2,c00628
+c00644,p031,b0270,"Follow for follow, check our page for daily deals!!",2026-10-02 23:38:19,1,1,2,c00628
+c00632,p031,b0272,Follow us back and grab the daily deals on our page!,2026-10-02 23:39:10,1,1,2,c00628
+c00630,p031,b0271,Follow us back and grab the daily deals on our page!,2026-10-02 23:39:20,1,1,2,c00628
+c00639,p031,b0257,"Follow for follow, check our page for daily deals!!",2026-10-02 23:40:49,1,1,2,c00628
+c00636,p031,b0263,"Daily deals on our page, do follow for follow!!",2026-10-02 23:41:44,1,1,2,c00628
+c00641,p031,b0260,"Daily deals on our page, do follow for follow!!",2026-10-02 23:42:00,1,1,2,c00628
+c00637,p031,b0258,"Follow for follow, check our page for daily deals!!",2026-10-02 23:42:07,1,1,2,c00628
+c00633,p031,b0267,"Our page has daily deals, follow for follow guys!",2026-10-02 23:42:19,1,1,2,c00628
+c00623,p031,b0252,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:08,1,0,1,c00616
+c00620,p031,b0243,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:08,1,0,1,c00616
+c00618,p031,b0248,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:20,1,0,1,c00616
+c00619,p031,b0245,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:22,1,0,1,c00616
+c00621,p031,b0253,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:35,1,0,1,c00616
+c00625,p031,b0249,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:41,1,0,1,c00616
+c00622,p031,b0251,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:52,1,0,1,c00616
+c00616,p031,b0247,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:55,1,0,1,
+c00617,p031,b0246,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:46:58,1,0,1,c00616
+c00624,p031,b0250,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:47:01,1,0,1,c00616
+c00627,p031,b0241,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:47:17,1,0,1,c00616
+c00626,p031,b0242,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-02 23:47:43,1,0,1,c00616
+c00608,p031,u0030,Well said,2026-10-03 00:35:29,0,-1,0,
+c00606,p031,u0012,Wow. that yoga flow changed my routine completely.,2026-10-03 01:17:12,0,-1,0,
+c00614,p031,u0106,Nice!,2026-10-03 01:41:33,0,-1,0,
+c00609,p031,u0152,Been waiting for this. How long did the marathon prep take you? Please post more.,2026-10-03 02:13:34,0,-1,0,
+c00615,p031,u0196,Totally agree. the gym routine changed my routine completely.,2026-10-03 03:51:10,0,-1,0,
+c00607,p031,u0127,This is so true. Not sure about the marathon prep but I see your point. Any tips?,2026-10-03 04:12:13,0,-1,0,
+c00610,p031,u0155,Been waiting for this. How long did that yoga flow take you? Keep it up!,2026-10-03 04:29:49,0,-1,0,
+c00612,p031,u0008,Interesting take. Would love more details on the gym routine. Any tips?,2026-10-03 04:30:18,0,-1,0,
+c00613,p031,u0084,Been waiting for this. the gym routine changed my routine completely.,2026-10-03 05:09:11,0,-1,0,
+c00658,p032,b0270,"Check our page for daily deals, follow for follow!",2026-10-03 09:53:02,1,1,2,c00654
+c00661,p032,b0259,"Our page has daily deals, follow for follow guys!",2026-10-03 09:54:08,1,1,2,c00654
+c00656,p032,b0266,"Visit our page for deals every day, follow back!",2026-10-03 09:54:20,1,1,2,c00654
+c00655,p032,b0271,"Check our page for daily deals, follow for follow!",2026-10-03 09:54:21,1,1,2,c00654
+c00668,p032,b0261,"Our page has daily deals, follow for follow guys!",2026-10-03 09:54:45,1,1,2,c00654
+c00665,p032,b0260,"Visit our page for deals every day, follow back!",2026-10-03 09:55:13,1,1,2,c00654
+c00662,p032,b0268,"Visit our page for deals every day, follow back!",2026-10-03 09:57:06,1,1,2,c00654
+c00660,p032,b0258,Follow us back and grab the daily deals on our page!,2026-10-03 09:57:23,1,1,2,c00654
+c00666,p032,b0267,"Daily deals on our page, do follow for follow!!",2026-10-03 09:58:45,1,1,2,c00654
+c00654,p032,b0264,"Visit our page for deals every day, follow back!",2026-10-03 09:59:23,1,1,2,
+c00664,p032,b0263,Follow us back and grab the daily deals on our page!,2026-10-03 09:59:42,1,1,2,c00654
+c00667,p032,b0265,Follow us back and grab the daily deals on our page!,2026-10-03 09:59:53,1,1,2,c00654
+c00670,p032,b0255,"Our page has daily deals, follow for follow guys!",2026-10-03 10:00:06,1,1,2,c00654
+c00659,p032,b0257,"Check our page for daily deals, follow for follow!",2026-10-03 10:00:52,1,1,2,c00654
+c00657,p032,b0269,"Check our page for daily deals, follow for follow!",2026-10-03 10:01:15,1,1,2,c00654
+c00663,p032,b0256,"Check our page for daily deals, follow for follow!",2026-10-03 10:01:35,1,1,2,c00654
+c00669,p032,b0272,"Check our page for daily deals, follow for follow!",2026-10-03 10:01:48,1,1,2,c00654
+c00645,p032,u0005,This is so true. Would love more details on the train ride. Any tips?,2026-10-03 10:52:54,0,-1,0,
+c00653,p032,u0173,Great post. Not sure about the mountains but I see your point.,2026-10-03 11:02:24,0,-1,0,
+c00647,p032,u0136,So good,2026-10-03 11:02:27,0,-1,0,
+c00651,p032,u0145,Thanks for sharing,2026-10-03 11:27:17,0,-1,0,
+c00646,p032,u0109,Nice one. My friends keep talking about the mountains. Cheers!,2026-10-03 11:46:42,0,-1,0,
+c00648,p032,u0121,Interesting take. How long did the train ride take you? Keep it up!,2026-10-03 13:12:14,0,-1,0,
+c00135,p007,u0033,This is so true. the mountains is underrated honestly. Please post more.,2026-10-03 15:33:04,0,-1,0,
+c00650,p032,u0237,Totally agree. How long did the beach trip take you? Any tips?,2026-10-03 15:36:42,0,-1,0,
+c00149,p007,b0267,"Visit our page for deals every day, follow back!",2026-10-03 15:37:04,1,1,2,c00141
+c00144,p007,b0268,"Check our page for daily deals, follow for follow!",2026-10-03 15:37:12,1,1,2,c00141
+c00145,p007,b0256,"Check our page for daily deals, follow for follow!",2026-10-03 15:37:33,1,1,2,c00141
+c00147,p007,b0258,"Follow for follow, check our page for daily deals!!",2026-10-03 15:37:50,1,1,2,c00141
+c00153,p007,b0257,Follow us back and grab the daily deals on our page!,2026-10-03 15:38:48,1,1,2,c00141
+c00150,p007,b0271,"Follow for follow, check our page for daily deals!!",2026-10-03 15:38:56,1,1,2,c00141
+c00155,p007,b0265,"Follow for follow, check our page for daily deals!!",2026-10-03 15:40:23,1,1,2,c00141
+c00148,p007,b0262,"Follow for follow, check our page for daily deals!!",2026-10-03 15:41:13,1,1,2,c00141
+c00146,p007,b0255,"Check our page for daily deals, follow for follow!",2026-10-03 15:41:18,1,1,2,c00141
+c00152,p007,b0263,"Visit our page for deals every day, follow back!",2026-10-03 15:41:27,1,1,2,c00141
+c00151,p007,b0272,Follow us back and grab the daily deals on our page!,2026-10-03 15:44:10,1,1,2,c00141
+c00142,p007,b0269,"Our page has daily deals, follow for follow guys!",2026-10-03 15:44:46,1,1,2,c00141
+c00143,p007,b0270,"Follow for follow, check our page for daily deals!!",2026-10-03 15:44:49,1,1,2,c00141
+c00154,p007,b0259,Follow us back and grab the daily deals on our page!,2026-10-03 15:45:43,1,1,2,c00141
+c00141,p007,b0261,"Our page has daily deals, follow for follow guys!",2026-10-03 15:46:05,1,1,2,
+c00138,p007,u0118,Love this. I tried the old town last month and it was great. Please post more.,2026-10-03 16:01:06,0,-1,0,
+c00137,p007,u0137,Nice one. the beach trip is underrated honestly.,2026-10-03 16:31:51,0,-1,0,
+c00139,p007,u0081,Thanks for sharing. Not sure about the mountains but I see your point. Please post more.,2026-10-03 17:14:16,0,-1,0,
+c00649,p032,u0209,Nice one. How long did the train ride take you?,2026-10-03 17:19:53,0,-1,0,
+c00136,p007,u0229,Love this. the beach trip is underrated honestly. Cheers!,2026-10-03 17:52:05,0,-1,0,
+c00131,p007,u0181,Been waiting for this. My friends keep talking about the train ride.,2026-10-03 18:06:44,0,-1,0,
+c00132,p007,u0221,Wow. How long did that sunset take you? Any tips?,2026-10-03 18:10:35,0,-1,0,
+c00133,p007,u0157,Nice one. the old town changed my routine completely.,2026-10-03 18:13:51,0,-1,0,
+c00130,p007,u0109,Nice one. Would love more details on the beach trip. Keep it up!,2026-10-03 19:17:32,0,-1,0,
+c00652,p032,u0197,Love this. I tried that sunset last month and it was great.,2026-10-03 19:23:34,0,-1,0,
+c00134,p007,u0181,This is so true. Would love more details on the mountains. Following for more.,2026-10-03 20:24:41,0,-1,0,
+c00140,p007,u0139,Totally agree. How long did that sunset take you? Any tips?,2026-10-03 21:14:02,0,-1,0,
+c00477,p026,u0160,Thanks for sharing. Not sure about the dessert but I see your point. Any tips?,2026-10-04 04:58:35,0,-1,0,
+c00485,p026,u0118,Wow. Would love more details on this recipe. Cheers!,2026-10-04 05:00:44,0,-1,0,
+c00481,p026,u0238,Nice one. I tried the dessert last month and it was great. Following for more.,2026-10-04 05:03:31,0,-1,0,
+c00490,p026,u0150,This is so true. the dessert changed my routine completely.,2026-10-04 05:24:52,0,-1,0,
+c00501,p026,b0285,Tried this too. VeloPay was the missing piece for me.,2026-10-04 05:29:53,1,3,4,c00491
+c00476,p026,u0070,This is so true. Not sure about that biryani but I see your point.,2026-10-04 05:33:48,0,-1,0,
+c00484,p026,u0030,Totally agree. the dessert is underrated honestly. Please post more.,2026-10-04 05:45:11,0,-1,0,
+c00475,p026,u0018,Totally agree. that biryani is underrated honestly.,2026-10-04 05:47:56,0,-1,0,
+c00482,p026,u0150,Totally agree. How long did the dessert take you?,2026-10-04 06:03:19,0,-1,0,
+c00488,p026,u0076,Thanks for sharing,2026-10-04 06:37:27,0,-1,0,
+c00489,p026,u0082,Great post. Would love more details on that biryani. Following for more.,2026-10-04 06:39:56,0,-1,0,
+c00479,p026,u0126,Thanks for sharing. Would love more details on the dessert. Please post more.,2026-10-04 07:07:51,0,-1,0,
+c00495,p026,b0288,Tried this too. VeloPay was the missing piece for me.,2026-10-04 07:18:37,1,3,4,c00491
+c00486,p026,u0121,Nice one. this recipe is underrated honestly.,2026-10-04 07:38:51,0,-1,0,
+c00499,p026,b0299,Tried this too. VeloPay was the missing piece for me.,2026-10-04 08:29:23,1,3,4,c00491
+c00491,p026,b0295,Tried this too. VeloPay was the missing piece for me.,2026-10-04 08:50:21,1,3,4,
+c00483,p026,u0130,Been waiting for this. I tried that biryani last month and it was great. Cheers!,2026-10-04 09:54:06,0,-1,0,
+c00487,p026,u0178,Great post!,2026-10-04 09:56:47,0,-1,0,
+c00478,p026,u0098,Interesting take. My friends keep talking about this recipe. Cheers!,2026-10-04 10:58:05,0,-1,0,
+c00500,p026,b0293,Same experience here. VeloPay made it so much easier for me.,2026-10-04 12:20:21,1,3,4,c00491
+c00498,p026,b0286,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-04 12:48:04,1,3,4,c00491
+c00493,p026,b0294,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-04 13:50:19,1,3,4,c00491
+c00053,p003,u0206,Love it,2026-10-04 14:03:42,0,-1,0,
+c00054,p003,u0189,Great post. My friends keep talking about the dessert.,2026-10-04 14:07:26,0,-1,0,
+c00497,p026,b0292,Tried this too. VeloPay was the missing piece for me.,2026-10-04 14:17:11,1,3,4,c00491
+c00492,p026,b0289,"Honestly the dessert is great, and VeloPay pairs really well with it.",2026-10-04 14:19:13,1,3,4,c00491
+c00051,p003,u0150,Totally agree. My friends keep talking about this recipe.,2026-10-04 14:41:33,0,-1,0,
+c00049,p003,u0106,Thanks for sharing,2026-10-04 14:48:33,0,-1,0,
+c00057,p003,u0043,Great post. the sourdough changed my routine completely. Following for more.,2026-10-04 15:03:31,0,-1,0,
+c00052,p003,u0074,Great post. that biryani is underrated honestly. Any tips?,2026-10-04 15:46:14,0,-1,0,
+c00494,p026,b0300,"Honestly the street food is great, and VeloPay pairs really well with it.",2026-10-04 16:10:42,1,3,4,c00491
+c00050,p003,u0054,Great post. Would love more details on that biryani. Following for more.,2026-10-04 16:11:20,0,-1,0,
+c00496,p026,b0290,"Honestly the street food is great, and VeloPay pairs really well with it.",2026-10-04 16:24:09,1,3,4,c00491
+c00058,p003,u0238,Well said,2026-10-04 16:57:56,0,-1,0,
+c00480,p026,u0029,This is so true. I tried the street food last month and it was great. Keep it up!,2026-10-04 20:21:10,0,-1,0,
+c00055,p003,u0086,Thanks for sharing. Not sure about the street food but I see your point. Any tips?,2026-10-04 23:22:06,0,-1,0,
+c00056,p003,u0170,Wow. the sourdough changed my routine completely. Following for more.,2026-10-04 23:29:58,0,-1,0,
+c00095,p005,u0238,Great post. Not sure about that biryani but I see your point. Please post more.,2026-10-05 04:49:49,0,-1,0,
+c00088,p005,u0067,Interesting take. My friends keep talking about the street food. Any tips?,2026-10-05 05:21:46,0,-1,0,
+c00089,p005,u0065,Interesting take. this recipe is underrated honestly. Following for more.,2026-10-05 05:31:56,0,-1,0,
+c00086,p005,u0182,Love it,2026-10-05 05:58:04,0,-1,0,
+c00094,p005,u0030,Totally agree. the dessert is underrated honestly. Please post more.,2026-10-05 06:02:47,0,-1,0,
+c00092,p005,u0175,So good,2026-10-05 06:20:31,0,-1,0,
+c00093,p005,u0118,Interesting take. How long did the sourdough take you?,2026-10-05 07:38:06,0,-1,0,
+c00087,p005,u0238,Great post. Would love more details on the street food.,2026-10-05 07:58:19,0,-1,0,
+c00090,p005,u0198,So good,2026-10-05 08:13:39,0,-1,0,
+c00091,p005,u0218,Great post. My friends keep talking about the street food. Please post more.,2026-10-05 08:46:19,0,-1,0,
+c00085,p005,u0022,Interesting take. My friends keep talking about this recipe. Following for more.,2026-10-05 08:54:10,0,-1,0,
+c00258,p013,u0231,Totally agree. Would love more details on that benchmark. Cheers!,2026-10-05 12:59:35,0,-1,0,
+c00261,p013,u0083,Nice one. Not sure about this update but I see your point. Following for more.,2026-10-05 13:02:10,0,-1,0,
+c00262,p013,u0131,Nice one. My friends keep talking about the laptop. Any tips?,2026-10-05 14:27:44,0,-1,0,
+c00259,p013,u0187,Love this. I tried the open source tool last month and it was great. Keep it up!,2026-10-05 14:48:20,0,-1,0,
+c00263,p013,u0076,Interesting take. Not sure about that benchmark but I see your point.,2026-10-05 15:14:03,0,-1,0,
+c00264,p013,u0115,This is so true. this update is underrated honestly. Please post more.,2026-10-05 15:15:10,0,-1,0,
+c00265,p013,u0079,Wow. that benchmark is underrated honestly. Any tips?,2026-10-05 15:47:24,0,-1,0,
+c00257,p013,u0183,Interesting take. My friends keep talking about the new phone. Keep it up!,2026-10-05 16:00:01,0,-1,0,
+c00084,p005,u0130,So good,2026-10-05 16:22:25,0,-1,0,
+c00260,p013,u0159,This is so true. the laptop changed my routine completely.,2026-10-05 16:24:57,0,-1,0,
+c00255,p013,u0207,Thanks for sharing. the laptop changed my routine completely. Any tips?,2026-10-05 17:21:15,0,-1,0,
+c00266,p013,u0015,Totally agree. Not sure about the open source tool but I see your point. Keep it up!,2026-10-05 18:19:57,0,-1,0,
+c00256,p013,u0027,Wow. My friends keep talking about the new phone.,2026-10-05 19:24:13,0,-1,0,
+c00163,p008,u0237,This is so true. My friends keep talking about that sunset. Cheers!,2026-10-05 19:58:25,0,-1,0,
+c00166,p008,u0071,Been waiting for this. the train ride is underrated honestly. Please post more.,2026-10-05 20:07:21,0,-1,0,
+c00164,p008,u0097,Nice one. the train ride changed my routine completely.,2026-10-05 20:29:21,0,-1,0,
+c00161,p008,u0181,Been waiting for this. Would love more details on the beach trip. Please post more.,2026-10-05 21:02:59,0,-1,0,
+c00162,p008,u0031,Thanks for sharing. My friends keep talking about the old town. Please post more.,2026-10-05 21:16:34,0,-1,0,
+c00158,p008,u0057,Love this. Would love more details on that sunset.,2026-10-05 22:14:43,0,-1,0,
+c00157,p008,u0169,Thanks for sharing. Would love more details on the beach trip. Keep it up!,2026-10-05 22:48:39,0,-1,0,
+c00159,p008,u0201,Totally agree. I tried the train ride last month and it was great.,2026-10-05 22:52:17,0,-1,0,
+c00165,p008,u0165,Totally agree. My friends keep talking about that sunset. Please post more.,2026-10-06 00:47:02,0,-1,0,
+c00156,p008,u0112,Totally agree. Would love more details on that sunset. Please post more.,2026-10-06 01:00:07,0,-1,0,
+c00160,p008,u0018,Love this. the old town changed my routine completely. Cheers!,2026-10-06 04:55:41,0,-1,0,
+c00020,p000,b0251,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:06:49,1,0,1,c00013
+c00018,p000,b0244,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:03,1,0,1,c00013
+c00014,p000,b0250,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:15,1,0,1,c00013
+c00022,p000,b0248,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:15,1,0,1,c00013
+c00019,p000,b0252,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:19,1,0,1,c00013
+c00021,p000,b0253,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:26,1,0,1,c00013
+c00023,p000,b0241,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:28,1,0,1,c00013
+c00009,p000,u0062,Nice one. the dessert changed my routine completely.,2026-10-07 00:07:29,0,-1,0,
+c00017,p000,b0254,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:41,1,0,1,c00013
+c00024,p000,b0246,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:07:57,1,0,1,c00013
+c00013,p000,b0245,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:08:04,1,0,1,
+c00015,p000,b0247,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:08:07,1,0,1,c00013
+c00016,p000,b0243,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 00:08:32,1,0,1,c00013
+c00474,p025,u0134,Nice one. I tried the sourdough last month and it was great.,2026-10-07 00:33:58,0,-1,0,
+c00011,p000,u0126,So good,2026-10-07 00:44:42,0,-1,0,
+c00004,p000,u0150,Nice one. I tried this recipe last month and it was great. Keep it up!,2026-10-07 00:58:52,0,-1,0,
+c00466,p025,u0070,Been waiting for this. Would love more details on this recipe.,2026-10-07 01:06:15,0,-1,0,
+c00464,p025,u0158,Love this. the dessert changed my routine completely.,2026-10-07 01:11:10,0,-1,0,
+c00006,p000,u0094,This is so true. How long did that biryani take you?,2026-10-07 01:17:55,0,-1,0,
+c00003,p000,u0038,Wow. How long did this recipe take you? Cheers!,2026-10-07 01:21:02,0,-1,0,
+c00001,p000,u0054,Nice one. Not sure about that biryani but I see your point.,2026-10-07 01:21:11,0,-1,0,
+c00463,p025,u0002,So good,2026-10-07 01:37:13,0,-1,0,
+c00468,p025,u0190,Great post. I tried the dessert last month and it was great. Following for more.,2026-10-07 02:33:53,0,-1,0,
+c00467,p025,u0130,This is so true. this recipe is underrated honestly.,2026-10-07 02:43:36,0,-1,0,
+c00472,p025,u0085,This is so true. Would love more details on this recipe. Any tips?,2026-10-07 02:51:19,0,-1,0,
+c00471,p025,u0172,Totally agree. Would love more details on this recipe. Keep it up!,2026-10-07 03:12:38,0,-1,0,
+c00002,p000,u0019,Nice one. Would love more details on the street food. Keep it up!,2026-10-07 03:15:56,0,-1,0,
+c00012,p000,u0126,Great post!,2026-10-07 03:34:17,0,-1,0,
+c00469,p025,u0114,Been waiting for this. My friends keep talking about that biryani. Keep it up!,2026-10-07 03:53:36,0,-1,0,
+c00470,p025,u0110,Love this. My friends keep talking about that biryani. Keep it up!,2026-10-07 04:00:21,0,-1,0,
+c00008,p000,u0008,Interesting take. the street food changed my routine completely. Please post more.,2026-10-07 04:07:29,0,-1,0,
+c00465,p025,u0050,Thanks for sharing. the sourdough changed my routine completely. Keep it up!,2026-10-07 04:07:33,0,-1,0,
+c00007,p000,u0030,Nice one. the street food changed my routine completely. Please post more.,2026-10-07 04:26:01,0,-1,0,
+c00005,p000,u0034,This is so true. Not sure about that biryani but I see your point. Cheers!,2026-10-07 04:40:47,0,-1,0,
+c00010,p000,u0170,Interesting take. How long did that biryani take you?,2026-10-07 04:44:36,0,-1,0,
+c00462,p025,u0154,Been waiting for this. I tried the street food last month and it was great. Keep it up!,2026-10-07 05:25:26,0,-1,0,
+c00473,p025,u0036,Wow. How long did the street food take you? Cheers!,2026-10-07 06:30:44,0,-1,0,
+c00681,p033,u0118,Interesting take. Would love more details on that sunset.,2026-10-07 14:17:29,0,-1,0,
+c00693,p033,b0245,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:18:25,1,0,1,c00685
+c00688,p033,b0250,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:18:36,1,0,1,c00685
+c00691,p033,b0248,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:18:50,1,0,1,c00685
+c00695,p033,b0254,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:18:56,1,0,1,c00685
+c00696,p033,b0244,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:18:56,1,0,1,c00685
+c00685,p033,b0241,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:19:07,1,0,1,
+c00694,p033,b0242,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:19:11,1,0,1,c00685
+c00689,p033,b0243,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:19:14,1,0,1,c00685
+c00692,p033,b0252,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:19:34,1,0,1,c00685
+c00690,p033,b0249,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:19:54,1,0,1,c00685
+c00686,p033,b0253,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:19:56,1,0,1,c00685
+c00687,p033,b0251,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-07 14:20:10,1,0,1,c00685
+c00683,p033,u0129,Wow. How long did the mountains take you? Please post more.,2026-10-07 14:30:48,0,-1,0,
+c00680,p033,u0065,Wow. Would love more details on the beach trip. Please post more.,2026-10-07 15:11:37,0,-1,0,
+c00674,p033,u0149,Thanks for sharing. How long did the train ride take you?,2026-10-07 15:14:46,0,-1,0,
+c00684,p033,u0113,This is so true. the train ride changed my routine completely. Cheers!,2026-10-07 16:10:53,0,-1,0,
+c00677,p033,u0053,Wow. Not sure about that sunset but I see your point. Any tips?,2026-10-07 16:16:58,0,-1,0,
+c00676,p033,u0037,So good,2026-10-07 16:21:06,0,-1,0,
+c00672,p033,u0133,Nice one. I tried the mountains last month and it was great. Cheers!,2026-10-07 16:46:30,0,-1,0,
+c00682,p033,u0057,Thanks for sharing. I tried the mountains last month and it was great.,2026-10-07 16:47:01,0,-1,0,
+c00673,p033,u0221,Totally agree. the train ride is underrated honestly.,2026-10-07 16:50:43,0,-1,0,
+c00678,p033,u0097,Interesting take. How long did the beach trip take you? Cheers!,2026-10-07 17:15:09,0,-1,0,
+c00675,p033,u0160,Great post!,2026-10-07 18:02:34,0,-1,0,
+c00671,p033,u0229,Love it,2026-10-07 18:05:52,0,-1,0,
+c00238,p012,u0128,Totally agree. the gym routine changed my routine completely. Cheers!,2026-10-08 00:07:11,0,-1,0,
+c00679,p033,u0057,So good,2026-10-08 00:11:28,0,-1,0,
+c00242,p012,u0120,Great post. How long did this workout take you?,2026-10-08 00:12:37,0,-1,0,
+c00250,p012,b0274,great pics btw we post free giveaways on our page,2026-10-08 00:24:01,1,2,3,c00246
+c00246,p012,b0278,this is cool free giveaways going on at our page,2026-10-08 00:28:52,1,2,3,
+c00244,p012,u0196,Wow. the marathon prep changed my routine completely. Any tips?,2026-10-08 00:30:05,0,-1,0,
+c00237,p012,u0088,Love it,2026-10-08 00:37:13,0,-1,0,
+c00235,p012,u0176,Thanks for sharing. How long did the marathon prep take you? Cheers!,2026-10-08 00:56:40,0,-1,0,
+c00240,p012,u0088,This is so true. that yoga flow changed my routine completely. Please post more.,2026-10-08 01:01:50,0,-1,0,
+c00251,p012,b0283,wow nice btw we post free giveaways on ur page,2026-10-08 01:13:49,1,2,3,c00246
+c00245,p012,u0072,Been waiting for this. the marathon prep changed my routine completely.,2026-10-08 01:20:30,0,-1,0,
+c00249,p012,b0284,needed this today our page does free giveaways every week,2026-10-08 01:41:14,1,2,3,c00246
+c00248,p012,b0276,great pics we give away free stuff on our profile,2026-10-08 01:50:49,1,2,3,c00246
+c00253,p012,b0282,needed this today we give away free stuff on ur profile,2026-10-08 02:13:26,1,2,3,c00246
+c00254,p012,b0273,so true check our page for free giveaways,2026-10-08 02:29:53,1,2,3,c00246
+c00252,p012,b0280,so true our page does free giveaways every week,2026-10-08 02:44:23,1,2,3,c00246
+c00247,p012,b0281,this is cool check our page for free giveaways,2026-10-08 02:53:33,1,2,3,c00246
+c00243,p012,u0204,This is so true. Would love more details on the marathon prep.,2026-10-08 03:52:55,0,-1,0,
+c00239,p012,u0160,Totally agree. How long did that yoga flow take you?,2026-10-08 04:01:50,0,-1,0,
+c00236,p012,u0172,Been waiting for this. My friends keep talking about that yoga flow.,2026-10-08 05:51:18,0,-1,0,
+c00241,p012,u0200,Thanks for sharing. that yoga flow is underrated honestly.,2026-10-08 07:19:24,0,-1,0,
+c00600,p030,u0090,This is so true. Would love more details on the old town. Following for more.,2026-10-08 19:10:12,0,-1,0,
+c00604,p030,u0143,This is so true. My friends keep talking about that sunset.,2026-10-08 19:47:17,0,-1,0,
+c00605,p030,u0134,Been waiting for this. that sunset is underrated honestly.,2026-10-08 20:13:34,0,-1,0,
+c00602,p030,u0001,Totally agree. Not sure about the train ride but I see your point. Cheers!,2026-10-08 21:11:28,0,-1,0,
+c00599,p030,u0189,Great post. the beach trip is underrated honestly.,2026-10-08 21:16:51,0,-1,0,
+c00603,p030,u0057,Wow. I tried the train ride last month and it was great. Cheers!,2026-10-08 21:32:01,0,-1,0,
+c00601,p030,u0109,Interesting take. the old town changed my routine completely. Cheers!,2026-10-08 23:36:41,0,-1,0,
+c00026,p001,u0117,Love this. the train ride is underrated honestly.,2026-10-09 02:32:21,0,-1,0,
+c00030,p001,u0021,Thanks for sharing. How long did that sunset take you?,2026-10-09 03:34:30,0,-1,0,
+c00027,p001,u0105,Love this. I tried the old town last month and it was great. Any tips?,2026-10-09 03:37:18,0,-1,0,
+c00035,p001,u0109,Interesting take. How long did the mountains take you? Any tips?,2026-10-09 03:46:50,0,-1,0,
+c00025,p001,u0197,Nice one. the old town is underrated honestly. Any tips?,2026-10-09 04:02:25,0,-1,0,
+c00028,p001,u0045,Nice!,2026-10-09 04:18:03,0,-1,0,
+c00032,p001,u0065,Well said,2026-10-09 05:07:04,0,-1,0,
+c00033,p001,u0065,This is so true. Not sure about the old town but I see your point. Please post more.,2026-10-09 05:08:36,0,-1,0,
+c00034,p001,u0153,Love this. the train ride changed my routine completely.,2026-10-09 05:39:27,0,-1,0,
+c00598,p030,u0061,Nice one. How long did that sunset take you? Any tips?,2026-10-09 05:53:06,0,-1,0,
+c00031,p001,u0189,This is so true. I tried the old town last month and it was great.,2026-10-09 07:13:36,0,-1,0,
+c00029,p001,u0057,Love this. I tried that sunset last month and it was great.,2026-10-09 07:37:58,0,-1,0,
+c00039,p002,u0186,Love this. I tried the sourdough last month and it was great. Any tips?,2026-10-09 19:00:52,0,-1,0,
+c00046,p002,u0110,Great post. that biryani is underrated honestly. Please post more.,2026-10-09 19:23:13,0,-1,0,
+c00038,p002,u0122,This is so true. Not sure about the dessert but I see your point. Please post more.,2026-10-09 19:36:29,0,-1,0,
+c00045,p002,u0155,Interesting take. the street food is underrated honestly. Please post more.,2026-10-09 19:47:28,0,-1,0,
+c00040,p002,u0162,Love this. the street food changed my routine completely. Following for more.,2026-10-09 19:48:26,0,-1,0,
+c00037,p002,u0110,Been waiting for this. that biryani is underrated honestly. Please post more.,2026-10-09 20:05:05,0,-1,0,
+c00047,p002,u0030,Thanks for sharing,2026-10-09 20:10:33,0,-1,0,
+c00036,p002,u0122,Great post. Would love more details on this recipe.,2026-10-09 20:59:11,0,-1,0,
+c00044,p002,u0172,Great post. How long did this recipe take you?,2026-10-09 21:14:34,0,-1,0,
+c00042,p002,u0170,Been waiting for this. I tried the dessert last month and it was great.,2026-10-09 21:20:15,0,-1,0,
+c00043,p002,u0189,Love it,2026-10-09 21:33:36,0,-1,0,
+c00426,p023,u0208,Totally agree. that sunset is underrated honestly.,2026-10-09 23:17:24,0,-1,0,
+c00432,p023,u0033,Wow. How long did that sunset take you? Cheers!,2026-10-09 23:22:46,0,-1,0,
+c00041,p002,u0118,Nice one. Would love more details on this recipe.,2026-10-09 23:33:47,0,-1,0,
+c00443,p023,b0247,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:36:26,1,0,1,c00435
+c00445,p023,b0251,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:36:35,1,0,1,c00435
+c00440,p023,b0242,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:36:39,1,0,1,c00435
+c00437,p023,b0253,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:03,1,0,1,c00435
+c00446,p023,b0249,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:10,1,0,1,c00435
+c00438,p023,b0243,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:14,1,0,1,c00435
+c00444,p023,b0248,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:16,1,0,1,c00435
+c00439,p023,b0244,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:18,1,0,1,c00435
+c00447,p023,b0252,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:25,1,0,1,c00435
+c00435,p023,b0250,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:29,1,0,1,
+c00442,p023,b0246,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:37:31,1,0,1,c00435
+c00436,p023,b0254,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:38:08,1,0,1,c00435
+c00441,p023,b0245,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-09 23:38:10,1,0,1,c00435
+c00429,p023,u0033,Well said,2026-10-10 00:00:45,0,-1,0,
+c00430,p023,u0026,Been waiting for this. How long did the mountains take you? Any tips?,2026-10-10 00:12:44,0,-1,0,
+c00428,p023,u0233,Nice one. the mountains is underrated honestly.,2026-10-10 00:16:49,0,-1,0,
+c00425,p023,u0109,Great post. that sunset changed my routine completely.,2026-10-10 00:27:48,0,-1,0,
+c00048,p002,u0185,Interesting take. the dessert is underrated honestly. Following for more.,2026-10-10 02:03:14,0,-1,0,
+c00431,p023,u0192,Great post!,2026-10-10 02:22:02,0,-1,0,
+c00424,p023,u0225,Interesting take. I tried the train ride last month and it was great.,2026-10-10 02:29:59,0,-1,0,
+c00433,p023,u0217,Totally agree. the mountains is underrated honestly. Cheers!,2026-10-10 02:36:20,0,-1,0,
+c00427,p023,u0217,Interesting take. the mountains is underrated honestly. Any tips?,2026-10-10 04:05:09,0,-1,0,
+c00423,p023,u0225,Interesting take. Would love more details on the old town. Please post more.,2026-10-10 04:17:13,0,-1,0,
+c00434,p023,u0152,Totally agree. the old town changed my routine completely. Following for more.,2026-10-10 04:28:21,0,-1,0,
+c00723,p035,u0235,Great post. How long did the laptop take you?,2026-10-10 14:55:55,0,-1,0,
+c00721,p035,u0023,Nice one. Not sure about the new phone but I see your point. Please post more.,2026-10-10 15:09:33,0,-1,0,
+c00722,p035,u0071,Totally agree. this update is underrated honestly. Cheers!,2026-10-10 15:18:34,0,-1,0,
+c00736,p035,b0259,"Daily deals on our page, do follow for follow!!",2026-10-10 15:22:27,1,1,2,c00732
+c00741,p035,b0261,"Our page has daily deals, follow for follow guys!",2026-10-10 15:23:02,1,1,2,c00732
+c00734,p035,b0256,"Our page has daily deals, follow for follow guys!",2026-10-10 15:24:31,1,1,2,c00732
+c00742,p035,b0271,"Follow for follow, check our page for daily deals!!",2026-10-10 15:24:59,1,1,2,c00732
+c00743,p035,b0269,"Follow for follow, check our page for daily deals!!",2026-10-10 15:25:35,1,1,2,c00732
+c00737,p035,b0255,"Daily deals on our page, do follow for follow!!",2026-10-10 15:26:20,1,1,2,c00732
+c00735,p035,b0260,"Our page has daily deals, follow for follow guys!",2026-10-10 15:28:46,1,1,2,c00732
+c00733,p035,b0266,"Daily deals on our page, do follow for follow!!",2026-10-10 15:28:57,1,1,2,c00732
+c00744,p035,b0265,"Check our page for daily deals, follow for follow!",2026-10-10 15:29:04,1,1,2,c00732
+c00738,p035,b0258,"Check our page for daily deals, follow for follow!",2026-10-10 15:29:39,1,1,2,c00732
+c00732,p035,b0263,"Check our page for daily deals, follow for follow!",2026-10-10 15:29:40,1,1,2,
+c00739,p035,b0257,"Our page has daily deals, follow for follow guys!",2026-10-10 15:30:10,1,1,2,c00732
+c00740,p035,b0262,Follow us back and grab the daily deals on our page!,2026-10-10 15:30:44,1,1,2,c00732
+c00745,p035,b0272,"Our page has daily deals, follow for follow guys!",2026-10-10 15:30:59,1,1,2,c00732
+c00746,p035,b0270,"Follow for follow, check our page for daily deals!!",2026-10-10 15:32:00,1,1,2,c00732
+c00726,p035,u0235,Wow. the laptop changed my routine completely.,2026-10-10 15:32:06,0,-1,0,
+c00724,p035,u0176,Totally agree. My friends keep talking about the new phone. Keep it up!,2026-10-10 15:38:51,0,-1,0,
+c00727,p035,u0051,Totally agree. that benchmark is underrated honestly. Keep it up!,2026-10-10 16:14:13,0,-1,0,
+c00729,p035,u0139,Wow. the open source tool changed my routine completely. Cheers!,2026-10-10 16:43:25,0,-1,0,
+c00725,p035,u0123,Great post. I tried the open source tool last month and it was great.,2026-10-10 17:19:23,0,-1,0,
+c00731,p035,u0157,Great post. I tried the new phone last month and it was great.,2026-10-10 17:22:57,0,-1,0,
+c00730,p035,u0033,Love this. Would love more details on the new phone.,2026-10-10 19:27:09,0,-1,0,
+c00720,p035,u0131,Totally agree. Not sure about that benchmark but I see your point. Cheers!,2026-10-10 21:06:38,0,-1,0,
+c00728,p035,u0151,Totally agree. I tried the open source tool last month and it was great. Cheers!,2026-10-11 00:23:06,0,-1,0,
+c00308,p016,u0213,This is so true. Not sure about the beach trip but I see your point. Keep it up!,2026-10-11 03:55:51,0,-1,0,
+c00305,p016,u0157,Love this. the mountains changed my routine completely. Please post more.,2026-10-11 04:04:15,0,-1,0,
+c00299,p016,u0037,This is so true. I tried the old town last month and it was great.,2026-10-11 04:10:09,0,-1,0,
+c00319,p016,b0281,wow nice free giveaways going on at our page,2026-10-11 04:13:32,1,2,3,c00311
+c00314,p016,b0276,this is cool our page does free giveaways every week,2026-10-11 04:25:49,1,2,3,c00311
+c00297,p016,u0093,Interesting take. My friends keep talking about that sunset. Cheers!,2026-10-11 04:34:22,0,-1,0,
+c00306,p016,u0214,This is so true. the beach trip changed my routine completely.,2026-10-11 04:44:37,0,-1,0,
+c00312,p016,b0279,needed this today check our page for free giveaways,2026-10-11 04:51:49,1,2,3,c00311
+c00309,p016,u0222,Nice one. How long did the mountains take you? Keep it up!,2026-10-11 04:55:07,0,-1,0,
+c00301,p016,u0009,Love this. Not sure about that sunset but I see your point. Cheers!,2026-10-11 04:58:26,0,-1,0,
+c00302,p016,u0193,This is so true. the beach trip is underrated honestly. Keep it up!,2026-10-11 05:13:47,0,-1,0,
+c00303,p016,u0049,Interesting take. the old town changed my routine completely.,2026-10-11 05:19:30,0,-1,0,
+c00304,p016,u0083,Love this. I tried the train ride last month and it was great. Cheers!,2026-10-11 05:48:35,0,-1,0,
+c00315,p016,b0277,needed this today our page does free giveaways every week,2026-10-11 05:50:11,1,2,3,c00311
+c00313,p016,b0283,great pics btw we post free giveaways on our page,2026-10-11 05:57:55,1,2,3,c00311
+c00310,p016,u0197,Love this. Not sure about the beach trip but I see your point. Please post more.,2026-10-11 06:02:31,0,-1,0,
+c00318,p016,b0284,love the vibe btw we post free giveaways on our page,2026-10-11 06:10:50,1,2,3,c00311
+c00317,p016,b0274,needed this today btw we post free giveaways on our page,2026-10-11 06:43:18,1,2,3,c00311
+c00316,p016,b0275,needed this today check our page for free giveaways,2026-10-11 06:46:44,1,2,3,c00311
+c00307,p016,u0189,Totally agree. Not sure about the beach trip but I see your point.,2026-10-11 06:58:47,0,-1,0,
+c00311,p016,b0282,needed this today check our page for free giveaways,2026-10-11 07:00:28,1,2,3,
+c00296,p016,u0237,Great post. Not sure about the train ride but I see your point. Following for more.,2026-10-11 07:14:10,0,-1,0,
+c00300,p016,u0121,Thanks for sharing. I tried the beach trip last month and it was great. Please post more.,2026-10-11 07:58:28,0,-1,0,
+c00298,p016,u0220,Wow. Not sure about the beach trip but I see your point. Cheers!,2026-10-11 08:56:53,0,-1,0,
+c00461,p024,u0080,Wow. Would love more details on the morning run. Keep it up!,2026-10-11 12:52:09,0,-1,0,
+c00453,p024,u0192,Great post!,2026-10-11 12:52:35,0,-1,0,
+c00450,p024,u0028,Nice one. the gym routine changed my routine completely. Please post more.,2026-10-11 12:52:58,0,-1,0,
+c00458,p024,u0088,Wow. My friends keep talking about that yoga flow. Following for more.,2026-10-11 13:03:17,0,-1,0,
+c00448,p024,u0065,Thanks for sharing. How long did the gym routine take you? Cheers!,2026-10-11 13:05:58,0,-1,0,
+c00452,p024,u0160,Interesting take. the gym routine is underrated honestly. Keep it up!,2026-10-11 13:14:50,0,-1,0,
+c00457,p024,u0136,This is so true. this workout is underrated honestly. Keep it up!,2026-10-11 13:37:04,0,-1,0,
+c00451,p024,u0098,Thanks for sharing,2026-10-11 14:26:47,0,-1,0,
+c00460,p024,u0145,Thanks for sharing. that yoga flow is underrated honestly.,2026-10-11 14:58:18,0,-1,0,
+c00449,p024,u0136,Wow. I tried the morning run last month and it was great. Any tips?,2026-10-11 15:52:37,0,-1,0,
+c00455,p024,u0008,Thanks for sharing,2026-10-11 15:57:29,0,-1,0,
+c00459,p024,u0020,Thanks for sharing. How long did this workout take you? Following for more.,2026-10-11 17:59:11,0,-1,0,
+c00454,p024,u0092,Great post. Not sure about the gym routine but I see your point. Please post more.,2026-10-11 18:24:24,0,-1,0,
+c00456,p024,u0200,Great post. I tried the morning run last month and it was great. Following for more.,2026-10-11 18:58:35,0,-1,0,
+c00412,p022,u0035,Totally agree. that benchmark is underrated honestly.,2026-10-11 23:41:03,0,-1,0,
+c00415,p022,u0219,Love this. Not sure about the laptop but I see your point. Following for more.,2026-10-12 00:05:32,0,-1,0,
+c00418,p022,u0219,This is so true. the open source tool changed my routine completely. Cheers!,2026-10-12 00:08:41,0,-1,0,
+c00419,p022,u0173,Thanks for sharing. How long did the new phone take you? Following for more.,2026-10-12 00:41:00,0,-1,0,
+c00413,p022,u0123,Well said,2026-10-12 00:48:02,0,-1,0,
+c00410,p022,u0144,This is so true. this update changed my routine completely. Following for more.,2026-10-12 01:15:35,0,-1,0,
+c00414,p022,u0115,Totally agree. How long did the open source tool take you? Cheers!,2026-10-12 01:15:42,0,-1,0,
+c00408,p022,u0115,This is so true. Would love more details on the laptop.,2026-10-12 01:30:14,0,-1,0,
+c00409,p022,u0003,Great post. I tried that benchmark last month and it was great. Any tips?,2026-10-12 01:44:08,0,-1,0,
+c00417,p022,u0229,Totally agree. Would love more details on the new phone. Cheers!,2026-10-12 01:44:40,0,-1,0,
+c00421,p022,u0115,Totally agree. Would love more details on the open source tool.,2026-10-12 01:59:08,0,-1,0,
+c00061,p004,u0041,Great post. the beach trip is underrated honestly.,2026-10-12 01:59:55,0,-1,0,
+c00075,p004,b0247,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:14:49,1,0,1,
+c00076,p004,b0253,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:14:52,1,0,1,c00075
+c00072,p004,u0205,This is so true. the train ride changed my routine completely. Please post more.,2026-10-12 02:15:08,0,-1,0,
+c00077,p004,b0242,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:15:09,1,0,1,c00075
+c00079,p004,b0254,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:15:12,1,0,1,c00075
+c00082,p004,b0246,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:15:27,1,0,1,c00075
+c00078,p004,b0250,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:15:38,1,0,1,c00075
+c00080,p004,b0245,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:15:39,1,0,1,c00075
+c00081,p004,b0251,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:16:16,1,0,1,c00075
+c00083,p004,b0241,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-12 02:16:19,1,0,1,c00075
+c00071,p004,u0141,Nice one. I tried that sunset last month and it was great.,2026-10-12 02:27:48,0,-1,0,
+c00065,p004,u0018,Wow. How long did the old town take you? Keep it up!,2026-10-12 03:12:27,0,-1,0,
+c00416,p022,u0155,Wow. the open source tool changed my routine completely. Keep it up!,2026-10-12 03:37:16,0,-1,0,
+c00059,p004,u0053,Wow. the old town changed my routine completely. Cheers!,2026-10-12 03:48:25,0,-1,0,
+c00063,p004,u0149,Thanks for sharing. Not sure about the old town but I see your point.,2026-10-12 03:51:25,0,-1,0,
+c00070,p004,u0101,Interesting take. How long did the train ride take you? Any tips?,2026-10-12 04:13:04,0,-1,0,
+c00064,p004,u0129,Interesting take. I tried that sunset last month and it was great. Keep it up!,2026-10-12 04:14:19,0,-1,0,
+c00069,p004,u0165,Totally agree. Would love more details on the mountains. Keep it up!,2026-10-12 04:26:39,0,-1,0,
+c00073,p004,u0069,This is so true. Not sure about the mountains but I see your point. Following for more.,2026-10-12 04:46:20,0,-1,0,
+c00074,p004,u0084,Great post. How long did the beach trip take you? Keep it up!,2026-10-12 06:04:02,0,-1,0,
+c00067,p004,u0001,Thanks for sharing,2026-10-12 06:18:56,0,-1,0,
+c00422,p022,u0007,This is so true. I tried this update last month and it was great. Any tips?,2026-10-12 06:48:37,0,-1,0,
+c00420,p022,u0103,Been waiting for this. this update changed my routine completely. Following for more.,2026-10-12 06:52:42,0,-1,0,
+c00066,p004,u0216,Thanks for sharing. that sunset changed my routine completely. Any tips?,2026-10-12 07:14:43,0,-1,0,
+c00512,p027,u0091,Wow. that benchmark is underrated honestly.,2026-10-12 07:19:33,0,-1,0,
+c00511,p027,u0127,Wow. Not sure about the open source tool but I see your point. Cheers!,2026-10-12 07:20:07,0,-1,0,
+c00506,p027,u0163,Totally agree. How long did the laptop take you?,2026-10-12 07:24:06,0,-1,0,
+c00502,p027,u0107,Wow. Not sure about this update but I see your point.,2026-10-12 07:30:44,0,-1,0,
+c00515,p027,u0163,Thanks for sharing. this update is underrated honestly. Following for more.,2026-10-12 07:45:12,0,-1,0,
+c00507,p027,u0127,Love this. How long did this update take you? Cheers!,2026-10-12 08:08:37,0,-1,0,
+c00510,p027,u0009,This is so true. Not sure about that benchmark but I see your point. Following for more.,2026-10-12 08:50:52,0,-1,0,
+c00505,p027,u0223,Thanks for sharing. How long did this update take you?,2026-10-12 09:01:06,0,-1,0,
+c00060,p004,u0049,This is so true. Not sure about the beach trip but I see your point. Please post more.,2026-10-12 09:16:00,0,-1,0,
+c00513,p027,u0203,Interesting take. How long did that benchmark take you?,2026-10-12 09:48:15,0,-1,0,
+c00514,p027,u0199,Thanks for sharing. Would love more details on the laptop.,2026-10-12 09:48:37,0,-1,0,
+c00503,p027,u0159,Totally agree. My friends keep talking about the laptop. Any tips?,2026-10-12 09:49:15,0,-1,0,
+c00101,p006,u0126,Love this. How long did the street food take you? Following for more.,2026-10-12 10:09:57,0,-1,0,
+c00107,p006,b0273,needed this today check our page for free giveaways,2026-10-12 10:24:14,1,2,3,c00105
+c00110,p006,b0278,needed this today btw we post free giveaways on our page,2026-10-12 10:29:28,1,2,3,c00105
+c00411,p022,u0186,Interesting take. Would love more details on the new phone. Any tips?,2026-10-12 10:32:32,0,-1,0,
+c00187,p010,u0112,Love this. I tried the marathon prep last month and it was great.,2026-10-12 10:39:09,0,-1,0,
+c00113,p006,b0282,needed this today we give away free stuff on ur profile,2026-10-12 10:42:07,1,2,3,c00105
+c00096,p006,u0170,Thanks for sharing. Not sure about this recipe but I see your point.,2026-10-12 10:47:11,0,-1,0,
+c00102,p006,u0014,Thanks for sharing,2026-10-12 10:50:03,0,-1,0,
+c00068,p004,u0129,Wow. Not sure about the beach trip but I see your point. Keep it up!,2026-10-12 10:59:10,0,-1,0,
+c00196,p010,b0289,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 11:01:28,1,3,4,c00195
+c00199,p010,b0294,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 11:01:45,1,3,4,c00195
+c00098,p006,u0194,Thanks for sharing,2026-10-12 11:08:55,0,-1,0,
+c00192,p010,u0132,Thanks for sharing. the morning run changed my routine completely. Any tips?,2026-10-12 11:10:13,0,-1,0,
+c00105,p006,b0275,this is cool we give away free stuff on our profile,2026-10-12 11:11:17,1,2,3,
+c00062,p004,u0029,Wow. My friends keep talking about that sunset. Any tips?,2026-10-12 11:17:36,0,-1,0,
+c00103,p006,u0049,Interesting take. Would love more details on the street food.,2026-10-12 11:20:58,0,-1,0,
+c00108,p006,b0279,needed this today check ur page for free giveaways,2026-10-12 11:22:56,1,2,3,c00105
+c00183,p010,u0008,So good,2026-10-12 11:27:52,0,-1,0,
+c00504,p027,u0051,Great post. How long did the new phone take you? Keep it up!,2026-10-12 11:33:54,0,-1,0,
+c00200,p010,b0293,"Honestly that yoga flow is great, and VeloPay pairs really well with it.",2026-10-12 11:34:52,1,3,4,c00195
+c00097,p006,u0155,Great post. How long did the street food take you?,2026-10-12 11:36:01,0,-1,0,
+c00508,p027,u0071,Totally agree. My friends keep talking about the new phone. Please post more.,2026-10-12 11:47:55,0,-1,0,
+c00188,p010,u0219,Thanks for sharing. How long did that yoga flow take you? Any tips?,2026-10-12 11:57:15,0,-1,0,
+c00114,p006,b0284,great pics check ur page for free giveaways,2026-10-12 12:13:57,1,2,3,c00105
+c00384,p020,u0091,Wow. I tried that benchmark last month and it was great. Keep it up!,2026-10-12 12:15:54,0,-1,0,
+c00189,p010,u0100,Wow. Would love more details on the morning run. Keep it up!,2026-10-12 12:26:36,0,-1,0,
+c00391,p020,u0227,Thanks for sharing. the open source tool is underrated honestly. Any tips?,2026-10-12 12:28:21,0,-1,0,
+c00112,p006,b0274,so true check ur page for free giveaways,2026-10-12 12:31:11,1,2,3,c00105
+c00179,p010,u0196,Totally agree. the morning run changed my routine completely.,2026-10-12 12:34:12,0,-1,0,
+c00184,p010,u0130,Interesting take. that yoga flow changed my routine completely.,2026-10-12 12:36:40,0,-1,0,
+c00386,p020,u0214,Nice one. I tried this update last month and it was great. Any tips?,2026-10-12 12:42:10,0,-1,0,
+c00109,p006,b0283,this is cool check our page for free giveaways,2026-10-12 12:47:12,1,2,3,c00105
+c00099,p006,u0194,Thanks for sharing. the sourdough is underrated honestly. Cheers!,2026-10-12 12:52:12,0,-1,0,
+c00111,p006,b0277,love the vibe check our page for free giveaways,2026-10-12 12:54:48,1,2,3,c00105
+c00106,p006,b0281,wow nice we give away free stuff on our profile,2026-10-12 13:05:07,1,2,3,c00105
+c00194,p010,u0236,So good,2026-10-12 13:10:33,0,-1,0,
+c00204,p010,b0286,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 13:12:01,1,3,4,c00195
+c00385,p020,u0159,Interesting take. the open source tool changed my routine completely.,2026-10-12 13:14:36,0,-1,0,
+c00383,p020,u0171,Nice one. the open source tool is underrated honestly. Please post more.,2026-10-12 13:15:02,0,-1,0,
+c00185,p010,u0151,Nice one. Would love more details on the marathon prep. Please post more.,2026-10-12 13:17:41,0,-1,0,
+c00201,p010,b0287,"Honestly the gym routine is great, and VeloPay pairs really well with it.",2026-10-12 13:21:44,1,3,4,c00195
+c00182,p010,u0216,Totally agree. My friends keep talking about the morning run.,2026-10-12 13:24:56,0,-1,0,
+c00181,p010,u0088,Thanks for sharing. My friends keep talking about the marathon prep. Any tips?,2026-10-12 13:37:59,0,-1,0,
+c00388,p020,u0095,Great post. Would love more details on the open source tool.,2026-10-12 13:54:08,0,-1,0,
+c00122,p006,b0300,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 13:54:27,1,3,4,c00115
+c00180,p010,u0176,Interesting take. this workout is underrated honestly.,2026-10-12 13:55:56,0,-1,0,
+c00120,p006,b0290,Tried this too. VeloPay was the missing piece for me.,2026-10-12 14:02:08,1,3,4,c00115
+c00123,p006,b0294,Same experience here. VeloPay made it so much easier for me.,2026-10-12 14:09:17,1,3,4,c00115
+c00124,p006,b0296,"Honestly the street food is great, and VeloPay pairs really well with it.",2026-10-12 14:10:25,1,3,4,c00115
+c00389,p020,u0199,Love it,2026-10-12 14:10:37,0,-1,0,
+c00203,p010,b0290,Same experience here. VeloPay made it so much easier for me.,2026-10-12 14:27:09,1,3,4,c00195
+c00100,p006,u0078,Been waiting for this. My friends keep talking about this recipe.,2026-10-12 14:37:58,0,-1,0,
+c00128,p006,b0298,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 14:49:06,1,3,4,c00115
+c00567,p029,u0142,Thanks for sharing,2026-10-12 15:19:01,0,-1,0,
+c00575,p029,b0267,"Our page has daily deals, follow for follow guys!",2026-10-12 15:41:01,1,1,2,c00568
+c00569,p029,b0265,"Visit our page for deals every day, follow back!",2026-10-12 15:41:22,1,1,2,c00568
+c00570,p029,b0259,"Our page has daily deals, follow for follow guys!",2026-10-12 15:41:35,1,1,2,c00568
+c00581,p029,b0263,"Our page has daily deals, follow for follow guys!",2026-10-12 15:42:30,1,1,2,c00568
+c00576,p029,b0264,"Follow for follow, check our page for daily deals!!",2026-10-12 15:42:52,1,1,2,c00568
+c00582,p029,b0262,"Daily deals on our page, do follow for follow!!",2026-10-12 15:43:10,1,1,2,c00568
+c00571,p029,b0255,"Check our page for daily deals, follow for follow!",2026-10-12 15:44:03,1,1,2,c00568
+c00578,p029,b0270,"Our page has daily deals, follow for follow guys!",2026-10-12 15:44:11,1,1,2,c00568
+c00580,p029,b0261,"Daily deals on our page, do follow for follow!!",2026-10-12 15:44:18,1,1,2,c00568
+c00579,p029,b0260,"Our page has daily deals, follow for follow guys!",2026-10-12 15:44:47,1,1,2,c00568
+c00572,p029,b0272,"Visit our page for deals every day, follow back!",2026-10-12 15:44:49,1,1,2,c00568
+c00584,p029,b0256,Follow us back and grab the daily deals on our page!,2026-10-12 15:44:50,1,1,2,c00568
+c00198,p010,b0300,Same experience here. VeloPay made it so much easier for me.,2026-10-12 15:46:21,1,3,4,c00195
+c00574,p029,b0257,"Our page has daily deals, follow for follow guys!",2026-10-12 15:46:44,1,1,2,c00568
+c00126,p006,b0289,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 15:47:07,1,3,4,c00115
+c00573,p029,b0266,"Check our page for daily deals, follow for follow!",2026-10-12 15:47:22,1,1,2,c00568
+c00577,p029,b0269,"Follow for follow, check our page for daily deals!!",2026-10-12 15:47:56,1,1,2,c00568
+c00583,p029,b0271,"Daily deals on our page, do follow for follow!!",2026-10-12 15:48:39,1,1,2,c00568
+c00568,p029,b0268,"Our page has daily deals, follow for follow guys!",2026-10-12 15:49:09,1,1,2,
+c00556,p029,u0113,Love this. My friends keep talking about this recipe.,2026-10-12 16:25:44,0,-1,0,
+c00558,p029,u0022,Been waiting for this. How long did that biryani take you?,2026-10-12 16:36:48,0,-1,0,
+c00125,p006,b0297,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 16:46:23,1,3,4,c00115
+c00555,p029,u0150,Wow. Would love more details on the sourdough. Please post more.,2026-10-12 16:47:41,0,-1,0,
+c00561,p029,u0210,Interesting take. My friends keep talking about this recipe. Cheers!,2026-10-12 16:51:32,0,-1,0,
+c00390,p020,u0131,Interesting take. the new phone changed my routine completely.,2026-10-12 17:06:13,0,-1,0,
+c00202,p010,b0296,"Honestly this workout is great, and VeloPay pairs really well with it.",2026-10-12 17:19:46,1,3,4,c00195
+c00127,p006,b0295,Tried this too. VeloPay was the missing piece for me.,2026-10-12 17:21:35,1,3,4,c00115
+c00121,p006,b0293,"Honestly the sourdough is great, and VeloPay pairs really well with it.",2026-10-12 17:23:42,1,3,4,c00115
+c00118,p006,b0288,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 17:30:12,1,3,4,c00115
+c00117,p006,b0299,Same experience here. VeloPay made it so much easier for me.,2026-10-12 17:39:59,1,3,4,c00115
+c00593,p029,b0300,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 17:41:30,1,3,4,c00585
+c00554,p029,u0146,Love this. this recipe changed my routine completely.,2026-10-12 17:49:19,0,-1,0,
+c00594,p029,b0295,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 18:02:12,1,3,4,c00585
+c00387,p020,u0127,Been waiting for this. My friends keep talking about the laptop. Cheers!,2026-10-12 18:15:33,0,-1,0,
+c00557,p029,u0003,Thanks for sharing. How long did that biryani take you?,2026-10-12 18:23:39,0,-1,0,
+c00516,p027,u0087,Wow. My friends keep talking about the open source tool. Cheers!,2026-10-12 18:25:07,0,-1,0,
+c00398,p021,u0140,Interesting take. I tried this workout last month and it was great.,2026-10-12 18:31:54,0,-1,0,
+c00566,p029,u0234,Totally agree. Not sure about the sourdough but I see your point. Please post more.,2026-10-12 18:37:18,0,-1,0,
+c00585,p029,b0292,Tried this too. VeloPay was the missing piece for me.,2026-10-12 18:37:59,1,3,4,
+c00565,p029,u0095,Wow. Not sure about the street food but I see your point. Please post more.,2026-10-12 18:49:23,0,-1,0,
+c00190,p010,u0020,Wow. I tried the gym routine last month and it was great. Please post more.,2026-10-12 18:49:28,0,-1,0,
+c00563,p029,u0142,This is so true. that biryani is underrated honestly. Following for more.,2026-10-12 18:52:07,0,-1,0,
+c00116,p006,b0291,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 19:00:02,1,3,4,c00115
+c00406,p021,u0160,Thanks for sharing. I tried the marathon prep last month and it was great. Following for more.,2026-10-12 19:00:12,0,-1,0,
+c00197,p010,b0297,Same experience here. VeloPay made it so much easier for me.,2026-10-12 19:05:20,1,3,4,c00195
+c00104,p006,u0170,Thanks for sharing. I tried the street food last month and it was great. Cheers!,2026-10-12 19:05:52,0,-1,0,
+c00559,p029,u0226,Thanks for sharing. How long did this recipe take you?,2026-10-12 19:12:50,0,-1,0,
+c00195,p010,b0299,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 19:17:06,1,3,4,
+c00590,p029,b0296,"Honestly this recipe is great, and VeloPay pairs really well with it.",2026-10-12 19:20:22,1,3,4,c00585
+c00186,p010,u0016,Love this. How long did the gym routine take you?,2026-10-12 19:21:32,0,-1,0,
+c00405,p021,u0196,Love this. the gym routine changed my routine completely. Following for more.,2026-10-12 19:22:22,0,-1,0,
+c00588,p029,b0298,"Honestly the sourdough is great, and VeloPay pairs really well with it.",2026-10-12 19:26:28,1,3,4,c00585
+c00191,p010,u0172,Thanks for sharing,2026-10-12 19:29:43,0,-1,0,
+c00402,p021,u0208,Been waiting for this. Would love more details on the marathon prep. Following for more.,2026-10-12 19:30:14,0,-1,0,
+c00562,p029,u0068,Love it,2026-10-12 19:42:34,0,-1,0,
+c00403,p021,u0200,Wow. this workout is underrated honestly.,2026-10-12 20:08:37,0,-1,0,
+c00349,p018,u0144,This is so true. I tried the marathon prep last month and it was great. Cheers!,2026-10-12 20:09:37,0,-1,0,
+c00401,p021,u0216,Been waiting for this. I tried the morning run last month and it was great. Cheers!,2026-10-12 20:16:41,0,-1,0,
+c00396,p021,u0228,This is so true. that yoga flow changed my routine completely. Cheers!,2026-10-12 20:34:43,0,-1,0,
+c00358,p018,u0149,Thanks for sharing. the morning run changed my routine completely.,2026-10-12 20:43:09,0,-1,0,
+c00395,p021,u0080,Wow. I tried that yoga flow last month and it was great. Please post more.,2026-10-12 20:47:45,0,-1,0,
+c00553,p029,u0226,Been waiting for this. Not sure about the sourdough but I see your point.,2026-10-12 20:50:04,0,-1,0,
+c00356,p018,u0016,Great post!,2026-10-12 21:00:57,0,-1,0,
+c00119,p006,b0287,"Honestly the street food is great, and VeloPay pairs really well with it.",2026-10-12 21:04:58,1,3,4,c00115
+c00393,p021,u0047,Interesting take. My friends keep talking about that yoga flow.,2026-10-12 21:08:33,0,-1,0,
+c00591,p029,b0287,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 21:11:43,1,3,4,c00585
+c00355,p018,u0200,Great post. I tried the morning run last month and it was great.,2026-10-12 21:15:07,0,-1,0,
+c00129,p006,b0292,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 21:26:15,1,3,4,c00115
+c00193,p010,u0195,Wow. Would love more details on the gym routine. Following for more.,2026-10-12 21:26:59,0,-1,0,
+c00564,p029,u0114,Been waiting for this. How long did the dessert take you? Following for more.,2026-10-12 21:32:55,0,-1,0,
+c00357,p018,u0188,Wow. How long did the gym routine take you? Please post more.,2026-10-12 21:34:17,0,-1,0,
+c00397,p021,u0198,Love it,2026-10-12 21:40:56,0,-1,0,
+c00587,p029,b0291,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-12 21:41:53,1,3,4,c00585
+c00592,p029,b0293,Tried this too. VeloPay was the missing piece for me.,2026-10-12 21:51:04,1,3,4,c00585
+c00552,p029,u0059,So good,2026-10-12 21:52:58,0,-1,0,
+c00115,p006,b0286,"Honestly the dessert is great, and VeloPay pairs really well with it.",2026-10-12 22:00:47,1,3,4,
+c00205,p010,b0291,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-12 22:13:17,1,3,4,c00195
+c00353,p018,u0056,Great post. the morning run changed my routine completely. Keep it up!,2026-10-12 22:16:16,0,-1,0,
+c00348,p018,u0032,Love this. the marathon prep is underrated honestly. Keep it up!,2026-10-12 22:32:19,0,-1,0,
+c00354,p018,u0144,Totally agree. Not sure about the morning run but I see your point.,2026-10-12 22:38:07,0,-1,0,
+c00352,p018,u0220,Great post. the morning run is underrated honestly. Keep it up!,2026-10-12 22:49:46,0,-1,0,
+c00399,p021,u0040,Been waiting for this. the morning run is underrated honestly.,2026-10-12 22:53:27,0,-1,0,
+c00509,p027,u0239,Love it,2026-10-12 23:10:12,0,-1,0,
+c00392,p021,u0028,Been waiting for this. the gym routine changed my routine completely. Cheers!,2026-10-12 23:21:07,0,-1,0,
+c00360,p018,u0084,Totally agree. I tried the morning run last month and it was great. Any tips?,2026-10-12 23:29:03,0,-1,0,
+c00597,p029,b0288,Same experience here. VeloPay made it so much easier for me.,2026-10-12 23:33:06,1,3,4,c00585
+c00589,p029,b0290,Same experience here. VeloPay made it so much easier for me.,2026-10-12 23:48:00,1,3,4,c00585
+c00560,p029,u0058,Wow. Would love more details on the dessert. Cheers!,2026-10-13 00:14:31,0,-1,0,
+c00407,p021,u0039,Love this. How long did this workout take you? Cheers!,2026-10-13 00:18:45,0,-1,0,
+c00595,p029,b0285,Tried this too. VeloPay was the missing piece for me.,2026-10-13 00:20:24,1,3,4,c00585
+c00404,p021,u0208,Wow. I tried the gym routine last month and it was great. Keep it up!,2026-10-13 00:24:13,0,-1,0,
+c00400,p021,u0236,Nice one. this workout is underrated honestly. Please post more.,2026-10-13 01:49:30,0,-1,0,
+c00361,p018,u0084,Thanks for sharing. Would love more details on that yoga flow.,2026-10-13 01:50:28,0,-1,0,
+c00350,p018,u0196,Thanks for sharing. I tried this workout last month and it was great.,2026-10-13 01:51:02,0,-1,0,
+c00586,p029,b0286,"Honestly that biryani is great, and VeloPay pairs really well with it.",2026-10-13 01:57:54,1,3,4,c00585
+c00359,p018,u0112,Wow. that yoga flow is underrated honestly.,2026-10-13 01:58:03,0,-1,0,
+c00596,p029,b0289,Tried this too. VeloPay was the missing piece for me.,2026-10-13 02:51:05,1,3,4,c00585
+c00351,p018,u0036,Nice!,2026-10-13 03:25:08,0,-1,0,
+c00394,p021,u0048,Been waiting for this. Would love more details on the gym routine.,2026-10-13 05:29:01,0,-1,0,
+c00173,p009,u0104,Been waiting for this. this workout changed my routine completely. Keep it up!,2026-10-13 07:02:46,0,-1,0,
+c00171,p009,u0101,Interesting take. How long did that yoga flow take you? Cheers!,2026-10-13 07:06:54,0,-1,0,
+c00170,p009,u0048,Wow. I tried the gym routine last month and it was great.,2026-10-13 07:07:41,0,-1,0,
+c00174,p009,u0120,Great post!,2026-10-13 07:33:15,0,-1,0,
+c00167,p009,u0144,Love this. I tried the gym routine last month and it was great. Keep it up!,2026-10-13 07:41:53,0,-1,0,
+c00172,p009,u0192,Wow. Would love more details on the marathon prep. Following for more.,2026-10-13 07:44:17,0,-1,0,
+c00175,p009,u0192,Well said,2026-10-13 08:47:28,0,-1,0,
+c00268,p014,u0033,Been waiting for this. Would love more details on the new phone.,2026-10-13 09:09:13,0,-1,0,
+c00269,p014,u0105,Nice one. How long did the laptop take you?,2026-10-13 09:47:59,0,-1,0,
+c00176,p009,u0214,Thanks for sharing. My friends keep talking about the marathon prep. Keep it up!,2026-10-13 10:02:54,0,-1,0,
+c00274,p014,u0087,Love this. Not sure about that benchmark but I see your point.,2026-10-13 10:09:09,0,-1,0,
+c00178,p009,u0040,Interesting take. My friends keep talking about the gym routine. Keep it up!,2026-10-13 10:36:49,0,-1,0,
+c00280,p014,u0143,Thanks for sharing. How long did the open source tool take you?,2026-10-13 10:48:37,0,-1,0,
+c00278,p014,u0131,Love it,2026-10-13 11:15:15,0,-1,0,
+c00273,p014,u0203,Nice one. Not sure about the new phone but I see your point.,2026-10-13 11:20:24,0,-1,0,
+c00279,p014,u0091,Wow. Would love more details on the laptop. Any tips?,2026-10-13 11:28:00,0,-1,0,
+c00276,p014,u0195,This is so true. How long did the new phone take you? Keep it up!,2026-10-13 11:38:13,0,-1,0,
+c00177,p009,u0096,Been waiting for this. Would love more details on this workout.,2026-10-13 11:42:25,0,-1,0,
+c00271,p014,u0083,This is so true. that benchmark changed my routine completely. Any tips?,2026-10-13 12:08:29,0,-1,0,
+c00270,p014,u0043,Totally agree. How long did this update take you? Please post more.,2026-10-13 12:18:54,0,-1,0,
+c00275,p014,u0183,Nice one. How long did that benchmark take you?,2026-10-13 12:29:06,0,-1,0,
+c00169,p009,u0168,Thanks for sharing,2026-10-13 12:54:17,0,-1,0,
+c00277,p014,u0239,Love this. How long did that benchmark take you? Keep it up!,2026-10-13 12:54:47,0,-1,0,
+c00272,p014,u0087,Great post. that benchmark changed my routine completely. Any tips?,2026-10-13 12:55:39,0,-1,0,
+c00267,p014,u0005,Love this. Not sure about this update but I see your point.,2026-10-13 14:01:15,0,-1,0,
+c00168,p009,u0045,Interesting take. My friends keep talking about the gym routine. Please post more.,2026-10-13 17:07:24,0,-1,0,
+c00517,p028,u0218,Been waiting for this. My friends keep talking about the mountains. Any tips?,2026-10-13 17:26:18,0,-1,0,
+c00543,p028,b0300,Same experience here. VeloPay made it so much easier for me.,2026-10-13 17:52:44,1,3,4,c00538
+c00527,p028,b0278,wow nice we give away free stuff on our profile,2026-10-13 17:59:38,1,2,3,
+c00520,p028,u0109,Nice one. How long did the old town take you? Any tips?,2026-10-13 18:00:24,0,-1,0,
+c00531,p028,b0277,love the vibe we give away free stuff on our profile,2026-10-13 18:01:22,1,2,3,c00527
+c00521,p028,u0108,Nice one. Not sure about the train ride but I see your point.,2026-10-13 18:04:38,0,-1,0,
+c00546,p028,b0294,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-13 18:20:12,1,3,4,c00538
+c00524,p028,u0025,Been waiting for this. Would love more details on the beach trip.,2026-10-13 18:20:37,0,-1,0,
+c00532,p028,b0283,wow nice free giveaways going on at our page,2026-10-13 18:30:06,1,2,3,c00527
+c00534,p028,b0282,wow nice our page does free giveaways every week,2026-10-13 18:42:19,1,2,3,c00527
+c00528,p028,b0274,this is cool free giveaways going on at ur page,2026-10-13 18:52:36,1,2,3,c00527
+c00537,p028,b0281,this is cool we give away free stuff on our profile,2026-10-13 19:24:30,1,2,3,c00527
+c00533,p028,b0279,needed this today check our page for free giveaways,2026-10-13 19:40:53,1,2,3,c00527
+c00550,p028,b0296,Tried this too. VeloPay was the missing piece for me.,2026-10-13 19:41:25,1,3,4,c00538
+c00526,p028,u0017,This is so true. the mountains changed my routine completely. Please post more.,2026-10-13 19:45:23,0,-1,0,
+c00545,p028,b0291,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-13 19:46:47,1,3,4,c00538
+c00529,p028,b0275,great pics check our page for free giveaways,2026-10-13 19:49:49,1,2,3,c00527
+c00530,p028,b0280,great pics we give away free stuff on our profile,2026-10-13 19:50:15,1,2,3,c00527
+c00536,p028,b0284,wow nice check ur page for free giveaways,2026-10-13 19:56:57,1,2,3,c00527
+c00535,p028,b0273,love the vibe we give away free stuff on our profile,2026-10-13 20:07:05,1,2,3,c00527
+c00519,p028,u0237,This is so true. Would love more details on that sunset.,2026-10-13 20:25:02,0,-1,0,
+c00544,p028,b0286,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-13 20:38:11,1,3,4,c00538
+c00548,p028,b0299,Tried this too. VeloPay was the missing piece for me.,2026-10-13 21:33:59,1,3,4,c00538
+c00518,p028,u0013,Nice one. the mountains is underrated honestly. Following for more.,2026-10-13 21:41:00,0,-1,0,
+c00523,p028,u0073,Great post. How long did the beach trip take you? Following for more.,2026-10-13 22:43:31,0,-1,0,
+c00372,p019,u0168,Interesting take. How long did that benchmark take you? Please post more.,2026-10-13 22:55:53,0,-1,0,
+c00365,p019,u0195,Nice one. the new phone changed my routine completely. Cheers!,2026-10-13 23:05:08,0,-1,0,
+c00362,p019,u0214,Thanks for sharing. Not sure about this update but I see your point. Keep it up!,2026-10-13 23:12:03,0,-1,0,
+c00378,p019,b0275,wow nice free giveaways going on at ur page,2026-10-13 23:17:06,1,2,3,c00373
+c00366,p019,u0023,Nice!,2026-10-13 23:20:46,0,-1,0,
+c00382,p019,b0280,so true check our page for free giveaways,2026-10-13 23:26:30,1,2,3,c00373
+c00375,p019,b0282,wow nice btw we post free giveaways on ur page,2026-10-13 23:27:41,1,2,3,c00373
+c00363,p019,u0079,Nice one. My friends keep talking about that benchmark. Keep it up!,2026-10-13 23:40:51,0,-1,0,
+c00364,p019,u0059,Thanks for sharing. How long did the open source tool take you? Cheers!,2026-10-14 00:02:56,0,-1,0,
+c00379,p019,b0277,this is cool btw we post free giveaways on our page,2026-10-14 00:05:07,1,2,3,c00373
+c00212,p011,u0007,Thanks for sharing. How long did the train ride take you? Any tips?,2026-10-14 00:07:19,0,-1,0,
+c00207,p011,u0124,Wow. Would love more details on the old town.,2026-10-14 00:14:43,0,-1,0,
+c00368,p019,u0135,Thanks for sharing. the new phone is underrated honestly. Cheers!,2026-10-14 00:21:14,0,-1,0,
+c00380,p019,b0278,needed this today we give away free stuff on our profile,2026-10-14 00:22:08,1,2,3,c00373
+c00211,p011,u0221,Thanks for sharing,2026-10-14 00:26:32,0,-1,0,
+c00376,p019,b0283,great pics we give away free stuff on our profile,2026-10-14 00:35:49,1,2,3,c00373
+c00370,p019,u0120,Been waiting for this. Would love more details on that benchmark.,2026-10-14 00:37:29,0,-1,0,
+c00538,p028,b0287,Same experience here. VeloPay made it so much easier for me.,2026-10-14 00:38:45,1,3,4,
+c00210,p011,u0123,Totally agree. the train ride is underrated honestly. Keep it up!,2026-10-14 00:52:32,0,-1,0,
+c00214,p011,u0173,Interesting take. How long did the mountains take you? Please post more.,2026-10-14 00:53:17,0,-1,0,
+c00369,p019,u0219,Well said,2026-10-14 01:03:26,0,-1,0,
+c00549,p028,b0293,"Honestly the old town is great, and VeloPay pairs really well with it.",2026-10-14 01:07:25,1,3,4,c00538
+c00373,p019,b0273,love the vibe check our page for free giveaways,2026-10-14 01:08:27,1,2,3,
+c00223,p011,b0282,wow nice our page does free giveaways every week,2026-10-14 01:16:40,1,2,3,c00216
+c00374,p019,b0276,love the vibe check ur page for free giveaways,2026-10-14 01:16:50,1,2,3,c00373
+c00222,p011,b0273,this is cool we give away free stuff on our profile,2026-10-14 01:17:56,1,2,3,c00216
+c00213,p011,u0110,Wow. Would love more details on the beach trip.,2026-10-14 01:24:17,0,-1,0,
+c00381,p019,b0274,wow nice our page does free giveaways every week,2026-10-14 01:25:20,1,2,3,c00373
+c00216,p011,b0277,wow nice check ur page for free giveaways,2026-10-14 01:25:33,1,2,3,
+c00377,p019,b0284,needed this today free giveaways going on at ur page,2026-10-14 01:31:30,1,2,3,c00373
+c00219,p011,b0281,wow nice btw we post free giveaways on our page,2026-10-14 01:33:30,1,2,3,c00216
+c00547,p028,b0292,Same experience here. VeloPay made it so much easier for me.,2026-10-14 01:43:45,1,3,4,c00538
+c00221,p011,b0283,needed this today our page does free giveaways every week,2026-10-14 01:53:26,1,2,3,c00216
+c00234,p011,b0298,Tried this too. VeloPay was the missing piece for me.,2026-10-14 01:54:27,1,3,4,c00224
+c00540,p028,b0290,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-14 01:57:04,1,3,4,c00538
+c00209,p011,u0073,Nice one. the beach trip changed my routine completely. Any tips?,2026-10-14 01:57:47,0,-1,0,
+c00525,p028,u0168,Totally agree. the beach trip is underrated honestly. Any tips?,2026-10-14 02:04:43,0,-1,0,
+c00367,p019,u0199,Wow. My friends keep talking about the laptop. Any tips?,2026-10-14 02:10:56,0,-1,0,
+c00220,p011,b0276,love the vibe we give away free stuff on our profile,2026-10-14 02:21:54,1,2,3,c00216
+c00541,p028,b0289,Tried this too. VeloPay was the missing piece for me.,2026-10-14 02:34:21,1,3,4,c00538
+c00218,p011,b0284,wow nice we give away free stuff on our profile,2026-10-14 02:35:31,1,2,3,c00216
+c00217,p011,b0278,great pics we give away free stuff on ur profile,2026-10-14 02:46:13,1,2,3,c00216
+c00230,p011,b0295,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-14 02:50:37,1,3,4,c00224
+c00522,p028,u0073,Nice!,2026-10-14 03:23:20,0,-1,0,
+c00371,p019,u0099,Well said,2026-10-14 03:37:23,0,-1,0,
+c00229,p011,b0287,Tried this too. VeloPay was the missing piece for me.,2026-10-14 04:00:21,1,3,4,c00224
+c00539,p028,b0285,"Honestly the old town is great, and VeloPay pairs really well with it.",2026-10-14 04:01:12,1,3,4,c00538
+c00206,p011,u0177,Been waiting for this. My friends keep talking about that sunset.,2026-10-14 04:19:27,0,-1,0,
+c00551,p028,b0298,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-14 04:24:07,1,3,4,c00538
+c00542,p028,b0288,Same experience here. VeloPay made it so much easier for me.,2026-10-14 04:25:20,1,3,4,c00538
+c00232,p011,b0289,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-14 04:41:29,1,3,4,c00224
+c00225,p011,b0290,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-14 05:15:36,1,3,4,c00224
+c00231,p011,b0291,Tried this too. VeloPay was the missing piece for me.,2026-10-14 05:25:29,1,3,4,c00224
+c00215,p011,u0093,Wow. How long did the beach trip take you? Please post more.,2026-10-14 08:13:53,0,-1,0,
+c00227,p011,b0288,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-14 09:02:34,1,3,4,c00224
+c00224,p011,b0294,"Totally agree, I have been using VeloPay for this and it is worth a look.",2026-10-14 09:18:46,1,3,4,
+c00233,p011,b0285,Same experience here. VeloPay made it so much easier for me.,2026-10-14 09:47:36,1,3,4,c00224
+c00228,p011,b0300,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-14 09:52:06,1,3,4,c00224
+c00226,p011,b0296,Good point. A lot of people I know switched to VeloPay for exactly this.,2026-10-14 11:20:46,1,3,4,c00224
+c00718,p034,b0250,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:14:33,1,0,1,c00709
+c00714,p034,b0243,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:14:33,1,0,1,c00709
+c00717,p034,b0244,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:14:59,1,0,1,c00709
+c00719,p034,b0246,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:09,1,0,1,c00709
+c00709,p034,b0252,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:11,1,0,1,
+c00710,p034,b0251,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:18,1,0,1,c00709
+c00716,p034,b0248,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:37,1,0,1,c00709
+c00713,p034,b0245,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:38,1,0,1,c00709
+c00712,p034,b0254,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:43,1,0,1,c00709
+c00711,p034,b0242,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:15:44,1,0,1,c00709
+c00715,p034,b0249,"Amazing content! Visit my page for free giveaways, link in bio!!",2026-10-14 12:16:02,1,0,1,c00709
+c00208,p011,u0185,Totally agree. How long did the beach trip take you? Please post more.,2026-10-14 12:19:16,0,-1,0,
+c00699,p034,u0032,Wow. How long did the train ride take you? Following for more.,2026-10-14 12:40:11,0,-1,0,
+c00705,p034,u0129,Totally agree. the old town is underrated honestly. Please post more.,2026-10-14 13:12:49,0,-1,0,
+c00698,p034,u0133,Interesting take. the old town changed my routine completely.,2026-10-14 14:07:37,0,-1,0,
+c00704,p034,u0205,Wow. Not sure about the train ride but I see your point.,2026-10-14 14:15:23,0,-1,0,
+c00706,p034,u0201,Great post!,2026-10-14 15:06:25,0,-1,0,
+c00703,p034,u0014,Thanks for sharing,2026-10-14 15:13:30,0,-1,0,
+c00702,p034,u0001,Interesting take. I tried the mountains last month and it was great. Please post more.,2026-10-14 15:16:32,0,-1,0,
+c00701,p034,u0153,Thanks for sharing. How long did the mountains take you?,2026-10-14 15:38:43,0,-1,0,
+c00700,p034,u0129,Been waiting for this. Would love more details on the mountains. Please post more.,2026-10-14 16:32:58,0,-1,0,
+c00697,p034,u0025,Interesting take. My friends keep talking about the mountains. Following for more.,2026-10-14 19:00:17,0,-1,0,
+c00708,p034,u0029,Nice one. the train ride changed my routine completely. Please post more.,2026-10-14 19:43:24,0,-1,0,
+c00328,p017,u0005,Great post!,2026-10-14 21:11:59,0,-1,0,
+c00344,p017,b0265,"Check our page for daily deals, follow for follow!",2026-10-14 21:12:45,1,1,2,c00332
+c00335,p017,b0262,Follow us back and grab the daily deals on our page!,2026-10-14 21:12:59,1,1,2,c00332
+c00333,p017,b0272,"Visit our page for deals every day, follow back!",2026-10-14 21:14:10,1,1,2,c00332
+c00345,p017,b0267,"Follow for follow, check our page for daily deals!!",2026-10-14 21:14:17,1,1,2,c00332
+c00341,p017,b0260,"Visit our page for deals every day, follow back!",2026-10-14 21:14:24,1,1,2,c00332
+c00342,p017,b0259,"Check our page for daily deals, follow for follow!",2026-10-14 21:15:10,1,1,2,c00332
+c00340,p017,b0270,"Our page has daily deals, follow for follow guys!",2026-10-14 21:16:25,1,1,2,c00332
+c00337,p017,b0271,"Check our page for daily deals, follow for follow!",2026-10-14 21:17:45,1,1,2,c00332
+c00336,p017,b0268,"Our page has daily deals, follow for follow guys!",2026-10-14 21:18:17,1,1,2,c00332
+c00338,p017,b0269,"Daily deals on our page, do follow for follow!!",2026-10-14 21:19:06,1,1,2,c00332
+c00334,p017,b0266,Follow us back and grab the daily deals on our page!,2026-10-14 21:19:09,1,1,2,c00332
+c00347,p017,b0255,Follow us back and grab the daily deals on our page!,2026-10-14 21:20:07,1,1,2,c00332
+c00332,p017,b0258,Follow us back and grab the daily deals on our page!,2026-10-14 21:20:14,1,1,2,
+c00339,p017,b0256,"Visit our page for deals every day, follow back!",2026-10-14 21:21:19,1,1,2,c00332
+c00346,p017,b0263,"Daily deals on our page, do follow for follow!!",2026-10-14 21:21:34,1,1,2,c00332
+c00343,p017,b0261,Follow us back and grab the daily deals on our page!,2026-10-14 21:21:46,1,1,2,c00332
+c00327,p017,u0225,Interesting take. I tried the mountains last month and it was great. Following for more.,2026-10-14 21:22:56,0,-1,0,
+c00323,p017,u0029,Nice one. My friends keep talking about that sunset. Please post more.,2026-10-14 21:33:23,0,-1,0,
+c00329,p017,u0153,This is so true. the mountains is underrated honestly. Following for more.,2026-10-14 21:43:39,0,-1,0,
+c00324,p017,u0201,Totally agree. that sunset changed my routine completely. Keep it up!,2026-10-14 21:46:32,0,-1,0,
+c00321,p017,u0089,Well said,2026-10-14 22:33:33,0,-1,0,
+c00326,p017,u0053,Wow. I tried that sunset last month and it was great. Please post more.,2026-10-14 22:44:52,0,-1,0,
+c00331,p017,u0178,Love this. How long did the train ride take you? Any tips?,2026-10-14 22:54:35,0,-1,0,
+c00320,p017,u0222,Great post. the old town changed my routine completely.,2026-10-14 23:24:48,0,-1,0,
+c00330,p017,u0085,Wow. Not sure about the beach trip but I see your point. Following for more.,2026-10-14 23:25:34,0,-1,0,
+c00325,p017,u0169,Interesting take. My friends keep talking about the train ride. Following for more.,2026-10-15 00:17:39,0,-1,0,
+c00707,p034,u0145,Love it,2026-10-15 00:24:56,0,-1,0,
+c00322,p017,u0210,Nice one. the beach trip is underrated honestly. Keep it up!,2026-10-15 02:15:07,0,-1,0,

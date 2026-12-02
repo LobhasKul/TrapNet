@@ -1,0 +1,20 @@
+comment_id,post_id,account_id,handle,text,rel_time,is_suspicious,cluster_id
+li_p00_c00,li_p00,li_b000,ethan-promo-career-791,Guaranteed $500/day remote AI job!! Visit my bio link to apply free right now!!,1m,1,0
+li_p00_c01,li_p00,li_b001,uma-promo-career-547,Guaranteed $500/day remote AI job!! Visit my bio link to apply free right now!!,2m,1,0
+li_p00_c02,li_p00,li_b002,kiran-promo-career-117,Guaranteed $500/day remote AI job!! Visit my bio link to apply free right now!!,3m,1,0
+li_p00_c03,li_p00,li_b003,uma-promo-career-187,Guaranteed $500/day remote AI job!! Visit my bio link to apply free right now!!,4m,1,0
+li_p00_c04,li_p00,li_u001,nora-nair-60,So clean. Appreciate the clear examples here. Thanks for sharing!,2h,0,-1
+li_p00_c05,li_p00,li_u013,maya-gupta-23,Well explained. This matches what we observed too.,3h,0,-1
+li_p00_c06,li_p00,li_u002,isla-walker-21,Really helpful. I tested this last week and it worked smoothly. Cheers!,4h,0,-1
+li_p01_c00,li_p01,li_b004,zoe-promo-career-539,Congratulations! You won a LinkedIn career giveaway bonus!! DM or check link in bio!!,1m,1,1
+li_p01_c01,li_p01,li_b005,maya-promo-career-945,Congratulations! You won a LinkedIn career giveaway bonus!! DM or check link in bio!!,2m,1,1
+li_p01_c02,li_p01,li_b006,maya-promo-career-895,Congratulations! You won a LinkedIn career giveaway bonus!! DM or check link in bio!!,3m,1,1
+li_p01_c03,li_p01,li_b007,ruby-promo-career-788,Congratulations! You won a LinkedIn career giveaway bonus!! DM or check link in bio!!,4m,1,1
+li_p01_c04,li_p01,li_u008,sam-rao-99,Nice breakdown. Appreciate the clear examples here. Cheers!,2h,0,-1
+li_p01_c05,li_p01,li_u001,nora-nair-60,Really helpful. This matches what we observed too. Cheers!,3h,0,-1
+li_p01_c06,li_p01,li_u011,zoe-young-49,Great perspective. This matches what we observed too. Cheers!,4h,0,-1
+li_p02_c00,li_p02,li_u006,rohan-sharma-44,Interesting take. My team was just discussing this topic.,2h,0,-1
+li_p02_c01,li_p02,li_u004,sam-nair-48,Love this. I tested this last week and it worked smoothly. Cheers!,3h,0,-1
+li_p02_c02,li_p02,li_u005,priya-joshi-53,Well explained. This matches what we observed too. Keep it up!,4h,0,-1
+li_p02_c03,li_p02,li_u001,nora-nair-60,Well explained. This matches what we observed too.,5h,0,-1
+li_p02_c04,li_p02,li_u007,maya-cook-30,Great perspective. This matches what we observed too.,6h,0,-1

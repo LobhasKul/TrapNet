@@ -1,0 +1,30 @@
+comment_id,post_id,account_id,handle,text,rel_time,is_suspicious,cluster_id
+fa_p00_c00,fa_p00,fa_b000,kabir_promo_272,"Amazing content! Visit my page for free giveaways, link in bio!!",1m,1,0
+fa_p00_c01,fa_p00,fa_b001,isla_promo_799,"Amazing content! Visit my page for free giveaways, link in bio!!",2m,1,0
+fa_p00_c02,fa_p00,fa_b002,sam_promo_745,"Amazing content! Visit my page for free giveaways, link in bio!!",1m,1,0
+fa_p00_c03,fa_p00,fa_b003,tara_promo_831,"Amazing content! Visit my page for free giveaways, link in bio!!",2m,1,0
+fa_p00_c04,fa_p00,fa_b004,zoe_promo_297,"Amazing content! Visit my page for free giveaways, link in bio!!",1m,1,0
+fa_p00_c05,fa_p00,fa_u016,vikram.singh92,Love this. Appreciate the clear examples here. Cheers!,2h,0,-1
+fa_p00_c06,fa_p00,fa_u013,zoe.green18,Really helpful. I tested this last week and it worked smoothly.,4h,0,-1
+fa_p00_c07,fa_p00,fa_u010,isla.joshi68,Well explained. My team was just discussing this topic. Cheers!,6h,0,-1
+fa_p01_c00,fa_p01,fa_b005,ethan_promo_485,Check our page for daily deals!! Follow for follow guys!!,1m,1,1
+fa_p01_c01,fa_p01,fa_b006,sam_promo_257,Check our page for daily deals!! Follow for follow guys!!,2m,1,1
+fa_p01_c02,fa_p01,fa_b007,isla_promo_691,Check our page for daily deals!! Follow for follow guys!!,1m,1,1
+fa_p01_c03,fa_p01,fa_b008,ruby_promo_520,Check our page for daily deals!! Follow for follow guys!!,2m,1,1
+fa_p01_c04,fa_p01,fa_b009,sam_promo_561,Check our page for daily deals!! Follow for follow guys!!,1m,1,1
+fa_p01_c05,fa_p01,fa_u013,zoe.green18,Really helpful. This matches what we observed too. Thanks for sharing!,2h,0,-1
+fa_p01_c06,fa_p01,fa_u002,sana.singh53,Interesting take. This matches what we observed too.,4h,0,-1
+fa_p01_c07,fa_p01,fa_u006,ethan.bose36,Well explained. Appreciate the clear examples here.,6h,0,-1
+fa_p02_c00,fa_p02,fa_b000,kabir_promo_272,"Amazing content! Visit my page for free giveaways, link in bio!!",1m,1,0
+fa_p02_c01,fa_p02,fa_b001,isla_promo_799,"Amazing content! Visit my page for free giveaways, link in bio!!",2m,1,0
+fa_p02_c02,fa_p02,fa_b002,sam_promo_745,"Amazing content! Visit my page for free giveaways, link in bio!!",1m,1,0
+fa_p02_c03,fa_p02,fa_b003,tara_promo_831,"Amazing content! Visit my page for free giveaways, link in bio!!",2m,1,0
+fa_p02_c04,fa_p02,fa_b004,zoe_promo_297,"Amazing content! Visit my page for free giveaways, link in bio!!",1m,1,0
+fa_p02_c05,fa_p02,fa_u002,sana.singh53,Great perspective. My team was just discussing this topic. Keep it up!,2h,0,-1
+fa_p02_c06,fa_p02,fa_u008,meera.baker38,So clean. My team was just discussing this topic. Thanks for sharing!,4h,0,-1
+fa_p02_c07,fa_p02,fa_u004,priya.cook16,Interesting take. Appreciate the clear examples here. Keep it up!,6h,0,-1
+fa_p03_c00,fa_p03,fa_u001,uma.cook34,Interesting take. This matches what we observed too. Thanks for sharing!,2h,0,-1
+fa_p03_c01,fa_p03,fa_u008,meera.baker38,Nice breakdown. Would love a follow-up post on this. Keep it up!,4h,0,-1
+fa_p03_c02,fa_p03,fa_u007,vikram.rao44,Interesting take. Appreciate the clear examples here.,6h,0,-1
+fa_p03_c03,fa_p03,fa_u005,kabir.walker38,Well explained. I tested this last week and it worked smoothly. Thanks for sharing!,8h,0,-1
+fa_p03_c04,fa_p03,fa_u010,isla.joshi68,Love this. Would love a follow-up post on this.,10h,0,-1

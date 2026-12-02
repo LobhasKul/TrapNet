@@ -1,0 +1,213 @@
+{
+  "cluster_detection": {
+    "overall_bot_accounts": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "heldout_test_accounts": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "ari_all_accounts": 1.0,
+    "nmi_all_accounts": 1.0,
+    "ari_bot_clusters": 1.0,
+    "nmi_bot_clusters": 1.0,
+    "clusters_discovered": 4,
+    "true_bot_clusters": 4
+  },
+  "coordinated_account_count": {
+    "predicted": 60,
+    "true": 60,
+    "absolute_error": 0,
+    "relative_error_pct": 0.0
+  },
+  "bridge_detection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "true_bridge_count": 2,
+    "predicted_bridge_count": 2,
+    "exact_type_matches": 2
+  },
+  "impersonation_detection": {
+    "pair_precision": 1.0,
+    "pair_recall": 1.0,
+    "pair_f1": 1.0,
+    "account_accuracy": 1.0,
+    "exact_pairs_found": 6,
+    "true_pairs": 6,
+    "avatar_match_precision": 0.88,
+    "avatar_match_recall": 1.0
+  },
+  "comment_classification": {
+    "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "heldout_test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "predicted_suspicious_count": 298,
+    "true_suspicious_count": 298
+  },
+  "adversarial_difficulty_ladder": {
+    "level_1": {
+      "description": "identical copy-paste",
+      "total_bot_comments": 69,
+      "detected_bot_comments": 69,
+      "recall": 1.0,
+      "f1_vs_organic": 1.0,
+      "precision_vs_organic": 1.0
+    },
+    "level_2": {
+      "description": "paraphrased templates, tight timing",
+      "total_bot_comments": 97,
+      "detected_bot_comments": 97,
+      "recall": 1.0,
+      "f1_vs_organic": 1.0,
+      "precision_vs_organic": 1.0
+    },
+    "level_3": {
+      "description": "human-like prefix, staggered timing, realistic accounts",
+      "total_bot_comments": 57,
+      "detected_bot_comments": 57,
+      "recall": 1.0,
+      "f1_vs_organic": 1.0,
+      "precision_vs_organic": 1.0
+    },
+    "level_4": {
+      "description": "on-topic comments with subtle promotion, spread over 12h",
+      "total_bot_comments": 75,
+      "detected_bot_comments": 75,
+      "recall": 1.0,
+      "f1_vs_organic": 1.0,
+      "precision_vs_organic": 1.0
+    }
+  },
+  "provenance_verification": {
+    "total_cards": 67,
+    "ground_truth_verified_cards": 67,
+    "provenance_precision": 1.0
+  },
+  "ocr_benchmark": {
+    "test_post_screenshots_evaluated": 8,
+    "test_profile_screenshots_evaluated": 8,
+    "post_comment_extraction_recall": 0.811,
+    "post_comment_text_similarity": 0.8741,
+    "post_engagement_count_accuracy": 0.75,
+    "profile_handle_accuracy": 1.0,
+    "profile_followers_accuracy": 1.0
+  },
+  "unseen_world_zero_shot_benchmark": {
+    "cluster_detection": {
+      "overall_bot_accounts": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "heldout_test_accounts": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "ari_all_accounts": 1.0,
+      "nmi_all_accounts": 1.0,
+      "ari_bot_clusters": 1.0,
+      "nmi_bot_clusters": 1.0,
+      "clusters_discovered": 4,
+      "true_bot_clusters": 4
+    },
+    "coordinated_account_count": {
+      "predicted": 60,
+      "true": 60,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0
+    },
+    "bridge_detection": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "true_bridge_count": 2,
+      "predicted_bridge_count": 2,
+      "exact_type_matches": 2
+    },
+    "impersonation_detection": {
+      "pair_precision": 1.0,
+      "pair_recall": 1.0,
+      "pair_f1": 1.0,
+      "account_accuracy": 1.0,
+      "exact_pairs_found": 6,
+      "true_pairs": 6,
+      "avatar_match_precision": 0.9565,
+      "avatar_match_recall": 1.0
+    },
+    "comment_classification": {
+      "overall": {
+        "precision": 0.9967,
+        "recall": 1.0,
+        "f1": 0.9983,
+        "accuracy": 0.9987
+      },
+      "heldout_test": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "predicted_suspicious_count": 301,
+      "true_suspicious_count": 300
+    },
+    "adversarial_difficulty_ladder": {
+      "level_1": {
+        "description": "identical copy-paste",
+        "total_bot_comments": 73,
+        "detected_bot_comments": 73,
+        "recall": 1.0,
+        "f1_vs_organic": 0.9932,
+        "precision_vs_organic": 0.9865
+      },
+      "level_2": {
+        "description": "paraphrased templates, tight timing",
+        "total_bot_comments": 86,
+        "detected_bot_comments": 86,
+        "recall": 1.0,
+        "f1_vs_organic": 0.9942,
+        "precision_vs_organic": 0.9885
+      },
+      "level_3": {
+        "description": "human-like prefix, staggered timing, realistic accounts",
+        "total_bot_comments": 58,
+        "detected_bot_comments": 58,
+        "recall": 1.0,
+        "f1_vs_organic": 0.9915,
+        "precision_vs_organic": 0.9831
+      },
+      "level_4": {
+        "description": "on-topic comments with subtle promotion, spread over 12h",
+        "total_bot_comments": 83,
+        "detected_bot_comments": 83,
+        "recall": 1.0,
+        "f1_vs_organic": 0.994,
+        "precision_vs_organic": 0.9881
+      }
+    },
+    "provenance_verification": {
+      "total_cards": 67,
+      "ground_truth_verified_cards": 67,
+      "provenance_precision": 1.0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+name: TrapNet Docker & Pytest Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  docker-build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build TrapNet multi-stage Docker image
+        run: docker build -t trapnet .
+
+      - name: Run TrapNet pytest suite inside Docker
+        run: docker run --rm trapnet pytest -v tests/test_trapnet.py
+
+      - name: Verify Track 2 evaluation artifacts
+        run: |
+          docker run --rm trapnet python -c "import json; d=json.load(open('results/track2_ablation_and_stress.json')); assert d['mutation_sanity_check']['mutation_caught']"

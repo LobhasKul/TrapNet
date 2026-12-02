@@ -1,0 +1,9 @@
+{
+  "test_post_screenshots_evaluated": 8,
+  "test_profile_screenshots_evaluated": 8,
+  "post_comment_extraction_recall": 0.811,
+  "post_comment_text_similarity": 0.8741,
+  "post_engagement_count_accuracy": 0.75,
+  "profile_handle_accuracy": 1.0,
+  "profile_followers_accuracy": 1.0
+}

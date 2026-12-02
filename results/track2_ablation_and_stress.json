@@ -1,0 +1,57 @@
+{
+  "modality_ablation": {
+    "test_accounts_count": 60,
+    "test_bot_count": 11,
+    "vision_only": {
+      "precision": 1.0,
+      "recall": 0.0909,
+      "f1": 0.1667,
+      "accuracy": 0.8333
+    },
+    "nlp_only": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "graph_only": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "multimodal_fusion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "visual_degradation_stress_test": [
+    {
+      "tier": "Baseline (Dataset Aug)",
+      "ocr_comment_recall": 1.0,
+      "ocr_text_similarity": 0.9791,
+      "avatar_embedding_cosine": 1.0
+    },
+    {
+      "tier": "Moderate Degradation (0.8x, Blur 0.9, Q60)",
+      "ocr_comment_recall": 0.3944,
+      "ocr_text_similarity": 0.622,
+      "avatar_embedding_cosine": 0.995
+    },
+    {
+      "tier": "Severe Degradation (0.6x, Blur 1.6, Q35)",
+      "ocr_comment_recall": 0.0,
+      "ocr_text_similarity": 0.0,
+      "avatar_embedding_cosine": 0.9782
+    }
+  ],
+  "mutation_sanity_check": {
+    "clean_bot_f1": 1.0,
+    "mutated_inverted_bot_f1": 0.0,
+    "clean_impersonation_f1": 1.0,
+    "mutated_empty_impersonation_f1": 0.0,
+    "mutation_caught": true
+  }
+}

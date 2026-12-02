@@ -1,0 +1,5 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+in_p00,instagram,instagram_attack_00.png,Community launch update #1 on Instagram,5,8
+in_p01,instagram,instagram_attack_01.png,Community launch update #2 on Instagram,5,8
+in_p02,instagram,instagram_attack_02.png,Community launch update #3 on Instagram,5,8
+in_p03,instagram,instagram_organic_03.png,Community launch update #4 on Instagram,0,5

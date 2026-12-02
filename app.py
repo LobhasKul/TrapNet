@@ -1,0 +1,645 @@
+"""FastAPI + Pydantic v2 Backend for TrapNet Multimodal Detection Platform."""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import subprocess
+import sys
+import uuid
+from contextlib import asynccontextmanager
+from pathlib import Path
+from typing import Any
+
+import networkx as nx
+import pandas as pd
+from fastapi import Body, FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, Field
+
+from trapnet.case_store import CaseStore
+from trapnet.evaluate import evaluate_predictions
+from trapnet.pipeline import TrapNetModel
+from trapnet.profile_analyzer import analyze_profile_link
+
+ROOT = Path(__file__).resolve().parent
+DATASET_DIR = ROOT / "TrapNet_Dataset"
+CROSS_PLATFORM_DIR = ROOT / "TrapNet_CrossPlatform"
+MODELS_DIR = ROOT / "models"
+RESULTS_DIR = ROOT / "results"
+SAMPLES_DIR = ROOT / "sample_screenshots"
+UPLOADS_DIR = RESULTS_DIR / "uploads"
+FRONTEND_DIST = ROOT / "frontend" / "dist"
+
+UPLOADS_DIR.mkdir(parents=True, exist_ok=True)
+CASE_STORE = CaseStore(RESULTS_DIR / "trapnet_cases.db")
+
+_MODEL: TrapNetModel | None = None
+_CACHED_NETWORK: dict[str, Any] | None = None
+
+
+def get_model() -> TrapNetModel:
+    global _MODEL
+    if _MODEL is None:
+        if (MODELS_DIR / "trapnet_bundle.pkl").exists():
+            _MODEL = TrapNetModel.load(MODELS_DIR)
+        else:
+            _MODEL = TrapNetModel(use_sbert=True)
+            _MODEL.fit(DATASET_DIR, MODELS_DIR)
+    return _MODEL
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    if (MODELS_DIR / "trapnet_bundle.pkl").exists():
+        get_model()
+    yield
+
+
+app = FastAPI(
+    title="TrapNet Multimodal CIB Detector API",
+    description="Vision + OCR + Sentence-BERT + GraphSAGE GNN + Cross-Modal Fusion API",
+    version="2.1.0",
+    lifespan=lifespan,
+)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+if (FRONTEND_DIST / "assets").exists():
+    app.mount("/assets", StaticFiles(directory=str(FRONTEND_DIST / "assets")), name="assets")
+app.mount("/dataset-media", StaticFiles(directory=str(DATASET_DIR)), name="dataset-media")
+if CROSS_PLATFORM_DIR.exists():
+    app.mount("/cross-platform-media", StaticFiles(directory=str(CROSS_PLATFORM_DIR)), name="cross-platform-media")
+app.mount("/sample-media", StaticFiles(directory=str(SAMPLES_DIR)), name="sample-media")
+app.mount("/results-media", StaticFiles(directory=str(RESULTS_DIR)), name="results-media")
+
+
+class HealthResponse(BaseModel):
+    status: str = "ok"
+    model_loaded: bool
+    frontend_mode: str
+    stack: dict[str, str]
+
+
+class SampleItem(BaseModel):
+    id: str
+    label: str
+    category: str
+    url: str
+    path: str
+
+
+class SamplesResponse(BaseModel):
+    samples: list[SampleItem]
+
+
+class NetworkNode(BaseModel):
+    id: str
+    handle: str
+    display_name: str
+    bio: str
+    followers: int
+    following: int
+    avatar_url: str
+    x: float
+    y: float
+    coordination_score: float
+    gnn_score: float
+    nlp_score: float
+    avatar_max_sim: float
+    predicted_is_bot: int
+    predicted_cluster_id: int
+    predicted_role: str
+    true_is_bot: int
+    true_cluster_id: int
+    provenance: str
+
+
+class NetworkEdge(BaseModel):
+    source: str
+    target: str
+    is_coordination: int
+
+
+class NetworkResponse(BaseModel):
+    nodes: list[NetworkNode]
+    edges: list[NetworkEdge]
+
+
+class GenerateWorldResponse(BaseModel):
+    seed: int
+    scale: float
+    report: dict[str, Any]
+    clusters: list[dict[str, Any]]
+    impersonators: list[dict[str, Any]]
+    bridges: list[dict[str, Any]]
+    provenance_cards: list[dict[str, Any]] = Field(default_factory=list)
+
+
+class SaveCaseRequest(BaseModel):
+    title: str
+    analysis: dict[str, Any]
+
+
+@app.get("/", include_in_schema=False)
+def serve_index():
+    dist_index = FRONTEND_DIST / "index.html"
+    if not dist_index.exists():
+        raise HTTPException(status_code=404, detail="Frontend build not found. Run npm run build in frontend/.")
+    return FileResponse(str(dist_index))
+
+
+@app.get("/api/health", response_model=HealthResponse, tags=["System"])
+def health_check() -> HealthResponse:
+    return HealthResponse(
+        status="ok",
+        model_loaded=_MODEL is not None,
+        frontend_mode="react-typescript-vite" if (FRONTEND_DIST / "index.html").exists() else "legacy-static",
+        stack={
+            "frontend": "React 19 + TypeScript + Vite + Tailwind CSS v4 + Cytoscape.js + Recharts",
+            "backend": "FastAPI + Pydantic v2 + Uvicorn + SQLite + SSE (Python 3.12)",
+            "ml": "PyTorch (GraphSAGE GNN + Avatar CNN) + Sentence-BERT + RapidOCR + Louvain",
+        },
+    )
+
+
+@app.get("/api/overview", tags=["Benchmark"])
+def get_overview() -> dict[str, Any]:
+    report_path = RESULTS_DIR / "evaluation_report.json"
+    if not report_path.exists():
+        raise HTTPException(status_code=404, detail="Results not generated yet. Run train_and_evaluate.py.")
+
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    clusters = json.loads((RESULTS_DIR / "cluster_predictions.json").read_text(encoding="utf-8"))
+    impersonators = json.loads((RESULTS_DIR / "impersonator_matches.json").read_text(encoding="utf-8"))
+    bridges = json.loads((RESULTS_DIR / "bridge_accounts.json").read_text(encoding="utf-8"))
+    cards = json.loads((RESULTS_DIR / "provenance_cards.json").read_text(encoding="utf-8"))
+
+    acc_df = pd.read_csv(DATASET_DIR / "accounts.csv", keep_default_na=False).set_index("account_id")
+    for imp in impersonators:
+        i_id, t_id = imp["impersonator"], imp["target"]
+        imp["impersonator_avatar"] = f"/dataset-media/{acc_df.loc[i_id, 'avatar_file']}" if i_id in acc_df.index else ""
+        imp["target_avatar"] = f"/dataset-media/{acc_df.loc[t_id, 'avatar_file']}" if t_id in acc_df.index else ""
+        imp["impersonator_followers"] = int(acc_df.loc[i_id, "followers"]) if i_id in acc_df.index else 0
+        imp["target_followers"] = int(acc_df.loc[t_id, "followers"]) if t_id in acc_df.index else 0
+        imp["impersonator_display_name"] = str(acc_df.loc[i_id, "display_name"]) if i_id in acc_df.index else ""
+        imp["target_display_name"] = str(acc_df.loc[t_id, "display_name"]) if t_id in acc_df.index else ""
+
+    ig_path = RESULTS_DIR / "instagram_sample_analysis.json"
+    ig_analysis = json.loads(ig_path.read_text(encoding="utf-8")) if ig_path.exists() else None
+    cp_path = RESULTS_DIR / "cross_platform_benchmark.json"
+    cp_bench = json.loads(cp_path.read_text(encoding="utf-8")) if cp_path.exists() else None
+    t2_path = RESULTS_DIR / "track2_ablation_and_stress.json"
+    t2_eval = json.loads(t2_path.read_text(encoding="utf-8")) if t2_path.exists() else None
+
+    return {
+        "report": report,
+        "clusters": clusters,
+        "impersonators": impersonators,
+        "bridges": bridges,
+        "provenance_cards": cards,
+        "instagram_sample_analysis": ig_analysis,
+        "cross_platform_benchmark": cp_bench,
+        "track2_evaluation": t2_eval,
+    }
+
+
+@app.get("/api/cross-platform", tags=["Benchmark"])
+def get_cross_platform() -> dict[str, Any]:
+    cp_path = RESULTS_DIR / "cross_platform_benchmark.json"
+    if not cp_path.exists():
+        raise HTTPException(status_code=404, detail="cross_platform_benchmark.json not found")
+    return {"platforms": json.loads(cp_path.read_text(encoding="utf-8"))}
+
+
+@app.get("/api/export-benchmark", tags=["Benchmark"])
+def export_benchmark():
+    data = get_overview()
+    return JSONResponse(
+        content=data,
+        headers={"Content-Disposition": 'attachment; filename="trapnet_benchmark_report.json"'},
+    )
+
+
+@app.get("/api/network", response_model=NetworkResponse, tags=["Graph"])
+def get_network() -> dict[str, Any]:
+    global _CACHED_NETWORK
+    if _CACHED_NETWORK is not None:
+        return _CACHED_NETWORK
+
+    acc_pred_path = RESULTS_DIR / "account_predictions.csv"
+    if not acc_pred_path.exists():
+        raise HTTPException(status_code=404, detail="account_predictions.csv not found")
+
+    pred_df = pd.read_csv(acc_pred_path, keep_default_na=False)
+    raw_acc = pd.read_csv(DATASET_DIR / "accounts.csv", keep_default_na=False).set_index("account_id")
+    edges_df = pd.read_csv(DATASET_DIR / "edges.csv", keep_default_na=False)
+    cards = {c["account_id"]: c for c in json.loads((RESULTS_DIR / "provenance_cards.json").read_text(encoding="utf-8"))}
+
+    G = nx.Graph()
+    for aid in pred_df["account_id"]:
+        G.add_node(aid)
+    fol_edges = edges_df[edges_df["type"] == "follow"]
+    for _, r in fol_edges.iterrows():
+        G.add_edge(r["source"], r["target"])
+    pos = nx.spring_layout(G, seed=42, k=0.25, iterations=35)
+
+    nodes = []
+    for _, r in pred_df.iterrows():
+        aid = r["account_id"]
+        x, y = pos.get(aid, (0.0, 0.0))
+        av = str(raw_acc.loc[aid, "avatar_file"]) if aid in raw_acc.index else ""
+        followers = int(raw_acc.loc[aid, "followers"]) if aid in raw_acc.index else 0
+        following = int(raw_acc.loc[aid, "following"]) if aid in raw_acc.index else 0
+        bio = str(raw_acc.loc[aid, "bio"]) if aid in raw_acc.index else ""
+        card = cards.get(aid)
+        nodes.append({
+            "id": aid,
+            "handle": "@" + str(r["handle"]),
+            "display_name": str(r["display_name"]),
+            "bio": bio,
+            "followers": followers,
+            "following": following,
+            "avatar_url": f"/dataset-media/{av}" if av else "",
+            "x": round(float(x), 4),
+            "y": round(float(y), 4),
+            "coordination_score": float(r["coordination_score"]),
+            "gnn_score": float(r["gnn_score"]),
+            "nlp_score": float(r["nlp_score"]),
+            "avatar_max_sim": float(r["avatar_max_sim"]),
+            "predicted_is_bot": int(r["predicted_is_bot"]),
+            "predicted_cluster_id": int(r["predicted_cluster_id"]),
+            "predicted_role": str(r["predicted_role"]),
+            "true_is_bot": int(r["true_is_bot"]),
+            "true_cluster_id": int(r["true_cluster_id"]),
+            "provenance": card["summary"] if card else "No manipulation signals detected",
+        })
+
+    edges_list = []
+    for _, r in fol_edges.iterrows():
+        if int(r["is_planted_coordination"]) == 1 or hash(r["source"] + r["target"]) % 2 == 0:
+            edges_list.append({
+                "source": r["source"],
+                "target": r["target"],
+                "is_coordination": int(r["is_planted_coordination"]),
+            })
+
+    _CACHED_NETWORK = {"nodes": nodes, "edges": edges_list}
+    return _CACHED_NETWORK
+
+
+@app.get("/api/comments", tags=["Forensics"])
+def get_comments(difficulty: int | None = None, suspicious_only: bool = False, limit: int = 80) -> dict[str, Any]:
+    cm_path = RESULTS_DIR / "comment_predictions.csv"
+    if not cm_path.exists():
+        raise HTTPException(status_code=404, detail="comment_predictions.csv not found")
+    df = pd.read_csv(cm_path, keep_default_na=False)
+    if difficulty is not None:
+        df = df[df["difficulty_level"] == difficulty]
+    if suspicious_only:
+        df = df[df["predicted_suspicious"] == 1]
+    df = df.sort_values(by="suspicious_score", ascending=False).head(limit)
+    return {"comments": df.to_dict(orient="records")}
+
+
+@app.get("/api/samples", response_model=SamplesResponse, tags=["Screenshot Lab"])
+def list_samples() -> SamplesResponse:
+    samples: list[SampleItem] = []
+    for p in sorted(SAMPLES_DIR.glob("*.jpg")) + sorted(SAMPLES_DIR.glob("*.png")):
+        samples.append(
+            SampleItem(
+                id=p.name,
+                label=f"Real Instagram: {p.stem.replace('_', ' ').title()}",
+                category="real_instagram",
+                url=f"/sample-media/{p.name}",
+                path=str(p.relative_to(ROOT)).replace("\\", "/"),
+            )
+        )
+
+    posts_df = pd.read_csv(DATASET_DIR / "posts.csv", keep_default_na=False)
+    anns = json.loads((DATASET_DIR / "annotations.json").read_text(encoding="utf-8"))
+    ann_by_post: dict[str, list[dict[str, Any]]] = {}
+    for a in anns:
+        if a["type"] == "post_comments":
+            ann_by_post.setdefault(a["post_id"], []).append(a)
+
+    for lvl, cluster_idx in [(1, "0"), (2, "1"), (3, "2"), (4, "3")]:
+        matching = posts_df[posts_df["campaign_clusters"].str.contains(cluster_idx, na=False)]
+        if len(matching) > 0:
+            pid = matching.iloc[0]["post_id"]
+            cand = ann_by_post.get(pid, [])
+            if cand:
+                f = cand[0]["file"]
+                samples.append(
+                    SampleItem(
+                        id=Path(f).name,
+                        label=f"TrapNet Post ({pid}, Level {lvl}, {cand[0]['theme']})",
+                        category=f"synthetic_L{lvl}",
+                        url=f"/dataset-media/{f}",
+                        path=f"TrapNet_Dataset/{f}",
+                    )
+                )
+
+    imp_anns = [a for a in anns if a["type"] == "profile" and a.get("account_id", "").startswith("i")]
+    if imp_anns:
+        f = imp_anns[0]["file"]
+        samples.append(
+            SampleItem(
+                id=Path(f).name,
+                label=f"TrapNet Impersonator Profile ({imp_anns[0]['account_id']})",
+                category="impersonator_profile",
+                url=f"/dataset-media/{f}",
+                path=f"TrapNet_Dataset/{f}",
+            )
+        )
+
+    # Add generated cross-platform attack & organic sample screenshots (Facebook, WhatsApp, Instagram, Twitter, Snapchat)
+    for plat in ("facebook", "whatsapp", "twitter", "snapchat", "instagram"):
+        atk = CROSS_PLATFORM_DIR / plat / "images" / f"{plat}_attack_00.png"
+        if atk.exists():
+            samples.append(
+                SampleItem(
+                    id=atk.name,
+                    label=f"{plat.title()} (Bot Attack Thread)",
+                    category=f"cp_{plat}",
+                    url=f"/cross-platform-media/{plat}/images/{atk.name}",
+                    path=f"TrapNet_CrossPlatform/{plat}/images/{atk.name}",
+                )
+            )
+        org = CROSS_PLATFORM_DIR / plat / "images" / f"{plat}_organic_03.png"
+        if org.exists():
+            samples.append(
+                SampleItem(
+                    id=org.name,
+                    label=f"{plat.title()} (Organic Control)",
+                    category=f"cp_{plat}",
+                    url=f"/cross-platform-media/{plat}/images/{org.name}",
+                    path=f"TrapNet_CrossPlatform/{plat}/images/{org.name}",
+                )
+            )
+
+    return SamplesResponse(samples=samples)
+
+
+async def _stage_screenshots(
+    files: list[UploadFile],
+    sample_paths: list[str],
+) -> tuple[list[Path], list[str], list[str]]:
+    input_paths: list[Path] = []
+    filenames: list[str] = []
+    preview_urls: list[str] = []
+
+    for sp in sample_paths:
+        resolved = (ROOT / sp).resolve()
+        if not str(resolved).startswith(str(ROOT)) or not resolved.exists():
+            raise HTTPException(status_code=400, detail=f"Invalid sample path: {sp}")
+        input_paths.append(resolved)
+        filenames.append(resolved.name)
+        if str(resolved).startswith(str(SAMPLES_DIR)):
+            preview_urls.append(f"/sample-media/{resolved.name}")
+        elif str(resolved).startswith(str(CROSS_PLATFORM_DIR)):
+            rel = resolved.relative_to(CROSS_PLATFORM_DIR).as_posix()
+            preview_urls.append(f"/cross-platform-media/{rel}")
+        elif str(resolved).startswith(str(DATASET_DIR)):
+            rel = resolved.relative_to(DATASET_DIR).as_posix()
+            preview_urls.append(f"/dataset-media/{rel}")
+        else:
+            preview_urls.append("")
+
+    for uf in files:
+        if not uf.filename:
+            continue
+        ext = Path(uf.filename).suffix.lower() or ".png"
+        out_name = f"{uuid.uuid4().hex[:10]}_{Path(uf.filename).stem}{ext}"
+        dest = UPLOADS_DIR / out_name
+        content = await uf.read()
+        dest.write_bytes(content)
+        input_paths.append(dest)
+        filenames.append(uf.filename)
+        preview_urls.append(f"/results-media/uploads/{out_name}")
+
+    if not input_paths:
+        raise HTTPException(status_code=400, detail="Please upload at least one screenshot or pick a sample.")
+    return input_paths, filenames, preview_urls
+
+
+@app.post("/api/analyze-screenshots", tags=["Screenshot Lab"])
+async def analyze_screenshots_endpoint(
+    files: list[UploadFile] = File(default=[]),
+    sample_paths: list[str] = Form(default=[]),
+) -> dict[str, Any]:
+    model = get_model()
+    input_paths, filenames, preview_urls = await _stage_screenshots(files, sample_paths)
+    result = model.analyze_screenshots(input_paths, filenames=filenames)
+    for idx, sc in enumerate(result["screenshots"]):
+        sc["preview_url"] = preview_urls[idx] if idx < len(preview_urls) else ""
+    return result
+
+
+@app.post("/api/analyze-screenshots-stream", tags=["Screenshot Lab"])
+async def analyze_screenshots_stream(
+    files: list[UploadFile] = File(default=[]),
+    sample_paths: list[str] = Form(default=[]),
+):
+    """Server-Sent Events stream reporting real-time OCR/Vision/NLP/GNN pipeline progress."""
+    model = get_model()
+    input_paths, filenames, preview_urls = await _stage_screenshots(files, sample_paths)
+    loop = asyncio.get_running_loop()
+    queue: asyncio.Queue[dict[str, Any] | None] = asyncio.Queue()
+
+    def _run():
+        try:
+            def _cb(ev: dict[str, Any]) -> None:
+                loop.call_soon_threadsafe(queue.put_nowait, {"type": "progress", **ev})
+
+            loop.call_soon_threadsafe(
+                queue.put_nowait,
+                {"type": "progress", "step": "init", "progress": 5, "message": "Staged screenshots, initializing pipeline..."},
+            )
+            res = model.analyze_screenshots(input_paths, filenames=filenames, progress_cb=_cb)
+            for idx, sc in enumerate(res["screenshots"]):
+                sc["preview_url"] = preview_urls[idx] if idx < len(preview_urls) else ""
+            loop.call_soon_threadsafe(queue.put_nowait, {"type": "complete", "progress": 100, "data": res})
+        except Exception as exc:
+            loop.call_soon_threadsafe(queue.put_nowait, {"type": "error", "detail": str(exc)})
+        finally:
+            loop.call_soon_threadsafe(queue.put_nowait, None)
+
+    async def event_stream():
+        task = asyncio.create_task(asyncio.to_thread(_run))
+        try:
+            while True:
+                item = await queue.get()
+                if item is None:
+                    break
+                yield f"data: {json.dumps(item)}\n\n"
+        finally:
+            await task
+
+    return StreamingResponse(event_stream(), media_type="text/event-stream")
+
+
+# ---------------------------------------------------------------------------
+# Persistent SQLite Investigation Cases
+# ---------------------------------------------------------------------------
+
+@app.get("/api/cases", tags=["Cases"])
+def list_cases() -> dict[str, Any]:
+    return {"cases": CASE_STORE.list_cases()}
+
+
+@app.post("/api/cases", tags=["Cases"])
+def save_case(req: SaveCaseRequest = Body(...)) -> dict[str, Any]:
+    return CASE_STORE.save_case(req.title, req.analysis)
+
+
+@app.get("/api/cases/{case_id}", tags=["Cases"])
+def get_case(case_id: str) -> dict[str, Any]:
+    res = CASE_STORE.get_case(case_id)
+    if not res:
+        raise HTTPException(status_code=404, detail="Case not found")
+    return res
+
+
+@app.delete("/api/cases/{case_id}", tags=["Cases"])
+def delete_case(case_id: str) -> dict[str, Any]:
+    deleted = CASE_STORE.delete_case(case_id)
+    if not deleted:
+        raise HTTPException(status_code=404, detail="Case not found")
+    return {"deleted": True, "case_id": case_id}
+
+
+@app.get("/api/profile-presets", tags=["Profile Analyzer"])
+def profile_presets() -> dict[str, Any]:
+    """Curated profile URLs across TrapNet, Instagram, Twitter, Facebook, Snapchat, LinkedIn & GitHub."""
+    acc_df = pd.read_csv(DATASET_DIR / "accounts.csv", keep_default_na=False)
+    presets = []
+    org = acc_df[(acc_df["is_bot"] == 0) & (acc_df["is_impersonator"] == 0)].head(1)
+    bot = acc_df[acc_df["is_bot"] == 1].head(1)
+    imp = acc_df[acc_df["is_impersonator"] == 1].head(1)
+    if len(org):
+        h = org.iloc[0]["handle"]
+        presets.append({"label": f"Organic User (@{h})", "url": f"https://instagram.com/{h}", "tag": "SAFE / REAL"})
+    if len(bot):
+        h = bot.iloc[0]["handle"]
+        presets.append({"label": f"Coordinated Bot (@{h})", "url": f"https://x.com/{h}", "tag": "UNSAFE / BOT"})
+    if len(imp):
+        h = imp.iloc[0]["handle"]
+        presets.append({"label": f"Impersonator (@{h})", "url": f"https://facebook.com/{h}", "tag": "UNSAFE / IMPERSONATOR"})
+
+    # Add cross-platform examples (Twitter, Snapchat, Facebook)
+    for plat, host in (("twitter", "x.com"), ("snapchat", "snapchat.com/add"), ("facebook", "facebook.com")):
+        pcsv = CROSS_PLATFORM_DIR / plat / "accounts.csv"
+        if pcsv.exists():
+            df = pd.read_csv(pcsv, keep_default_na=False)
+            b = df[df["is_bot"] == 1].head(1)
+            if len(b):
+                h = b.iloc[0]["handle"]
+                presets.append({"label": f"{plat.title()} Spam Bot (@{h})", "url": f"https://{host}/{h}", "tag": f"{plat.upper()} BOT"})
+
+    # Add LinkedIn & GitHub presets (organic + bot/spam + live GitHub public)
+    li_csv = CROSS_PLATFORM_DIR / "linkedin" / "accounts.csv"
+    if li_csv.exists():
+        li_df = pd.read_csv(li_csv, keep_default_na=False)
+        li_org = li_df[li_df["is_bot"] == 0].head(1)
+        li_bot = li_df[li_df["is_bot"] == 1].head(1)
+        if len(li_org):
+            h = li_org.iloc[0]["handle"]
+            presets.append({"label": f"LinkedIn Pro ({h})", "url": f"https://linkedin.com/in/{h}", "tag": "SAFE / LINKEDIN"})
+        if len(li_bot):
+            h = li_bot.iloc[0]["handle"]
+            presets.append({"label": f"LinkedIn Scam Bot ({h})", "url": f"https://linkedin.com/in/{h}", "tag": "LINKEDIN BOT"})
+
+    gh_csv = CROSS_PLATFORM_DIR / "github" / "accounts.csv"
+    if gh_csv.exists():
+        gh_df = pd.read_csv(gh_csv, keep_default_na=False)
+        gh_bot = gh_df[gh_df["is_bot"] == 1].head(1)
+        if len(gh_bot):
+            h = gh_bot.iloc[0]["handle"]
+            presets.append({"label": f"GitHub Airdrop Bot (@{h})", "url": f"https://github.com/{h}", "tag": "GITHUB BOT"})
+
+    presets.append({"label": "Public Instagram (@instagram)", "url": "https://www.instagram.com/instagram/", "tag": "LIVE INSTAGRAM"})
+    presets.append({"label": "Public YouTube (@GoogleDevelopers)", "url": "https://www.youtube.com/@GoogleDevelopers", "tag": "LIVE YOUTUBE"})
+    presets.append({"label": "Public GitHub Profile (torvalds)", "url": "https://github.com/torvalds", "tag": "LIVE GITHUB"})
+    return {"presets": presets}
+
+
+@app.post("/api/analyze-profile", tags=["Profile Analyzer"])
+async def analyze_profile_endpoint(
+    url: str = Form(...),
+    followers: str = Form(default=""),
+    following: str = Form(default=""),
+    posts_count: str = Form(default=""),
+    bio: str = Form(default=""),
+    contents_text: str = Form(default=""),
+    files: list[UploadFile] = File(default=[]),
+) -> dict[str, Any]:
+    """Analyze a social media profile link (with optional screenshots/stats/content) and return a full report."""
+    model = get_model()
+    saved_shots: list[Path] = []
+    for uf in files:
+        if not uf.filename:
+            continue
+        ext = Path(uf.filename).suffix.lower() or ".png"
+        dest = UPLOADS_DIR / f"prof_{uuid.uuid4().hex[:10]}{ext}"
+        dest.write_bytes(await uf.read())
+        saved_shots.append(dest)
+
+    def _opt_int(val: str) -> int | None:
+        v = val.strip().replace(",", "")
+        return int(v) if v.isdigit() else None
+
+    manual_contents = [ln.strip() for ln in contents_text.splitlines() if ln.strip()] if contents_text.strip() else None
+
+    return analyze_profile_link(
+        model=model,
+        url=url,
+        manual_followers=_opt_int(followers),
+        manual_following=_opt_int(following),
+        manual_posts=_opt_int(posts_count),
+        manual_bio=bio,
+        manual_contents=manual_contents,
+        screenshot_paths=saved_shots or None,
+    )
+
+
+@app.post("/api/generate-world", response_model=GenerateWorldResponse, tags=["Synthetic Generator"])
+def generate_world_endpoint(
+    seed: int = Form(123),
+    scale: float = Form(0.8),
+    variants: int = Form(1),
+) -> GenerateWorldResponse:
+    model = get_model()
+    seed = max(1, min(99999, int(seed)))
+    scale = max(0.5, min(1.5, float(scale)))
+    variants = max(1, min(2, int(variants)))
+
+    out_dir = RESULTS_DIR / f"_live_world_seed_{seed}"
+    subprocess.run(
+        [
+            sys.executable,
+            str(DATASET_DIR / "generate.py"),
+            "--scale", str(scale),
+            "--variants", str(variants),
+            "--seed", str(seed),
+            "--out", str(out_dir),
+        ],
+        check=True,
+    )
+    preds = model.predict_dataset(out_dir)
+    report = evaluate_predictions(preds)
+    return GenerateWorldResponse(
+        seed=seed,
+        scale=scale,
+        report=report,
+        clusters=preds["clusters"],
+        impersonators=preds["impersonators"],
+        bridges=preds["bridges"],
+        provenance_cards=preds["provenance_cards"][:15],
+    )

@@ -1,0 +1,37 @@
+{
+  "platform": "instagram",
+  "total_accounts": 28,
+  "bot_accounts": [
+    "in_b000",
+    "in_b001",
+    "in_b002",
+    "in_b003",
+    "in_b004",
+    "in_b005",
+    "in_b006",
+    "in_b007",
+    "in_b008",
+    "in_b009"
+  ],
+  "coordinated_account_count": 10,
+  "true_suspicious_comments": 15,
+  "total_comments": 29,
+  "screenshots": {
+    "instagram_attack_00.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "instagram_attack_01.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "instagram_attack_02.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "instagram_organic_03.png": {
+      "true_total": 5,
+      "true_suspicious": 0
+    }
+  }
+}

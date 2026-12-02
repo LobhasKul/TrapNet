@@ -1,0 +1,1905 @@
+{
+  "screenshots": [
+    {
+      "filename": "whatsapp_attack_00.png",
+      "layout_type": "whatsapp_chat",
+      "image_size": [
+        640,
+        852
+      ],
+      "post_author": "@whatsapp_chat_thread",
+      "post_text": "Whatsapp Chat (8 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 27
+    },
+    {
+      "filename": "whatsapp_attack_01.png",
+      "layout_type": "whatsapp_chat",
+      "image_size": [
+        640,
+        852
+      ],
+      "post_author": "@whatsapp_chat_thread",
+      "post_text": "Whatsapp Chat (8 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 27
+    },
+    {
+      "filename": "whatsapp_attack_02.png",
+      "layout_type": "whatsapp_chat",
+      "image_size": [
+        640,
+        852
+      ],
+      "post_author": "@whatsapp_chat_thread",
+      "post_text": "Whatsapp Chat (8 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 27
+    },
+    {
+      "filename": "whatsapp_organic_03.png",
+      "layout_type": "whatsapp_chat",
+      "image_size": [
+        640,
+        594
+      ],
+      "post_author": "@whatsapp_chat_thread",
+      "post_text": "Whatsapp Chat (5 extracted items)",
+      "counts": {},
+      "profile": null,
+      "ocr_lines_count": 18
+    }
+  ],
+  "extracted_comments": [
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@phone_392121",
+      "account_id": "phone_392121",
+      "text": "Joinlinkinbioforguaranteeddailygiveawayrewards!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.992,
+      "bbox": [
+        8,
+        111,
+        603,
+        178
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@phone_919704",
+      "account_id": "phone_919704",
+      "text": "Join link in bio for guaranteed daily giveaway rewards!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        8,
+        196,
+        603,
+        264
+      ],
+      "suspicious_score": 0.9833,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@phone_219002",
+      "account_id": "phone_219002",
+      "text": "Joinlinkinbioforguaranteeddailygiveawayrewards!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.986,
+      "bbox": [
+        8,
+        282,
+        603,
+        351
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@phone_524863",
+      "account_id": "phone_524863",
+      "text": "Join link in bio for guaranteed daily giveaway rewards!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.985,
+      "bbox": [
+        9,
+        368,
+        603,
+        436
+      ],
+      "suspicious_score": 0.9833,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@phone_891813",
+      "account_id": "phone_891813",
+      "text": "Join link in bio for guaranteed daily giveawayrewards!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.982,
+      "bbox": [
+        8,
+        453,
+        603,
+        523
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@vikram_patel",
+      "account_id": "vikram_patel",
+      "text": "Really helpful. My team was just discussing this topic.",
+      "rel_time": "07:15 AM",
+      "rel_seconds": 11160,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.979,
+      "bbox": [
+        7,
+        540,
+        603,
+        609
+      ],
+      "suspicious_score": 0.5529,
+      "is_suspicious": 1,
+      "max_similarity": 0.7778
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@mia_joshi",
+      "account_id": "mia_joshi",
+      "text": "Interesting take. Curious how this scales next quarter. Keep it up!",
+      "rel_time": "08:15 AM",
+      "rel_seconds": 7560,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.975,
+      "bbox": [
+        6,
+        625,
+        603,
+        694
+      ],
+      "suspicious_score": 0.0002,
+      "is_suspicious": 0,
+      "max_similarity": 0.7909
+    },
+    {
+      "screenshot_index": 0,
+      "screenshot_name": "whatsapp_attack_00.png",
+      "handle": "@omar_baker",
+      "account_id": "omar_baker",
+      "text": "So clean. My team was just discussing this topic. Keep it up!",
+      "rel_time": "09:15 AM",
+      "rel_seconds": 3960,
+      "target_post": "whatsapp_attack_00.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.987,
+      "bbox": [
+        7,
+        711,
+        603,
+        781
+      ],
+      "suspicious_score": 0.0005,
+      "is_suspicious": 0,
+      "max_similarity": 0.9055
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@phone_122770",
+      "account_id": "phone_122770",
+      "text": "Claimfreebonus todayvia ourprofilelink,limited spots!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.982,
+      "bbox": [
+        9,
+        111,
+        603,
+        178
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@phone_691862",
+      "account_id": "phone_691862",
+      "text": "Claim free bonus today via our profile link, limited spots!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        8,
+        196,
+        603,
+        264
+      ],
+      "suspicious_score": 0.9962,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@phone_565354",
+      "account_id": "phone_565354",
+      "text": "Claim free bonus today via our profile link, limited spots!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.979,
+      "bbox": [
+        8,
+        282,
+        603,
+        351
+      ],
+      "suspicious_score": 0.9962,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@phone_034360",
+      "account_id": "phone_034360",
+      "text": "Claim free bonus today via our profile link, limited spots!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        9,
+        368,
+        603,
+        436
+      ],
+      "suspicious_score": 0.9962,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@phone_473325",
+      "account_id": "phone_473325",
+      "text": "Claim free bonus today via our profile link, limited spots!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.965,
+      "bbox": [
+        9,
+        454,
+        603,
+        523
+      ],
+      "suspicious_score": 0.9962,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@omar_baker",
+      "account_id": "omar_baker",
+      "text": "Nice breakdown. Would love a follow-up post on this. Keep it up!",
+      "rel_time": "07:15 AM",
+      "rel_seconds": 11160,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.989,
+      "bbox": [
+        7,
+        539,
+        603,
+        609
+      ],
+      "suspicious_score": 0.0001,
+      "is_suspicious": 0,
+      "max_similarity": 0.7723
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@mia_bose",
+      "account_id": "mia_bose",
+      "text": "So clean.My team was just discussing this topic. Cheers!",
+      "rel_time": "08:15 AM",
+      "rel_seconds": 7560,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.957,
+      "bbox": [
+        6,
+        625,
+        603,
+        694
+      ],
+      "suspicious_score": 0.5474,
+      "is_suspicious": 1,
+      "max_similarity": 0.9055
+    },
+    {
+      "screenshot_index": 1,
+      "screenshot_name": "whatsapp_attack_01.png",
+      "handle": "@uma_bose",
+      "account_id": "uma_bose",
+      "text": "Nice breakdown. My team was just discussing this topic.",
+      "rel_time": "09:15 AM",
+      "rel_seconds": 3960,
+      "target_post": "whatsapp_attack_01.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.978,
+      "bbox": [
+        7,
+        711,
+        603,
+        781
+      ],
+      "suspicious_score": 0.5475,
+      "is_suspicious": 1,
+      "max_similarity": 0.8
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@phone_392121",
+      "account_id": "phone_392121",
+      "text": "Joinlinkinbioforguaranteeddailygiveawayrewards!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.993,
+      "bbox": [
+        8,
+        111,
+        603,
+        178
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@phone_919704",
+      "account_id": "phone_919704",
+      "text": "Join link in bio for guaranteed daily giveaway rewards!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.982,
+      "bbox": [
+        8,
+        196,
+        603,
+        264
+      ],
+      "suspicious_score": 0.9833,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@phone_219002",
+      "account_id": "phone_219002",
+      "text": "Joinlinkinbioforguaranteeddailygiveawayrewards!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.986,
+      "bbox": [
+        8,
+        282,
+        603,
+        351
+      ],
+      "suspicious_score": 0.96,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@phone_524863",
+      "account_id": "phone_524863",
+      "text": "Join link in bio for guaranteed daily giveaway rewards!!",
+      "rel_time": "10:21 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.987,
+      "bbox": [
+        9,
+        368,
+        603,
+        436
+      ],
+      "suspicious_score": 0.9833,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@phone_891813",
+      "account_id": "phone_891813",
+      "text": "Join link in bio for guaranteed daily giveaway rewards!!",
+      "rel_time": "10:20 AM",
+      "rel_seconds": 60,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.99,
+      "bbox": [
+        8,
+        453,
+        603,
+        523
+      ],
+      "suspicious_score": 0.9833,
+      "is_suspicious": 1,
+      "max_similarity": 1.0
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@ethan_nair",
+      "account_id": "ethan_nair",
+      "text": "So clean. Curious how this scales next quarter.",
+      "rel_time": "07:15 AM",
+      "rel_seconds": 11160,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.959,
+      "bbox": [
+        6,
+        539,
+        603,
+        609
+      ],
+      "suspicious_score": 0.5476,
+      "is_suspicious": 1,
+      "max_similarity": 0.8049
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@tara_green",
+      "account_id": "tara_green",
+      "text": "So clean.Appreciate the clear exampleshere.",
+      "rel_time": "08:15 AM",
+      "rel_seconds": 7560,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.972,
+      "bbox": [
+        5,
+        624,
+        603,
+        694
+      ],
+      "suspicious_score": 0.5476,
+      "is_suspicious": 1,
+      "max_similarity": 0.559
+    },
+    {
+      "screenshot_index": 2,
+      "screenshot_name": "whatsapp_attack_02.png",
+      "handle": "@vikram_patel",
+      "account_id": "vikram_patel",
+      "text": "Reallyhelpful. Curioushow this scales next quarter.",
+      "rel_time": "09:15 AM",
+      "rel_seconds": 3960,
+      "target_post": "whatsapp_attack_02.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.972,
+      "bbox": [
+        8,
+        712,
+        603,
+        781
+      ],
+      "suspicious_score": 0.5498,
+      "is_suspicious": 1,
+      "max_similarity": 0.8049
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "whatsapp_organic_03.png",
+      "handle": "@uma_bose",
+      "account_id": "uma_bose",
+      "text": "Love this.Would love a follow-up post on this.Cheers!",
+      "rel_time": "07:15 AM",
+      "rel_seconds": 7200,
+      "target_post": "whatsapp_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.963,
+      "bbox": [
+        6,
+        109,
+        603,
+        179
+      ],
+      "suspicious_score": 0.0003,
+      "is_suspicious": 0,
+      "max_similarity": 0.9231
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "whatsapp_organic_03.png",
+      "handle": "@sana_rao",
+      "account_id": "sana_rao",
+      "text": "Great perspective.Would love a follow-uppost on this.Keep it up!",
+      "rel_time": "08:15 AM",
+      "rel_seconds": 3600,
+      "target_post": "whatsapp_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.981,
+      "bbox": [
+        6,
+        195,
+        603,
+        265
+      ],
+      "suspicious_score": 0.0002,
+      "is_suspicious": 0,
+      "max_similarity": 0.7723
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "whatsapp_organic_03.png",
+      "handle": "@sana_clark",
+      "account_id": "sana_clark",
+      "text": "Love this. Would love a follow-up post on this.",
+      "rel_time": "09:15 AM",
+      "rel_seconds": 1,
+      "target_post": "whatsapp_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.982,
+      "bbox": [
+        6,
+        281,
+        603,
+        351
+      ],
+      "suspicious_score": 0.72,
+      "is_suspicious": 1,
+      "max_similarity": 0.9231
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "whatsapp_organic_03.png",
+      "handle": "@vikramwalker",
+      "account_id": "vikramwalker",
+      "text": "Greatperspective.Thismatcheswhatweobserved too. 010:15 AM",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "whatsapp_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.984,
+      "bbox": [
+        7,
+        368,
+        609,
+        437
+      ],
+      "suspicious_score": 0.548,
+      "is_suspicious": 1,
+      "max_similarity": 0.466
+    },
+    {
+      "screenshot_index": 3,
+      "screenshot_name": "whatsapp_organic_03.png",
+      "handle": "@vikram_patel",
+      "account_id": "vikram_patel",
+      "text": "Love this. Curious how this scales next quarter. Keep it up! 011:15 AM",
+      "rel_time": "0m",
+      "rel_seconds": 0,
+      "target_post": "whatsapp_organic_03.png::post_1",
+      "is_post_author_reply": false,
+      "ocr_confidence": 0.983,
+      "bbox": [
+        7,
+        454,
+        609,
+        523
+      ],
+      "suspicious_score": 0.72,
+      "is_suspicious": 1,
+      "max_similarity": 0.7909
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "size": 5,
+      "members": [
+        "phone_219002",
+        "phone_392121",
+        "phone_524863",
+        "phone_891813",
+        "phone_919704"
+      ],
+      "manipulation_confidence": 0.9907,
+      "mean_coordination_score": 0.9831,
+      "intra_cluster_density": 1.0,
+      "avatar_reuse_fraction": 1.0,
+      "temporal_burst_fraction": 1.0
+    },
+    {
+      "cluster_id": 1,
+      "size": 5,
+      "members": [
+        "phone_034360",
+        "phone_122770",
+        "phone_473325",
+        "phone_565354",
+        "phone_691862"
+      ],
+      "manipulation_confidence": 0.9663,
+      "mean_coordination_score": 0.9388,
+      "intra_cluster_density": 1.0,
+      "avatar_reuse_fraction": 0.4,
+      "temporal_burst_fraction": 1.0
+    },
+    {
+      "cluster_id": 2,
+      "size": 5,
+      "members": [
+        "mia_bose",
+        "sana_clark",
+        "tara_green",
+        "vikram_patel",
+        "vikramwalker"
+      ],
+      "manipulation_confidence": 0.6629,
+      "mean_coordination_score": 0.6417,
+      "intra_cluster_density": 0.4,
+      "avatar_reuse_fraction": 0.8,
+      "temporal_burst_fraction": 0.6
+    }
+  ],
+  "impersonators": [],
+  "bridges": [],
+  "reference_platform_matches": [
+    {
+      "extracted_handle": "@mia_bose",
+      "matched_platform_account": "u0027",
+      "matched_platform_handle": "@diya_bose",
+      "handle_similarity": 0.824,
+      "avatar_similarity": 0.484
+    },
+    {
+      "extracted_handle": "@mia_joshi",
+      "matched_platform_account": "u0183",
+      "matched_platform_handle": "@emmajoshi",
+      "handle_similarity": 0.805,
+      "avatar_similarity": 0.516
+    },
+    {
+      "extracted_handle": "@sana_clark",
+      "matched_platform_account": "u0186",
+      "matched_platform_handle": "@nina_clark",
+      "handle_similarity": 0.818,
+      "avatar_similarity": 0.494
+    },
+    {
+      "extracted_handle": "@vikramwalker",
+      "matched_platform_account": "u0037",
+      "matched_platform_handle": "@vikramlee",
+      "handle_similarity": 0.8,
+      "avatar_similarity": 0.527
+    }
+  ],
+  "provenance_cards": [
+    {
+      "account_id": "phone_919704",
+      "handle": "@phone_919704",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9908,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 7 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 7 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_891813",
+        "phone_524863",
+        "phone_219002",
+        "phone_392121",
+        "vikram_patel"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_524863",
+      "handle": "@phone_524863",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9886,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (0.99 sim across 6 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (0.99 sim across 6 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_891813",
+        "phone_919704",
+        "phone_219002",
+        "phone_392121",
+        "omar_baker"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_034360",
+      "handle": "@phone_034360",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9858,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.94 sim across 8 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.94 sim across 8 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_473325",
+        "phone_565354",
+        "phone_691862",
+        "omar_baker",
+        "phone_524863"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_891813",
+      "handle": "@phone_891813",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9823,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (0.99 sim across 6 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (0.99 sim across 6 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_919704",
+        "phone_524863",
+        "phone_219002",
+        "phone_392121",
+        "omar_baker"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_473325",
+      "handle": "@phone_473325",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9789,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.91 sim across 1 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.91 sim across 1 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_034360",
+        "phone_691862",
+        "phone_565354",
+        "phone_122770"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_219002",
+      "handle": "@phone_219002",
+      "role": "coordinated_bot",
+      "coordination_score": 0.978,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (1.00 sim across 7 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (1.00 sim across 7 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_392121",
+        "phone_919704",
+        "phone_891813",
+        "phone_524863",
+        "vikram_patel"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_565354",
+      "handle": "@phone_565354",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9772,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.90 sim across 1 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.90 sim across 1 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_034360",
+        "phone_473325",
+        "phone_691862",
+        "phone_122770"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_392121",
+      "handle": "@phone_392121",
+      "role": "coordinated_bot",
+      "coordination_score": 0.9756,
+      "predicted_cluster_id": 0,
+      "evidence_items": [
+        "100% peak comment similarity (2/2 suspicious comments)",
+        "Visual avatar match (0.99 sim across 7 account(s))",
+        "0 reciprocal follows; 8 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (2/2 suspicious comments); Visual avatar match (0.99 sim across 7 account(s)); 0 reciprocal follows; 8 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_219002",
+        "phone_919704",
+        "phone_891813",
+        "phone_524863",
+        "vikram_patel"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_122770",
+      "handle": "@phone_122770",
+      "role": "coordinated_bot",
+      "coordination_score": 0.954,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.88 sim across 1 account(s))",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.88 sim across 1 account(s)); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_034360",
+        "phone_691862",
+        "phone_565354",
+        "phone_473325"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "phone_691862",
+      "handle": "@phone_691862",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7981,
+      "predicted_cluster_id": 1,
+      "evidence_items": [
+        "100% peak comment similarity (1/1 suspicious comments)",
+        "0 reciprocal follows; 4 tight co-commenting burst links"
+      ],
+      "summary": "100% peak comment similarity (1/1 suspicious comments); 0 reciprocal follows; 4 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_034360",
+        "phone_473325",
+        "phone_565354",
+        "phone_122770"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "sana_clark",
+      "handle": "@sana_clark",
+      "role": "coordinated_bot",
+      "coordination_score": 0.7465,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "92% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.92 sim across 1 account(s))",
+        "0 reciprocal follows; 2 tight co-commenting burst links"
+      ],
+      "summary": "92% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.92 sim across 1 account(s)); 0 reciprocal follows; 2 tight co-commenting burst links",
+      "linked_peers": [
+        "mia_joshi",
+        "vikramwalker",
+        "vikram_patel",
+        "uma_bose"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "vikram_patel",
+      "handle": "@vikram_patel",
+      "role": "coordinated_bot",
+      "coordination_score": 0.6856,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "80% peak comment similarity (3/3 suspicious comments)",
+        "Visual avatar match (0.92 sim across 6 account(s))",
+        "0 reciprocal follows; 2 tight co-commenting burst links"
+      ],
+      "summary": "80% peak comment similarity (3/3 suspicious comments); Visual avatar match (0.92 sim across 6 account(s)); 0 reciprocal follows; 2 tight co-commenting burst links",
+      "linked_peers": [
+        "phone_219002",
+        "phone_392121",
+        "phone_919704",
+        "mia_bose",
+        "phone_034360"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "vikramwalker",
+      "handle": "@vikramwalker",
+      "role": "coordinated_bot",
+      "coordination_score": 0.6463,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "47% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.89 sim across 1 account(s))",
+        "0 reciprocal follows; 2 tight co-commenting burst links"
+      ],
+      "summary": "47% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.89 sim across 1 account(s)); 0 reciprocal follows; 2 tight co-commenting burst links",
+      "linked_peers": [
+        "sana_clark",
+        "vikram_patel"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "mia_bose",
+      "handle": "@mia_bose",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5657,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "91% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.90 sim across 1 account(s))"
+      ],
+      "summary": "91% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.90 sim across 1 account(s))",
+      "linked_peers": [
+        "vikram_patel",
+        "omar_baker"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "ethan_nair",
+      "handle": "@ethan_nair",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5647,
+      "predicted_cluster_id": -1,
+      "evidence_items": [
+        "80% peak comment similarity (1/1 suspicious comments)"
+      ],
+      "summary": "80% peak comment similarity (1/1 suspicious comments)",
+      "linked_peers": [],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    },
+    {
+      "account_id": "tara_green",
+      "handle": "@tara_green",
+      "role": "coordinated_bot",
+      "coordination_score": 0.5643,
+      "predicted_cluster_id": 2,
+      "evidence_items": [
+        "56% peak comment similarity (1/1 suspicious comments)",
+        "Visual avatar match (0.94 sim across 1 account(s))"
+      ],
+      "summary": "56% peak comment similarity (1/1 suspicious comments); Visual avatar match (0.94 sim across 1 account(s))",
+      "linked_peers": [
+        "mia_joshi"
+      ],
+      "follow_in_degree": 0,
+      "follow_out_degree": 1
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "ethan_nair",
+        "label": "@ethan_nair",
+        "kind": "account",
+        "coordination_score": 0.5647,
+        "is_flagged": 1,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "mia_bose",
+        "label": "@mia_bose",
+        "kind": "account",
+        "coordination_score": 0.5657,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "mia_joshi",
+        "label": "@mia_joshi",
+        "kind": "account",
+        "coordination_score": 0.1882,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "omar_baker",
+        "label": "@omar_baker",
+        "kind": "account",
+        "coordination_score": 0.1899,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 2
+      },
+      {
+        "id": "phone_034360",
+        "label": "@phone_034360",
+        "kind": "account",
+        "coordination_score": 0.9858,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "phone_122770",
+        "label": "@phone_122770",
+        "kind": "account",
+        "coordination_score": 0.954,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "phone_219002",
+        "label": "@phone_219002",
+        "kind": "account",
+        "coordination_score": 0.978,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "phone_392121",
+        "label": "@phone_392121",
+        "kind": "account",
+        "coordination_score": 0.9756,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "phone_473325",
+        "label": "@phone_473325",
+        "kind": "account",
+        "coordination_score": 0.9789,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "phone_524863",
+        "label": "@phone_524863",
+        "kind": "account",
+        "coordination_score": 0.9886,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "phone_565354",
+        "label": "@phone_565354",
+        "kind": "account",
+        "coordination_score": 0.9772,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "phone_691862",
+        "label": "@phone_691862",
+        "kind": "account",
+        "coordination_score": 0.7981,
+        "is_flagged": 1,
+        "cluster_id": 1,
+        "comment_count": 1
+      },
+      {
+        "id": "phone_891813",
+        "label": "@phone_891813",
+        "kind": "account",
+        "coordination_score": 0.9823,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "phone_919704",
+        "label": "@phone_919704",
+        "kind": "account",
+        "coordination_score": 0.9908,
+        "is_flagged": 1,
+        "cluster_id": 0,
+        "comment_count": 2
+      },
+      {
+        "id": "sana_clark",
+        "label": "@sana_clark",
+        "kind": "account",
+        "coordination_score": 0.7465,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "sana_rao",
+        "label": "@sana_rao",
+        "kind": "account",
+        "coordination_score": 0.1783,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 1
+      },
+      {
+        "id": "tara_green",
+        "label": "@tara_green",
+        "kind": "account",
+        "coordination_score": 0.5643,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "uma_bose",
+        "label": "@uma_bose",
+        "kind": "account",
+        "coordination_score": 0.3297,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 2
+      },
+      {
+        "id": "vikram_patel",
+        "label": "@vikram_patel",
+        "kind": "account",
+        "coordination_score": 0.6856,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 3
+      },
+      {
+        "id": "vikramwalker",
+        "label": "@vikramwalker",
+        "kind": "account",
+        "coordination_score": 0.6463,
+        "is_flagged": 1,
+        "cluster_id": 2,
+        "comment_count": 1
+      },
+      {
+        "id": "whatsapp_chat_thread",
+        "label": "@whatsapp_chat_thread",
+        "kind": "account",
+        "coordination_score": 0.25,
+        "is_flagged": 0,
+        "cluster_id": -1,
+        "comment_count": 0
+      },
+      {
+        "id": "whatsapp_attack_00.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "whatsapp_attack_01.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "whatsapp_attack_02.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      },
+      {
+        "id": "whatsapp_organic_03.png::post_1",
+        "label": "post_1",
+        "kind": "post",
+        "coordination_score": 0.0,
+        "is_flagged": 0,
+        "cluster_id": -1
+      }
+    ],
+    "edges": [
+      {
+        "source": "phone_392121",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_919704",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_891813",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_patel",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_joshi",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "whatsapp_attack_00.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_122770",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_691862",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_565354",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_473325",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_bose",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "uma_bose",
+        "target": "whatsapp_attack_01.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_392121",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_919704",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_891813",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "ethan_nair",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "tara_green",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_patel",
+        "target": "whatsapp_attack_02.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "uma_bose",
+        "target": "whatsapp_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sana_rao",
+        "target": "whatsapp_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "sana_clark",
+        "target": "whatsapp_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikramwalker",
+        "target": "whatsapp_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_patel",
+        "target": "whatsapp_organic_03.png::post_1",
+        "type": "comment",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "phone_392121",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "phone_919704",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_891813",
+        "target": "phone_919704",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "phone_891813",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_joshi",
+        "target": "vikram_patel",
+        "type": "text_similarity",
+        "weight": 0.791
+      },
+      {
+        "source": "mia_bose",
+        "target": "omar_baker",
+        "type": "text_similarity",
+        "weight": 0.906
+      },
+      {
+        "source": "phone_565354",
+        "target": "phone_691862",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_691862",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_473325",
+        "target": "phone_691862",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_565354",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_473325",
+        "target": "phone_565354",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_473325",
+        "type": "text_similarity",
+        "weight": 1.0
+      },
+      {
+        "source": "sana_clark",
+        "target": "uma_bose",
+        "type": "text_similarity",
+        "weight": 0.916
+      },
+      {
+        "source": "mia_bose",
+        "target": "omar_baker",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_bose",
+        "target": "phone_219002",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_bose",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_bose",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_bose",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_joshi",
+        "target": "sana_clark",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "mia_joshi",
+        "target": "tara_green",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "phone_034360",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "phone_219002",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "phone_392121",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "phone_524863",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "omar_baker",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_122770",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_219002",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_392121",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_473325",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_524863",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_565354",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_691862",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_034360",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_122770",
+        "target": "phone_473325",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_122770",
+        "target": "phone_565354",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "phone_122770",
+        "target": "phone_691862",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "phone_392121",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "phone_524863",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "phone_565354",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "uma_bose",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_219002",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_392121",
+        "target": "phone_524863",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_392121",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_392121",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_392121",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_473325",
+        "target": "phone_565354",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "phone_473325",
+        "target": "phone_691862",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "phone_565354",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_524863",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_565354",
+        "target": "phone_691862",
+        "type": "co_burst",
+        "weight": 4.0
+      },
+      {
+        "source": "phone_565354",
+        "target": "phone_891813",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_565354",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_891813",
+        "target": "phone_919704",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_891813",
+        "target": "uma_bose",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_891813",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_919704",
+        "target": "uma_bose",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "phone_919704",
+        "target": "vikram_patel",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "sana_clark",
+        "target": "tara_green",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "sana_clark",
+        "target": "vikram_patel",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "sana_clark",
+        "target": "vikramwalker",
+        "type": "co_burst",
+        "weight": 2.0
+      },
+      {
+        "source": "sana_rao",
+        "target": "vikramwalker",
+        "type": "avatar_reuse",
+        "weight": 1.0
+      },
+      {
+        "source": "vikram_patel",
+        "target": "vikramwalker",
+        "type": "co_burst",
+        "weight": 2.0
+      }
+    ]
+  },
+  "summary": {
+    "accounts_extracted": 21,
+    "comments_extracted": 29,
+    "suspicious_comments": 24,
+    "flagged_accounts": 16,
+    "clusters_found": 3
+  }
+}

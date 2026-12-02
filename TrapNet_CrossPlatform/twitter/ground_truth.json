@@ -1,0 +1,37 @@
+{
+  "platform": "twitter",
+  "total_accounts": 28,
+  "bot_accounts": [
+    "tw_b000",
+    "tw_b001",
+    "tw_b002",
+    "tw_b003",
+    "tw_b004",
+    "tw_b005",
+    "tw_b006",
+    "tw_b007",
+    "tw_b008",
+    "tw_b009"
+  ],
+  "coordinated_account_count": 10,
+  "true_suspicious_comments": 15,
+  "total_comments": 29,
+  "screenshots": {
+    "twitter_attack_00.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "twitter_attack_01.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "twitter_attack_02.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "twitter_organic_03.png": {
+      "true_total": 5,
+      "true_suspicious": 0
+    }
+  }
+}

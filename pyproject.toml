@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trapnet"
+version = "1.0.0"
+description = "Multimodal, Ground-Truth-Verifiable Coordinated Inauthentic Behavior Benchmark & Detector"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0.0",
+  "pandas>=2.2.0",
+  "scikit-learn>=1.5.0",
+  "scipy>=1.13.0",
+  "networkx>=3.3",
+  "python-louvain>=0.16",
+  "pillow>=10.3.0",
+  "opencv-python-headless>=4.9.0",
+  "matplotlib>=3.9.0",
+  "rapidocr-onnxruntime>=1.4.0",
+  "rapidfuzz>=3.9.0",
+  "torch>=2.3.0",
+  "sentence-transformers>=3.0.0",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "python-multipart>=0.0.9",
+  "pydantic>=2.7.0",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "httpx>=0.27.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

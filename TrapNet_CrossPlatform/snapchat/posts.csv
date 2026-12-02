@@ -1,0 +1,5 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+sn_p00,snapchat,snapchat_attack_00.png,Community launch update #1 on Snapchat,5,8
+sn_p01,snapchat,snapchat_attack_01.png,Community launch update #2 on Snapchat,5,8
+sn_p02,snapchat,snapchat_attack_02.png,Community launch update #3 on Snapchat,5,8
+sn_p03,snapchat,snapchat_organic_03.png,Community launch update #4 on Snapchat,0,5

@@ -1,0 +1,5 @@
+post_id,platform,screenshot_file,title,true_suspicious_comments,total_comments
+fa_p00,facebook,facebook_attack_00.png,Community launch update #1 on Facebook,5,8
+fa_p01,facebook,facebook_attack_01.png,Community launch update #2 on Facebook,5,8
+fa_p02,facebook,facebook_attack_02.png,Community launch update #3 on Facebook,5,8
+fa_p03,facebook,facebook_organic_03.png,Community launch update #4 on Facebook,0,5

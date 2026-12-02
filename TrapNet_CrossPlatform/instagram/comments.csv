@@ -1,0 +1,30 @@
+comment_id,post_id,account_id,handle,text,rel_time,is_suspicious,cluster_id
+in_p00_c00,in_p00,in_b000,sam_promo_363,You are amazing! Visit my page for free giveaways!!,1m,1,0
+in_p00_c01,in_p00,in_b001,omar_promo_577,You are amazing! Visit my page for free giveaways!!,2m,1,0
+in_p00_c02,in_p00,in_b002,mia_promo_675,You are amazing! Visit my page for free giveaways!!,1m,1,0
+in_p00_c03,in_p00,in_b003,tara_promo_440,You are amazing! Visit my page for free giveaways!!,2m,1,0
+in_p00_c04,in_p00,in_b004,uma_promo_915,You are amazing! Visit my page for free giveaways!!,1m,1,0
+in_p00_c05,in_p00,in_u002,leo.singh74,Well explained. I tested this last week and it worked smoothly. Keep it up!,2h,0,-1
+in_p00_c06,in_p00,in_u009,aarav.walker33,Interesting take. I tested this last week and it worked smoothly.,4h,0,-1
+in_p00_c07,in_p00,in_u010,rohan.patel27,Interesting take. I tested this last week and it worked smoothly. Cheers!,6h,0,-1
+in_p01_c00,in_p01,in_b005,maya_promo_683,"So perfect! Check our page for daily deals, follow back!!",1m,1,1
+in_p01_c01,in_p01,in_b006,ethan_promo_742,"So perfect! Check our page for daily deals, follow back!!",2m,1,1
+in_p01_c02,in_p01,in_b007,meera_promo_294,"So perfect! Check our page for daily deals, follow back!!",1m,1,1
+in_p01_c03,in_p01,in_b008,sam_promo_583,"So perfect! Check our page for daily deals, follow back!!",2m,1,1
+in_p01_c04,in_p01,in_b009,omar_promo_943,"So perfect! Check our page for daily deals, follow back!!",1m,1,1
+in_p01_c05,in_p01,in_u002,leo.singh74,Interesting take. Curious how this scales next quarter.,2h,0,-1
+in_p01_c06,in_p01,in_u016,aarav.das61,So clean. I tested this last week and it worked smoothly.,4h,0,-1
+in_p01_c07,in_p01,in_u007,priya.iyer54,Really helpful. This matches what we observed too. Keep it up!,6h,0,-1
+in_p02_c00,in_p02,in_b000,sam_promo_363,You are amazing! Visit my page for free giveaways!!,1m,1,0
+in_p02_c01,in_p02,in_b001,omar_promo_577,You are amazing! Visit my page for free giveaways!!,2m,1,0
+in_p02_c02,in_p02,in_b002,mia_promo_675,You are amazing! Visit my page for free giveaways!!,1m,1,0
+in_p02_c03,in_p02,in_b003,tara_promo_440,You are amazing! Visit my page for free giveaways!!,2m,1,0
+in_p02_c04,in_p02,in_b004,uma_promo_915,You are amazing! Visit my page for free giveaways!!,1m,1,0
+in_p02_c05,in_p02,in_u004,priya.clark83,Great perspective. Appreciate the clear examples here. Cheers!,2h,0,-1
+in_p02_c06,in_p02,in_u009,aarav.walker33,Nice breakdown. Would love a follow-up post on this.,4h,0,-1
+in_p02_c07,in_p02,in_u012,uma.cook27,Nice breakdown. Would love a follow-up post on this. Keep it up!,6h,0,-1
+in_p03_c00,in_p03,in_u011,kiran.singh50,So clean. I tested this last week and it worked smoothly.,2h,0,-1
+in_p03_c01,in_p03,in_u005,kabir.joshi24,Great perspective. Curious how this scales next quarter. Cheers!,4h,0,-1
+in_p03_c02,in_p03,in_u003,ethan.rao8,Love this. Would love a follow-up post on this.,6h,0,-1
+in_p03_c03,in_p03,in_u008,aarav.baker10,Really helpful. Would love a follow-up post on this.,8h,0,-1
+in_p03_c04,in_p03,in_u007,priya.iyer54,Interesting take. This matches what we observed too. Cheers!,10h,0,-1

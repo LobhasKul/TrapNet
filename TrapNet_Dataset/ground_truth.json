@@ -1,0 +1,253 @@
+{
+ "bot_clusters": {
+  "0": {
+   "difficulty_level": 1,
+   "members": [
+    "b0241",
+    "b0242",
+    "b0243",
+    "b0244",
+    "b0245",
+    "b0246",
+    "b0247",
+    "b0248",
+    "b0249",
+    "b0250",
+    "b0251",
+    "b0252",
+    "b0253",
+    "b0254"
+   ],
+   "size": 14,
+   "targeted_posts": [
+    "p000",
+    "p004",
+    "p023",
+    "p031",
+    "p033",
+    "p034"
+   ]
+  },
+  "1": {
+   "difficulty_level": 2,
+   "members": [
+    "b0255",
+    "b0256",
+    "b0257",
+    "b0258",
+    "b0259",
+    "b0260",
+    "b0261",
+    "b0262",
+    "b0263",
+    "b0264",
+    "b0265",
+    "b0266",
+    "b0267",
+    "b0268",
+    "b0269",
+    "b0270",
+    "b0271",
+    "b0272"
+   ],
+   "size": 18,
+   "targeted_posts": [
+    "p007",
+    "p017",
+    "p029",
+    "p031",
+    "p032",
+    "p035"
+   ]
+  },
+  "2": {
+   "difficulty_level": 3,
+   "members": [
+    "b0273",
+    "b0274",
+    "b0275",
+    "b0276",
+    "b0277",
+    "b0278",
+    "b0279",
+    "b0280",
+    "b0281",
+    "b0282",
+    "b0283",
+    "b0284"
+   ],
+   "size": 12,
+   "targeted_posts": [
+    "p006",
+    "p011",
+    "p012",
+    "p016",
+    "p019",
+    "p028"
+   ]
+  },
+  "3": {
+   "difficulty_level": 4,
+   "members": [
+    "b0285",
+    "b0286",
+    "b0287",
+    "b0288",
+    "b0289",
+    "b0290",
+    "b0291",
+    "b0292",
+    "b0293",
+    "b0294",
+    "b0295",
+    "b0296",
+    "b0297",
+    "b0298",
+    "b0299",
+    "b0300"
+   ],
+   "size": 16,
+   "targeted_posts": [
+    "p006",
+    "p010",
+    "p011",
+    "p026",
+    "p028",
+    "p029"
+   ]
+  }
+ },
+ "coordinated_account_count": 60,
+ "impersonators": [
+  {
+   "impersonator": "i0301",
+   "target": "u0166",
+   "impersonator_handle": "ravi_youngg",
+   "target_handle": "ravi_young"
+  },
+  {
+   "impersonator": "i0302",
+   "target": "u0108",
+   "impersonator_handle": "uma_verma_",
+   "target_handle": "uma_verma"
+  },
+  {
+   "impersonator": "i0303",
+   "target": "u0217",
+   "impersonator_handle": "islahill_",
+   "target_handle": "islahill"
+  },
+  {
+   "impersonator": "i0304",
+   "target": "u0059",
+   "impersonator_handle": "s4na_gupta",
+   "target_handle": "sana_gupta"
+  },
+  {
+   "impersonator": "i0305",
+   "target": "u0171",
+   "impersonator_handle": "real_aarav.green",
+   "target_handle": "aarav.green"
+  },
+  {
+   "impersonator": "i0306",
+   "target": "u0185",
+   "impersonator_handle": "hug017",
+   "target_handle": "hugo17"
+  }
+ ],
+ "bridge_accounts": [
+  {
+   "account": "b0241",
+   "type": "bot_handler",
+   "connects": [
+    "cluster_0",
+    "cluster_1"
+   ]
+  },
+  {
+   "account": "u0173",
+   "type": "benign_community_bridge",
+   "connects": [
+    "community_0",
+    "community_2"
+   ]
+  }
+ ],
+ "avatar_reuse_groups": {
+  "58": [
+   "u0059",
+   "i0304"
+  ],
+  "107": [
+   "u0108",
+   "i0302"
+  ],
+  "165": [
+   "u0166",
+   "i0301"
+  ],
+  "170": [
+   "u0171",
+   "i0305"
+  ],
+  "184": [
+   "u0185",
+   "i0306"
+  ],
+  "216": [
+   "u0217",
+   "i0303"
+  ],
+  "240": [
+   "b0241",
+   "b0245",
+   "b0247",
+   "b0253",
+   "b0254"
+  ],
+  "241": [
+   "b0242",
+   "b0243",
+   "b0244",
+   "b0246",
+   "b0248",
+   "b0249",
+   "b0250",
+   "b0251",
+   "b0252"
+  ],
+  "242": [
+   "b0258",
+   "b0261",
+   "b0262",
+   "b0266",
+   "b0267",
+   "b0268",
+   "b0269"
+  ],
+  "243": [
+   "b0260",
+   "b0263",
+   "b0271",
+   "b0272"
+  ],
+  "244": [
+   "b0255",
+   "b0256",
+   "b0257",
+   "b0259",
+   "b0264",
+   "b0265",
+   "b0270"
+  ]
+ },
+ "suspicious_comment_count": 298,
+ "total_comments": 746,
+ "difficulty_levels": {
+  "1": "identical copy-paste",
+  "2": "paraphrased templates, tight timing",
+  "3": "human-like prefix, staggered timing, realistic accounts",
+  "4": "on-topic comments with subtle promotion, spread over 12h"
+ }
+}

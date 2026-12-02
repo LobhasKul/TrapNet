@@ -1,0 +1,37 @@
+{
+  "platform": "facebook",
+  "total_accounts": 28,
+  "bot_accounts": [
+    "fa_b000",
+    "fa_b001",
+    "fa_b002",
+    "fa_b003",
+    "fa_b004",
+    "fa_b005",
+    "fa_b006",
+    "fa_b007",
+    "fa_b008",
+    "fa_b009"
+  ],
+  "coordinated_account_count": 10,
+  "true_suspicious_comments": 15,
+  "total_comments": 29,
+  "screenshots": {
+    "facebook_attack_00.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "facebook_attack_01.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "facebook_attack_02.png": {
+      "true_total": 8,
+      "true_suspicious": 5
+    },
+    "facebook_organic_03.png": {
+      "true_total": 5,
+      "true_suspicious": 0
+    }
+  }
+}

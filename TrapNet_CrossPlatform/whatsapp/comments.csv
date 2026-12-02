@@ -1,0 +1,30 @@
+comment_id,post_id,account_id,handle,text,rel_time,is_suspicious,cluster_id
+wh_p00_c00,wh_p00,wh_b000,zoe_promo_355,Join link in bio for guaranteed daily giveaway rewards!!,1m,1,0
+wh_p00_c01,wh_p00,wh_b001,ruby_promo_449,Join link in bio for guaranteed daily giveaway rewards!!,2m,1,0
+wh_p00_c02,wh_p00,wh_b002,ravi_promo_838,Join link in bio for guaranteed daily giveaway rewards!!,1m,1,0
+wh_p00_c03,wh_p00,wh_b003,ananya_promo_432,Join link in bio for guaranteed daily giveaway rewards!!,2m,1,0
+wh_p00_c04,wh_p00,wh_b004,uma_promo_249,Join link in bio for guaranteed daily giveaway rewards!!,1m,1,0
+wh_p00_c05,wh_p00,wh_u012,vikram.patel91,Really helpful. My team was just discussing this topic.,2h,0,-1
+wh_p00_c06,wh_p00,wh_u004,mia.joshi65,Interesting take. Curious how this scales next quarter. Keep it up!,4h,0,-1
+wh_p00_c07,wh_p00,wh_u014,omar.baker86,So clean. My team was just discussing this topic. Keep it up!,6h,0,-1
+wh_p01_c00,wh_p01,wh_b005,isla_promo_320,"Claim free bonus today via our profile link, limited spots!!",1m,1,1
+wh_p01_c01,wh_p01,wh_b006,rohan_promo_384,"Claim free bonus today via our profile link, limited spots!!",2m,1,1
+wh_p01_c02,wh_p01,wh_b007,ravi_promo_679,"Claim free bonus today via our profile link, limited spots!!",1m,1,1
+wh_p01_c03,wh_p01,wh_b008,ravi_promo_532,"Claim free bonus today via our profile link, limited spots!!",2m,1,1
+wh_p01_c04,wh_p01,wh_b009,meera_promo_914,"Claim free bonus today via our profile link, limited spots!!",1m,1,1
+wh_p01_c05,wh_p01,wh_u014,omar.baker86,Nice breakdown. Would love a follow-up post on this. Keep it up!,2h,0,-1
+wh_p01_c06,wh_p01,wh_u005,mia.bose44,So clean. My team was just discussing this topic. Cheers!,4h,0,-1
+wh_p01_c07,wh_p01,wh_u006,uma.bose10,Nice breakdown. My team was just discussing this topic.,6h,0,-1
+wh_p02_c00,wh_p02,wh_b000,zoe_promo_355,Join link in bio for guaranteed daily giveaway rewards!!,1m,1,0
+wh_p02_c01,wh_p02,wh_b001,ruby_promo_449,Join link in bio for guaranteed daily giveaway rewards!!,2m,1,0
+wh_p02_c02,wh_p02,wh_b002,ravi_promo_838,Join link in bio for guaranteed daily giveaway rewards!!,1m,1,0
+wh_p02_c03,wh_p02,wh_b003,ananya_promo_432,Join link in bio for guaranteed daily giveaway rewards!!,2m,1,0
+wh_p02_c04,wh_p02,wh_b004,uma_promo_249,Join link in bio for guaranteed daily giveaway rewards!!,1m,1,0
+wh_p02_c05,wh_p02,wh_u011,ethan.nair89,So clean. Curious how this scales next quarter.,2h,0,-1
+wh_p02_c06,wh_p02,wh_u008,tara.green29,So clean. Appreciate the clear examples here.,4h,0,-1
+wh_p02_c07,wh_p02,wh_u012,vikram.patel91,Really helpful. Curious how this scales next quarter.,6h,0,-1
+wh_p03_c00,wh_p03,wh_u006,uma.bose10,Love this. Would love a follow-up post on this. Cheers!,2h,0,-1
+wh_p03_c01,wh_p03,wh_u001,sana.rao6,Great perspective. Would love a follow-up post on this. Keep it up!,4h,0,-1
+wh_p03_c02,wh_p03,wh_u010,sana.clark59,Love this. Would love a follow-up post on this.,6h,0,-1
+wh_p03_c03,wh_p03,wh_u007,vikram.walker43,Great perspective. This matches what we observed too.,8h,0,-1
+wh_p03_c04,wh_p03,wh_u012,vikram.patel91,Love this. Curious how this scales next quarter. Keep it up!,10h,0,-1

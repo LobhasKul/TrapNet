@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f2f7f6;
+  --bg-glow: radial-gradient(circle at 12% 0%, rgba(20, 184, 166, 0.12), transparent 45%),
+             radial-gradient(circle at 88% 8%, rgba(99, 102, 241, 0.09), transparent 40%);
+  --bg-header: rgba(255, 255, 255, 0.86);
+  --bg-card: #ffffff;
+  --bg-subtle: #f7fbfa;
+  --bg-pill: #eef5f3;
+  --border-card: #dce7e4;
+  --border-strong: #c5d6d1;
+  --text-main: #0c2326;
+  --text-muted: #526b6e;
+  --text-faint: #789093;
+  --accent: #0d9488;
+  --accent-soft: rgba(13, 148, 136, 0.12);
+  --shadow-card: 0 6px 24px -6px rgba(12, 35, 38, 0.07), 0 1px 3px rgba(12, 35, 38, 0.04);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  background-image: var(--bg-glow);
+  background-attachment: fixed;
+  color: var(--text-main);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tn-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-card);
+}
+
+.tn-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-card);
+}
+
+.tn-pill {
+  background-color: var(--bg-pill);
+  border: 1px solid var(--border-card);
+}
+
+.tn-text-main { color: var(--text-main); }
+.tn-text-muted { color: var(--text-muted); }
+.tn-text-faint { color: var(--text-faint); }
+
+@layer base {
+  ::-webkit-scrollbar { width: 7px; height: 7px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
+}
