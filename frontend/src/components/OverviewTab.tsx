@@ -3,6 +3,7 @@ import {
   Bar,
   BarChart,
   CartesianGrid,
+  Legend,
   ResponsiveContainer,
   Tooltip,
   XAxis,
@@ -86,12 +87,13 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
     },
   ];
 
+  const levelShort = ['L1 Copy-Paste', 'L2 Paraphrased', 'L3 Staggered', 'L4 Subtle Promo'];
   const ladderData = ['level_1', 'level_2', 'level_3', 'level_4']
     .filter((k) => report.adversarial_difficulty_ladder[k])
     .map((k, idx) => {
       const m = report.adversarial_difficulty_ladder[k];
       return {
-        name: `L${idx + 1}`,
+        name: levelShort[idx] || `L${idx + 1}`,
         label: m.description,
         F1: Number((m.f1_vs_organic * 100).toFixed(1)),
         Recall: Number((m.recall * 100).toFixed(1)),
@@ -167,19 +169,19 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
 
       {/* Ladder + Audit */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-        <div className="rounded-xl p-5 tn-card">
+        <div className="flex flex-col rounded-xl p-5 tn-card">
           <div className="mb-3">
             <h2 className="text-base font-bold tn-text-main">Adversarial Difficulty Ladder</h2>
             <p className="text-xs tn-text-muted">
               Comment F1 &amp; Recall across escalating bot evasion levels (L1 copy-paste &rarr; L4 subtle promo)
             </p>
           </div>
-          <div className="h-64 w-full">
+          <div className="w-full flex-1 min-h-[340px]">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={ladderData} margin={{ top: 10, right: 12, left: -12, bottom: 0 }}>
+              <BarChart data={ladderData} margin={{ top: 10, right: 16, left: -12, bottom: 4 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke={isDark ? '#1f3337' : '#dce7e4'} />
-                <XAxis dataKey="name" stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={12} />
-                <YAxis domain={[0, 105]} stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={12} unit="%" />
+                <XAxis dataKey="name" stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={11} />
+                <YAxis domain={[0, 100]} ticks={[0, 25, 50, 75, 100]} stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={12} unit="%" />
                 <Tooltip
                   contentStyle={{
                     backgroundColor: isDark ? '#0f191b' : '#ffffff',
@@ -189,6 +191,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
                     fontSize: 12,
                   }}
                 />
+                <Legend wrapperStyle={{ fontSize: 12, paddingTop: 6 }} />
                 <Bar dataKey="F1" fill="#0d9488" radius={[6, 6, 0, 0]} />
                 <Bar dataKey="Recall" fill="#6366f1" radius={[6, 6, 0, 0]} />
               </BarChart>
@@ -258,7 +261,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
       {/* Track 2 Modality Ablation & Visual Degradation Stress Test */}
       {t2 && (
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-          <div className="rounded-xl p-5 tn-card">
+          <div className="flex flex-col rounded-xl p-5 tn-card">
             <div className="mb-3">
               <h2 className="text-base font-bold tn-text-main">
                 Modality Ablation (Held-Out Test Split)
@@ -267,7 +270,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
                 Comparing single-modality models against Cross-Modal Fusion ({t2.modality_ablation.test_accounts_count} test accounts)
               </p>
             </div>
-            <div className="h-60 w-full">
+            <div className="w-full flex-1 min-h-[260px]">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart
                   data={[
@@ -276,11 +279,11 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
                     { name: 'Graph Only', F1: Number((t2.modality_ablation.graph_only.f1 * 100).toFixed(1)), Recall: Number((t2.modality_ablation.graph_only.recall * 100).toFixed(1)) },
                     { name: 'Multimodal Fusion', F1: Number((t2.modality_ablation.multimodal_fusion.f1 * 100).toFixed(1)), Recall: Number((t2.modality_ablation.multimodal_fusion.recall * 100).toFixed(1)) },
                   ]}
-                  margin={{ top: 10, right: 12, left: -12, bottom: 0 }}
+                  margin={{ top: 10, right: 16, left: -12, bottom: 4 }}
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke={isDark ? '#1f3337' : '#dce7e4'} />
                   <XAxis dataKey="name" stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={11} />
-                  <YAxis domain={[0, 105]} stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={11} unit="%" />
+                  <YAxis domain={[0, 100]} ticks={[0, 25, 50, 75, 100]} stroke={isDark ? '#93b3b0' : '#526b6e'} fontSize={11} unit="%" />
                   <Tooltip
                     contentStyle={{
                       backgroundColor: isDark ? '#0f191b' : '#ffffff',
@@ -290,6 +293,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
                       fontSize: 12,
                     }}
                   />
+                  <Legend wrapperStyle={{ fontSize: 12, paddingTop: 6 }} />
                   <Bar dataKey="F1" fill="#0d9488" radius={[6, 6, 0, 0]} />
                   <Bar dataKey="Recall" fill="#6366f1" radius={[6, 6, 0, 0]} />
                 </BarChart>
