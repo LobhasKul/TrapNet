@@ -14,7 +14,9 @@ results/trapnet_cases.db
 results/_unseen_world_seed*/
 results/_live_world_seed*/
 
-# OS / Editor files & Archives
+# OS / Editor files, Secrets & Archives
+.env
+.env.*
 .DS_Store
 Thumbs.db
 *.log
