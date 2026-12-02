@@ -125,21 +125,21 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
           How to Read the Benchmark &amp; Overview Dashboard (Quick Guide)
         </summary>
         <div className="mt-3 grid grid-cols-1 gap-3 text-xs tn-text-muted md:grid-cols-3">
-          <div className="rounded-lg p-3 tn-subtle">
+          <div className="rounded-lg p-3.5 tn-subtle">
             <div className="font-bold tn-text-main">1. Top 6 KPI Cards</div>
-            <p className="mt-1">
+            <p className="mt-1.5 text-justify leading-relaxed">
               Summarize TrapNet accuracy against ground truth: <strong>Bot Cluster F1 &amp; Coordinated Count</strong> measure how accurately bot rings are grouped; <strong>Comment F1</strong> checks spam vs. organic text; <strong>Impersonation &amp; Bridge F1</strong> measure fake lookalikes and cross-cluster connectors; <strong>Provenance</strong> verifies how many evidence cards match ground truth.
             </p>
           </div>
-          <div className="rounded-lg p-3 tn-subtle">
+          <div className="rounded-lg p-3.5 tn-subtle">
             <div className="font-bold tn-text-main">2. Charts, OCR Audit &amp; Modality Ablation</div>
-            <p className="mt-1">
+            <p className="mt-1.5 text-justify leading-relaxed">
               <strong>Adversarial Ladder (L1&ndash;L4)</strong> tests bots from simple copy-paste (L1) to disguised promotion (L4). <strong>OCR &amp; Unseen World</strong> verify screenshot text extraction and zero-shot generalization. <strong>Modality Ablation</strong> proves Vision + NLP + Graph Fusion beats Vision alone, while the <strong>Degradation Test</strong> shows OCR/CNN stability under blur &amp; compression.
             </p>
           </div>
-          <div className="rounded-lg p-3 tn-subtle">
+          <div className="rounded-lg p-3.5 tn-subtle">
             <div className="font-bold tn-text-main">3. Bot Clusters &amp; Cross-Platform Results</div>
-            <p className="mt-1">
+            <p className="mt-1.5 text-justify leading-relaxed">
               Each <strong>Cluster card</strong> shows a detected bot campaign&rsquo;s size, confidence, avatar reuse, and synchronized burst ratio. <strong>Cross-Platform Benchmark</strong> tests pure screenshot detection across Facebook, WhatsApp, Instagram, X/Twitter, and Snapchat; click any <em>Inspect</em> button to test it live in the Lab.
             </p>
           </div>
