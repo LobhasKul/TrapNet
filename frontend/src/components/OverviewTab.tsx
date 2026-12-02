@@ -130,7 +130,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
             </p>
           </div>
           <div className="rounded-lg p-3 tn-subtle">
-            <div className="font-bold tn-text-main">2. Charts, OCR Audit &amp; Track 2 Ablation</div>
+            <div className="font-bold tn-text-main">2. Charts, OCR Audit &amp; Modality Ablation</div>
             <p className="mt-1">
               <strong>Adversarial Ladder (L1&ndash;L4)</strong> tests bots from simple copy-paste (L1) to disguised promotion (L4). <strong>OCR &amp; Unseen World</strong> verify screenshot text extraction and zero-shot generalization. <strong>Modality Ablation</strong> proves Vision + NLP + Graph Fusion beats Vision alone, while the <strong>Degradation Test</strong> shows OCR/CNN stability under blur &amp; compression.
             </p>
@@ -261,7 +261,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
           <div className="rounded-xl p-5 tn-card">
             <div className="mb-3">
               <h2 className="text-base font-bold tn-text-main">
-                Track 2: Modality Ablation (Held-Out Test Split)
+                Modality Ablation (Held-Out Test Split)
               </h2>
               <p className="text-xs tn-text-muted">
                 Comparing single-modality models against Cross-Modal Fusion ({t2.modality_ablation.test_accounts_count} test accounts)
@@ -300,7 +300,7 @@ export const OverviewTab: React.FC<Props> = ({ data, isDark, onInspectInstagram,
           <div className="rounded-xl p-5 tn-card space-y-3">
             <div>
               <h2 className="text-base font-bold tn-text-main">
-                Track 2: Visual Degradation Stress Test &amp; Mutation Check
+                Visual Degradation Stress Test &amp; Mutation Check
               </h2>
               <p className="text-xs tn-text-muted">
                 OCR &amp; Avatar CNN resilience under downscaling, Gaussian blur, and heavy JPEG compression
