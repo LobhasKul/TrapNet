@@ -109,12 +109,19 @@ function buildCytoscapeElements(
   const elements: cytoscape.ElementDefinition[] = [];
 
   if (layoutMode === 'clustered') {
+    const pushSpacers = (parentId: string, cx: number, cy: number, halfW: number, halfH: number) => {
+      elements.push(
+        { data: { id: `${parentId}_tl`, parent: parentId, isSpacer: 1 }, position: { x: cx - halfW, y: cy - halfH } },
+        { data: { id: `${parentId}_br`, parent: parentId, isSpacer: 1 }, position: { x: cx + halfW, y: cy + halfH } },
+      );
+    };
+
     ringIds.forEach((cid, idx) => {
       const members = byCluster.get(cid) ?? [];
       const col = idx % 2;
       const row = Math.floor(idx / 2);
-      const cx = -380 + col * 410;
-      const cy = -210 + row * 410;
+      const cx = -380 + col * 380;
+      const cy = -205 + row * 400;
       const ringColor = CLUSTER_COLORS[cid % CLUSTER_COLORS.length];
 
       elements.push({
@@ -125,8 +132,9 @@ function buildCytoscapeElements(
           isGroup: 1,
         },
       });
+      pushSpacers(`grp_ring_${cid}`, cx, cy, 132, 132);
 
-      const radius = Math.max(120, 88 + members.length * 2.8);
+      const radius = 128;
       members.forEach((n, mi) => {
         const angle = (2 * Math.PI * mi) / Math.max(1, members.length) - Math.PI / 2;
         elements.push({
@@ -147,6 +155,7 @@ function buildCytoscapeElements(
       });
     });
 
+    const SPINE_X = 295;
     if (bridges.length > 0) {
       elements.push({
         data: {
@@ -156,7 +165,9 @@ function buildCytoscapeElements(
           isGroup: 1,
         },
       });
+      pushSpacers('grp_bridges', SPINE_X, -205, 96, 132);
       bridges.forEach((n, bi) => {
+        const yOff = (bi - (bridges.length - 1) / 2) * 86;
         elements.push({
           data: {
             id: n.id,
@@ -170,7 +181,7 @@ function buildCytoscapeElements(
             keyNode: 1,
             raw: n,
           },
-          position: { x: 270, y: -230 + bi * 64 },
+          position: { x: SPINE_X, y: -205 + yOff },
         });
       });
     }
@@ -184,7 +195,12 @@ function buildCytoscapeElements(
           isGroup: 1,
         },
       });
+      pushSpacers('grp_impersonators', SPINE_X, 195, 96, 132);
+      const impCols = 2;
+      const impRows = Math.ceil(impersonators.length / impCols);
       impersonators.forEach((n, ii) => {
+        const col = ii % impCols;
+        const row = Math.floor(ii / impCols);
         elements.push({
           data: {
             id: n.id,
@@ -192,13 +208,16 @@ function buildCytoscapeElements(
             label: n.handle,
             color: nodeColor(n),
             shape: 'star',
-            size: 26,
+            size: 24,
             role: n.predicted_role,
             clusterId: n.predicted_cluster_id,
             keyNode: 1,
             raw: n,
           },
-          position: { x: 270, y: 150 + ii * 64 },
+          position: {
+            x: SPINE_X + (col - 0.5) * 112,
+            y: 195 + (row - (impRows - 1) / 2) * 84,
+          },
         });
       });
     }
@@ -229,7 +248,7 @@ function buildCytoscapeElements(
             keyNode: 0,
             raw: n,
           },
-          position: { x: 520 + col * 42, y: -360 + row * 40 },
+          position: { x: 525 + col * 42, y: -335 + row * 35 },
         });
       });
     }
@@ -360,7 +379,17 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
           },
         },
         {
-          selector: 'node[isGroup != 1]',
+          selector: 'node[isSpacer = 1]',
+          style: {
+            width: 1,
+            height: 1,
+            opacity: 0,
+            'border-width': 0,
+            events: 'no',
+          },
+        },
+        {
+          selector: 'node[isGroup != 1][isSpacer != 1]',
           style: {
             'background-color': 'data(color)',
             shape: 'data(shape)' as never,
@@ -430,7 +459,7 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
       ],
     });
 
-    cy.on('tap', 'node[isGroup != 1]', evt => {
+    cy.on('tap', 'node[isGroup != 1][isSpacer != 1]', evt => {
       const node = evt.target.data('raw') as NetworkNode;
       setSelected(node);
     });
@@ -452,7 +481,7 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
     const selectedEle = selected ? cy.getElementById(selected.id) : cy.collection();
     const neighborhood = selectedEle.nonempty() ? selectedEle.closedNeighborhood() : cy.collection();
 
-    cy.nodes('[isGroup != 1]').forEach(ele => {
+    cy.nodes('[isGroup != 1][isSpacer != 1]').forEach(ele => {
       const raw = ele.data('raw') as NetworkNode;
       let matchGroup = true;
       if (focusGroup === 'impersonator') matchGroup = raw.predicted_role === 'impersonator';
@@ -511,7 +540,7 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
       cy.animate({ fit: { eles: cy.elements(), padding: 28 } }, { duration: 280 });
       return;
     }
-    const targetEles = cy.nodes('[isGroup != 1]').filter(ele => {
+    const targetEles = cy.nodes('[isGroup != 1][isSpacer != 1]').filter(ele => {
       const raw = ele.data('raw') as NetworkNode;
       if (fg === 'impersonator') return raw.predicted_role === 'impersonator';
       if (fg === 'bridge') return raw.predicted_role.includes('bridge');
