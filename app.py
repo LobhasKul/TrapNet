@@ -230,102 +230,270 @@ def export_benchmark():
 
 @app.get("/api/export-report/pdf", tags=["Benchmark"])
 def export_report_pdf():
-    """Export TrapNet benchmark results as a professional PDF report."""
+    """Export TrapNet benchmark results as a fully-formatted professional PDF."""
     from reportlab.lib.pagesizes import A4
-    from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
+    from reportlab.lib.styles import ParagraphStyle
     from reportlab.lib.units import cm
     from reportlab.lib import colors
-    from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable
-    from reportlab.lib.enums import TA_LEFT, TA_CENTER
-    import io
-
-    report = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
-    buf = io.BytesIO()
-    doc = SimpleDocTemplate(buf, pagesize=A4, leftMargin=2*cm, rightMargin=2*cm, topMargin=2*cm, bottomMargin=2*cm)
-
-    styles = getSampleStyleSheet()
-    teal = colors.HexColor("#0d9488")
-    dark = colors.HexColor("#0d1f22")
-    muted = colors.HexColor("#4f6b6e")
-
-    title_style   = ParagraphStyle("Title",   fontSize=22, fontName="Helvetica-Bold", textColor=dark,  spaceAfter=4)
-    h2_style      = ParagraphStyle("H2",      fontSize=13, fontName="Helvetica-Bold", textColor=dark,  spaceAfter=4, spaceBefore=16)
-    body_style    = ParagraphStyle("Body",    fontSize=9,  fontName="Helvetica",      textColor=muted, spaceAfter=2, leading=14)
-    metric_style  = ParagraphStyle("Metric",  fontSize=9,  fontName="Helvetica-Bold", textColor=dark)
-
-    def pct(v): return f"{float(v)*100:.1f}%"
-
-    story = []
-    story.append(Paragraph("TrapNet — Benchmark Report", title_style))
-    story.append(Paragraph("Multimodal Coordinated Inauthentic Behaviour Detection", body_style))
-    story.append(HRFlowable(width="100%", thickness=1, color=teal, spaceAfter=12))
-
-    story.append(Paragraph("Detection Accuracy Summary", h2_style))
-    cd, cm_, br, imp, cc, pv_ = (
-        report["cluster_detection"], report["comment_classification"],
-        report["bridge_detection"], report["impersonation_detection"],
-        report["coordinated_account_count"], report["provenance_verification"],
+    from reportlab.platypus import (
+        SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle,
+        HRFlowable, KeepTogether, PageBreak,
     )
-    summary_rows = [
-        ["Metric", "Value", "Detail"],
-        ["Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]), f"Test: {pct(cd['heldout_test_accounts']['f1'])}  ARI: {cd['ari_bot_clusters']}"],
-        ["Coordinated Count", f"{cc['predicted']} / {cc['true']}", f"Absolute error: {cc['absolute_error']}"],
-        ["Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]), f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']} found"],
-        ["Impersonation Detection", pct(imp["account_accuracy"]), f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs"],
-        ["Bridge Account Detection (F1)", pct(br["f1"]), f"{br['predicted_bridge_count']}/{br['true_bridge_count']} bridges"],
-        ["Evidence Card Precision", pct(pv_["provenance_precision"]), f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']} verified"],
-    ]
-    t = Table(summary_rows, colWidths=[6*cm, 3*cm, 8.5*cm])
-    t.setStyle(TableStyle([
-        ("BACKGROUND", (0,0), (-1,0), teal), ("TEXTCOLOR", (0,0), (-1,0), colors.white),
-        ("FONTNAME", (0,0), (-1,0), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 9),
-        ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#f4f7f6")]),
-        ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#e3ecea")),
-        ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5),
-        ("LEFTPADDING", (0,0), (-1,-1), 7),
-    ]))
-    story.append(t)
+    from reportlab.lib.enums import TA_CENTER, TA_RIGHT
+    import io, datetime
 
-    story.append(Paragraph("Adversarial Difficulty Ladder", h2_style))
+    # ── load data ──────────────────────────────────────────────────────────
+    report  = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+    ab_path = RESULTS_DIR / "track2_ablation_and_stress.json"
+    cp_path = RESULTS_DIR / "cross_platform_benchmark.json"
+    ab = json.loads(ab_path.read_text(encoding="utf-8")) if ab_path.exists() else {}
+    cp = json.loads(cp_path.read_text(encoding="utf-8")) if cp_path.exists() else {}
+
+    # ── colours ────────────────────────────────────────────────────────────
+    TEAL    = colors.HexColor("#0d9488")
+    DARK    = colors.HexColor("#0d1f22")
+    MUTED   = colors.HexColor("#4f6b6e")
+    FAINT   = colors.HexColor("#8aa5a7")
+    STRIPE  = colors.HexColor("#f4f8f7")
+    BORDER  = colors.HexColor("#dce9e6")
+    GREEN   = colors.HexColor("#059669")
+    AMBER   = colors.HexColor("#d97706")
+    RED     = colors.HexColor("#e11d48")
+    INDIGO  = colors.HexColor("#6366f1")
+
+    # ── styles ─────────────────────────────────────────────────────────────
+    S_TITLE  = ParagraphStyle("T",  fontName="Helvetica-Bold", fontSize=26, textColor=DARK,  spaceAfter=4,  leading=32)
+    S_SUB    = ParagraphStyle("S",  fontName="Helvetica",      fontSize=10, textColor=MUTED, spaceAfter=2,  leading=15)
+    S_H2     = ParagraphStyle("H2", fontName="Helvetica-Bold", fontSize=13, textColor=DARK,  spaceBefore=18, spaceAfter=6)
+    S_H3     = ParagraphStyle("H3", fontName="Helvetica-Bold", fontSize=10, textColor=TEAL,  spaceBefore=10, spaceAfter=4)
+    S_BODY   = ParagraphStyle("B",  fontName="Helvetica",      fontSize=9,  textColor=MUTED, spaceAfter=2,  leading=14)
+    S_FOOTER = ParagraphStyle("F",  fontName="Helvetica",      fontSize=8,  textColor=FAINT, alignment=TA_CENTER)
+    S_RIGHT  = ParagraphStyle("R",  fontName="Helvetica",      fontSize=8,  textColor=FAINT, alignment=TA_RIGHT)
+
+    def pct(v):
+        return f"{float(v) * 100:.1f}%"
+
+    def make_table(header_cols, data_rows, col_widths, number_cols=None):
+        """Build a styled table with teal header and alternating stripe rows."""
+        rows = [header_cols] + data_rows
+        t = Table(rows, colWidths=col_widths, repeatRows=1)
+        style = [
+            # Header
+            ("BACKGROUND",   (0, 0), (-1, 0), TEAL),
+            ("TEXTCOLOR",    (0, 0), (-1, 0), colors.white),
+            ("FONTNAME",     (0, 0), (-1, 0), "Helvetica-Bold"),
+            ("FONTSIZE",     (0, 0), (-1, 0), 9),
+            ("BOTTOMPADDING",(0, 0), (-1, 0), 7),
+            ("TOPPADDING",   (0, 0), (-1, 0), 7),
+            # Body
+            ("FONTSIZE",     (0, 1), (-1, -1), 9),
+            ("TOPPADDING",   (0, 1), (-1, -1), 5),
+            ("BOTTOMPADDING",(0, 1), (-1, -1), 5),
+            ("LEFTPADDING",  (0, 0), (-1, -1), 8),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 8),
+            # Grid
+            ("LINEBELOW",    (0, 0), (-1, 0), 0.5, TEAL),
+            ("INNERGRID",    (0, 1), (-1, -1), 0.3, BORDER),
+            ("BOX",          (0, 0), (-1, -1), 0.5, BORDER),
+        ]
+        # Alternating row stripes
+        for i in range(1, len(rows)):
+            if i % 2 == 0:
+                style.append(("BACKGROUND", (0, i), (-1, i), STRIPE))
+        # Right-align numeric columns
+        if number_cols:
+            for c in number_cols:
+                style.append(("ALIGN", (c, 0), (c, -1), "RIGHT"))
+        t.setStyle(TableStyle(style))
+        return t
+
+    # ── page setup ─────────────────────────────────────────────────────────
+    buf = io.BytesIO()
+    doc = SimpleDocTemplate(
+        buf, pagesize=A4,
+        leftMargin=2.2*cm, rightMargin=2.2*cm,
+        topMargin=2.0*cm,  bottomMargin=2.2*cm,
+    )
+    W = A4[0] - 4.4*cm  # usable width
+
+    story: list = []
+    now = datetime.datetime.now().strftime("%B %d, %Y")
+
+    # ══ COVER ══════════════════════════════════════════════════════════════
+    story.append(Spacer(1, 1.2*cm))
+    story.append(HRFlowable(width="100%", thickness=4, color=TEAL, spaceAfter=12))
+    story.append(Paragraph("TrapNet", S_TITLE))
+    story.append(Paragraph("Multimodal Coordinated Inauthentic Behaviour Detection", S_SUB))
+    story.append(Paragraph("Benchmark &amp; Accuracy Report", S_SUB))
+    story.append(HRFlowable(width="100%", thickness=1, color=BORDER, spaceBefore=12, spaceAfter=4))
+    story.append(Paragraph(f"Generated {now}", S_RIGHT))
+    story.append(Spacer(1, 0.8*cm))
+
+    # ══ SECTION 1 — Detection Accuracy ═════════════════════════════════════
+    story.append(Paragraph("1. Detection Accuracy Summary", S_H2))
+    story.append(Paragraph(
+        "All metrics evaluated against planted ground truth (known bot/organic labels). "
+        "F1 = harmonic mean of precision and recall (1.0 = perfect).",
+        S_BODY,
+    ))
+    story.append(Spacer(1, 0.3*cm))
+
+    cd  = report["cluster_detection"]
+    cm_ = report["comment_classification"]
+    br  = report["bridge_detection"]
+    imp = report["impersonation_detection"]
+    cc  = report["coordinated_account_count"]
+    pv_ = report["provenance_verification"]
+
+    story.append(KeepTogether(make_table(
+        ["Metric", "Overall", "Test Split", "Detail"],
+        [
+            ["Bot Ring Detection (F1)",     pct(cd["overall_bot_accounts"]["f1"]),  pct(cd["heldout_test_accounts"]["f1"]),  f"ARI {cd['ari_bot_clusters']} · NMI {cd['nmi_bot_clusters']}"],
+            ["Coordinated Account Count",   f"{cc['predicted']} / {cc['true']}",     "—",                                     f"Absolute error: {cc['absolute_error']} ({cc['relative_error_pct']}%)"],
+            ["Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]),               pct(cm_["heldout_test"]["f1"]),           f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']} found"],
+            ["Impersonation Detection",     pct(imp["account_accuracy"]),            f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs",    f"Avatar P={pct(imp['avatar_match_precision'])} R={pct(imp['avatar_match_recall'])}"],
+            ["Bridge Account Detection",    pct(br["f1"]),                           f"{br['predicted_bridge_count']}/{br['true_bridge_count']}", f"Type exact: {br['exact_type_matches']}"],
+            ["Evidence Card Precision",     pct(pv_["provenance_precision"]),        f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}","Ground-truth verified"],
+        ],
+        [5.8*cm, 2.4*cm, 2.4*cm, W - 10.6*cm],
+        number_cols=[1, 2],
+    )))
+    story.append(Spacer(1, 0.4*cm))
+
+    # ══ SECTION 2 — OCR Benchmark ══════════════════════════════════════════
+    ocr = report.get("ocr_benchmark", {})
+    if ocr:
+        story.append(Paragraph("2. Screenshot Reading (OCR) Accuracy", S_H2))
+        story.append(KeepTogether(make_table(
+            ["Metric", "Score"],
+            [
+                ["Comment text extraction recall",  pct(ocr.get("post_comment_extraction_recall", 0))],
+                ["Comment text similarity",         pct(ocr.get("post_comment_text_similarity", 0))],
+                ["Engagement count accuracy",       pct(ocr.get("post_engagement_count_accuracy", 0))],
+                ["Profile handle accuracy",         pct(ocr.get("profile_handle_accuracy", 0))],
+                ["Profile follower count accuracy", pct(ocr.get("profile_followers_accuracy", 0))],
+            ],
+            [9*cm, W - 9*cm],
+            number_cols=[1],
+        )))
+        story.append(Spacer(1, 0.4*cm))
+
+    # ══ SECTION 3 — Adversarial Ladder ═════════════════════════════════════
     ladder = report.get("adversarial_difficulty_ladder", {})
-    ladder_rows = [["Level", "Description", "Recall", "F1 vs Organic"]]
-    for lk in ["level_1","level_2","level_3","level_4"]:
-        if lk in ladder:
-            v = ladder[lk]
-            ladder_rows.append([lk.replace("_"," ").title(), v["description"][:45], pct(v["recall"]), pct(v["f1_vs_organic"])])
-    t2 = Table(ladder_rows, colWidths=[2.5*cm, 8*cm, 2.5*cm, 4.5*cm])
-    t2.setStyle(TableStyle([
-        ("BACKGROUND", (0,0), (-1,0), teal), ("TEXTCOLOR", (0,0), (-1,0), colors.white),
-        ("FONTNAME", (0,0), (-1,0), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 9),
-        ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#f4f7f6")]),
-        ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#e3ecea")),
-        ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5),
-        ("LEFTPADDING", (0,0), (-1,-1), 7),
-    ]))
-    story.append(t2)
+    if ladder:
+        story.append(Paragraph("3. Adversarial Difficulty Ladder", S_H2))
+        story.append(Paragraph(
+            "Four escalating bot evasion levels from copy-paste (L1) to subtle brand promotion (L4). "
+            "F1 and Recall both measure detection accuracy against organic comments.",
+            S_BODY,
+        ))
+        story.append(Spacer(1, 0.3*cm))
+        rows = []
+        for lk in ["level_1","level_2","level_3","level_4"]:
+            if lk in ladder:
+                v = ladder[lk]
+                rows.append([lk.replace("_"," ").title(), v["description"], str(v["total_bot_comments"]), pct(v["recall"]), pct(v["f1_vs_organic"])])
+        story.append(KeepTogether(make_table(
+            ["Level","Description","Bot Comments","Recall","F1 vs Organic"],
+            rows,
+            [2.2*cm, 6*cm, 2.5*cm, 2*cm, W - 12.7*cm],
+            number_cols=[2, 3, 4],
+        )))
+        story.append(Spacer(1, 0.4*cm))
 
-    if (RESULTS_DIR / "track2_ablation_and_stress.json").exists():
-        ab = json.loads((RESULTS_DIR / "track2_ablation_and_stress.json").read_text(encoding="utf-8"))
-        story.append(Paragraph("Modality Ablation", h2_style))
-        ma = ab.get("modality_ablation", {})
-        ab_rows = [["Signal", "F1", "Precision", "Recall"]]
+    # ══ SECTION 4 — Unseen World ════════════════════════════════════════════
+    uw = report.get("unseen_world_zero_shot_benchmark")
+    if uw:
+        story.append(Paragraph("4. Unseen World (Zero-Shot) Benchmark", S_H2))
+        story.append(Paragraph(
+            "Fresh synthetic world (seed=99) generated after training. Tests generalization — "
+            "not memorization of training examples.",
+            S_BODY,
+        ))
+        story.append(Spacer(1, 0.3*cm))
+        uw_cd  = uw["cluster_detection"]
+        uw_cm  = uw["comment_classification"]
+        uw_br  = uw["bridge_detection"]
+        uw_imp = uw["impersonation_detection"]
+        story.append(KeepTogether(make_table(
+            ["Metric","Unseen World","Training Data","Gap"],
+            [
+                ["Bot Ring F1",        pct(uw_cd["overall_bot_accounts"]["f1"]),  pct(cd["overall_bot_accounts"]["f1"]),  pct(abs(cd["overall_bot_accounts"]["f1"] - uw_cd["overall_bot_accounts"]["f1"]))],
+                ["Comment F1",         pct(uw_cm["overall"]["f1"]),               pct(cm_["overall"]["f1"]),              pct(abs(cm_["overall"]["f1"] - uw_cm["overall"]["f1"]))],
+                ["Bridge F1",          pct(uw_br["f1"]),                          pct(br["f1"]),                          pct(abs(br["f1"] - uw_br["f1"]))],
+                ["Impersonation F1",   pct(uw_imp["pair_f1"]),                    pct(imp["pair_f1"]),                    pct(abs(imp["pair_f1"] - uw_imp["pair_f1"]))],
+            ],
+            [5.5*cm, 2.8*cm, 2.8*cm, W - 11.1*cm],
+            number_cols=[1, 2, 3],
+        )))
+        story.append(Spacer(1, 0.4*cm))
+
+    # ══ SECTION 5 — Modality Ablation ══════════════════════════════════════
+    if ab.get("modality_ablation"):
+        ma = ab["modality_ablation"]
+        story.append(PageBreak())
+        story.append(Paragraph("5. Modality Ablation", S_H2))
+        story.append(Paragraph(
+            f"Held-out test split: {ma.get('test_accounts_count',60)} accounts, "
+            f"{ma.get('test_bot_count',11)} bots. Each row removes all other signals.",
+            S_BODY,
+        ))
+        story.append(Spacer(1, 0.3*cm))
+        rows = []
         for key, label in [("vision_only","Profile pictures only"),("nlp_only","Comment text only"),("graph_only","Network graph only"),("multimodal_fusion","All three combined")]:
             if key in ma:
                 m = ma[key]
-                ab_rows.append([label, pct(m["f1"]), pct(m["precision"]), pct(m["recall"])])
-        t3 = Table(ab_rows, colWidths=[7*cm, 2.5*cm, 3*cm, 3*cm])
-        t3.setStyle(TableStyle([
-            ("BACKGROUND", (0,0), (-1,0), teal), ("TEXTCOLOR", (0,0), (-1,0), colors.white),
-            ("FONTNAME", (0,0), (-1,0), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 9),
-            ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#f4f7f6")]),
-            ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#e3ecea")),
-            ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5),
-            ("LEFTPADDING", (0,0), (-1,-1), 7),
-        ]))
-        story.append(t3)
+                rows.append([label, pct(m["f1"]), pct(m["precision"]), pct(m["recall"])])
+        story.append(KeepTogether(make_table(
+            ["Signal / Combination","F1","Precision","Recall"],
+            rows,
+            [7.5*cm, 2.2*cm, 2.5*cm, W - 12.2*cm],
+            number_cols=[1, 2, 3],
+        )))
+        story.append(Spacer(1, 0.4*cm))
 
-    story.append(Spacer(1, 0.5*cm))
-    story.append(Paragraph("Generated by TrapNet — trapnet.ai", ParagraphStyle("Footer", fontSize=8, textColor=muted, alignment=TA_CENTER)))
+    # ══ SECTION 6 — Visual Degradation ═════════════════════════════════════
+    if ab.get("visual_degradation_stress_test"):
+        story.append(Paragraph("6. Visual Degradation Stress Test", S_H2))
+        story.append(Paragraph(
+            "OCR and Avatar CNN robustness under downscaling, Gaussian blur, and JPEG compression.",
+            S_BODY,
+        ))
+        story.append(Spacer(1, 0.3*cm))
+        rows = []
+        for row in ab["visual_degradation_stress_test"]:
+            rows.append([row["tier"], pct(row["ocr_comment_recall"]), pct(row["ocr_text_similarity"]), pct(row["avatar_embedding_cosine"])])
+        story.append(KeepTogether(make_table(
+            ["Quality Tier","OCR Comment Recall","OCR Text Similarity","Avatar CNN Cosine"],
+            rows,
+            [5.5*cm, 3.2*cm, 3.2*cm, W - 11.9*cm],
+            number_cols=[1, 2, 3],
+        )))
+        story.append(Spacer(1, 0.4*cm))
+
+    # ══ SECTION 7 — Cross-Platform ═════════════════════════════════════════
+    if cp:
+        story.append(Paragraph("7. Cross-Platform Benchmark", S_H2))
+        story.append(Paragraph(
+            "Screenshot-only detection across platforms TrapNet was not specifically trained on.",
+            S_BODY,
+        ))
+        story.append(Spacer(1, 0.3*cm))
+        rows = []
+        for _, v in cp.items():
+            rows.append([v["platform"], pct(v["f1"]), pct(v["precision"]), pct(v["recall"]), f"{v['comments_extracted']}/{v['true_comments']}"])
+        story.append(KeepTogether(make_table(
+            ["Platform","F1","Precision","Recall","Extracted / True"],
+            rows,
+            [3.8*cm, 2*cm, 2.5*cm, 2.5*cm, W - 10.8*cm],
+            number_cols=[1, 2, 3],
+        )))
+        story.append(Spacer(1, 0.4*cm))
+
+    # ══ FOOTER ══════════════════════════════════════════════════════════════
+    story.append(HRFlowable(width="100%", thickness=0.5, color=BORDER, spaceBefore=12))
+    story.append(Paragraph(f"TrapNet Benchmark Report · Generated {now} · All metrics verified against planted ground truth", S_FOOTER))
+
     doc.build(story)
     buf.seek(0)
     from fastapi.responses import StreamingResponse as SR
@@ -335,82 +503,197 @@ def export_report_pdf():
 
 @app.get("/api/export-report/xlsx", tags=["Benchmark"])
 def export_report_xlsx():
-    """Export TrapNet benchmark results as an Excel workbook."""
-    import io
+    """Export TrapNet benchmark as a multi-sheet Excel workbook with full formatting."""
+    import io, datetime
     try:
         import openpyxl
-        from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+        from openpyxl.styles import Font, PatternFill, Alignment, Border, Side, GradientFill
         from openpyxl.utils import get_column_letter
+        from openpyxl.chart import BarChart, Reference
     except ImportError:
-        raise HTTPException(status_code=501, detail="openpyxl not installed. Run: uv pip install openpyxl")
+        raise HTTPException(status_code=501, detail="openpyxl not installed")
 
-    report = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+    report  = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+    ab_path = RESULTS_DIR / "track2_ablation_and_stress.json"
+    cp_path = RESULTS_DIR / "cross_platform_benchmark.json"
+    ab = json.loads(ab_path.read_text(encoding="utf-8")) if ab_path.exists() else {}
+    cp = json.loads(cp_path.read_text(encoding="utf-8")) if cp_path.exists() else {}
 
     def pct(v): return round(float(v) * 100, 2)
+    now = datetime.datetime.now().strftime("%Y-%m-%d")
 
-    wb = openpyxl.Workbook()
-    ws = wb.active
-    ws.title = "TrapNet Report"
+    # ── styles ─────────────────────────────────────────────────────────────
+    TEAL_HEX  = "0D9488"
+    WHITE_HEX = "FFFFFF"
+    DARK_HEX  = "0D1F22"
+    STRIPE_HEX= "F4F8F7"
+    BORDER_HEX= "DCE9E6"
 
-    teal_fill = PatternFill("solid", fgColor="0D9488")
-    header_font = Font(bold=True, color="FFFFFF", size=10)
-    bold = Font(bold=True, size=10)
-    side = Side(style="thin", color="E3ECEA")
-    border = Border(left=side, right=side, top=side, bottom=side)
+    hdr_fill   = PatternFill("solid", fgColor=TEAL_HEX)
+    stripe_fill= PatternFill("solid", fgColor=STRIPE_HEX)
+    hdr_font   = Font(bold=True, color=WHITE_HEX, size=10, name="Calibri")
+    title_font = Font(bold=True, color=TEAL_HEX,  size=14, name="Calibri")
+    section_font = Font(bold=True, color=DARK_HEX, size=11, name="Calibri")
+    body_font  = Font(size=10, name="Calibri")
+    bold_font  = Font(bold=True, size=10, name="Calibri")
+    thin_side  = Side(style="thin",   color=BORDER_HEX)
+    med_side   = Side(style="medium", color=TEAL_HEX)
+    thin_border= Border(left=thin_side, right=thin_side, top=thin_side, bottom=thin_side)
+    top_border = Border(left=thin_side, right=thin_side, top=med_side,  bottom=thin_side)
 
-    def add_header(row, cols):
+    def set_hdr(ws, row, cols):
         for c, val in enumerate(cols, 1):
             cell = ws.cell(row=row, column=c, value=val)
-            cell.fill = teal_fill; cell.font = header_font
-            cell.alignment = Alignment(horizontal="left", vertical="center")
-            cell.border = border
+            cell.fill = hdr_fill; cell.font = hdr_font
+            cell.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+            cell.border = top_border
+        ws.row_dimensions[row].height = 20
 
-    def add_row(row, vals, bold_first=False):
+    def set_data(ws, row, vals, stripe=False):
+        fill = stripe_fill if stripe else None
         for c, val in enumerate(vals, 1):
             cell = ws.cell(row=row, column=c, value=val)
-            cell.alignment = Alignment(horizontal="left", vertical="center")
-            cell.border = border
-            if bold_first and c == 1: cell.font = bold
+            cell.font = body_font
+            cell.border = thin_border
+            cell.alignment = Alignment(horizontal="right" if isinstance(val, (int, float)) else "left", vertical="center")
+            if fill: cell.fill = fill
+        ws.row_dimensions[row].height = 16
 
-    r = 1
-    ws.cell(r, 1, "TrapNet — Benchmark Report").font = Font(bold=True, size=14, color="0D9488"); r += 2
+    def auto_width(ws):
+        for col in ws.columns:
+            max_len = 0
+            for cell in col:
+                try: max_len = max(max_len, len(str(cell.value or "")))
+                except: pass
+            ws.column_dimensions[get_column_letter(col[0].column)].width = min(max_len + 4, 42)
 
-    ws.cell(r, 1, "DETECTION ACCURACY").font = Font(bold=True, size=11); r += 1
-    add_header(r, ["Metric", "Value (%)", "Detail"]); r += 1
+    wb = openpyxl.Workbook()
+
+    # ── Sheet 0: Cover ──────────────────────────────────────────────────────
+    ws0 = wb.active
+    ws0.title = "Cover"
+    ws0.sheet_view.showGridLines = False
+    ws0.column_dimensions["A"].width = 60
+    ws0.cell(1, 1, "TrapNet — Benchmark Report").font = title_font
+    ws0.row_dimensions[1].height = 28
+    ws0.cell(2, 1, "Multimodal Coordinated Inauthentic Behaviour Detection").font = Font(size=11, color="4F6B6E", name="Calibri")
+    ws0.cell(3, 1, f"Generated: {now}").font = Font(size=10, color="8AA5A7", name="Calibri")
+    ws0.cell(5, 1, "Sheets in this workbook:").font = bold_font
+    for i, (name, desc) in enumerate([
+        ("Detection Accuracy", "Core F1 / precision / recall metrics for each detection task"),
+        ("OCR & Generalization", "Screenshot reading accuracy + unseen-world zero-shot results"),
+        ("Adversarial Ladder",   "Bot evasion levels L1–L4 detection performance"),
+        ("Modality Ablation",    "Single-signal vs multimodal fusion comparison"),
+        ("Degradation Test",     "OCR and CNN robustness under blur / compression"),
+        ("Cross-Platform",       "Accuracy across Facebook, WhatsApp, Instagram, Twitter, Snapchat"),
+    ], start=6):
+        ws0.cell(i, 1, f"  {name}: {desc}").font = body_font
+
+    # ── Sheet 1: Detection Accuracy ─────────────────────────────────────────
+    ws1 = wb.create_sheet("Detection Accuracy")
+    ws1.sheet_view.showGridLines = False
+    ws1.cell(1, 1, "Detection Accuracy Summary").font = section_font
+    ws1.cell(2, 1, f"Evaluated against planted ground truth — {now}").font = Font(size=9, color="8AA5A7", name="Calibri")
+    r = 4
     cd = report["cluster_detection"]; cm_ = report["comment_classification"]
-    br = report["bridge_detection"];  imp = report["impersonation_detection"]
+    br = report["bridge_detection"];  imp  = report["impersonation_detection"]
     cc = report["coordinated_account_count"]; pv_ = report["provenance_verification"]
-    rows_data = [
-        ["Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]), f"Test: {pct(cd['heldout_test_accounts']['f1'])}%"],
-        ["Coordinated Count (Predicted/True)", f"{cc['predicted']}/{cc['true']}", f"Error: {cc['absolute_error']}"],
-        ["Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]), f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']}"],
-        ["Impersonation Detection", pct(imp["account_accuracy"]), f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs"],
-        ["Bridge Account Detection (F1)", pct(br["f1"]), f"{br['predicted_bridge_count']}/{br['true_bridge_count']}"],
-        ["Evidence Card Precision", pct(pv_["provenance_precision"]), f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}"],
-    ]
-    for d in rows_data: add_row(r, d, bold_first=True); r += 1
-
+    set_hdr(ws1, r, ["Metric", "Overall (%)", "Test Split (%)", "Precision (%)", "Recall (%)", "Detail"])
     r += 1
-    ws.cell(r, 1, "ADVERSARIAL DIFFICULTY LADDER").font = Font(bold=True, size=11); r += 1
-    add_header(r, ["Level", "Description", "Recall (%)", "F1 (%)"]); r += 1
-    for lk in ["level_1","level_2","level_3","level_4"]:
+    rows_data = [
+        ["Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]),  pct(cd["heldout_test_accounts"]["f1"]),  pct(cd["overall_bot_accounts"]["precision"]), pct(cd["overall_bot_accounts"]["recall"]),  f"ARI {cd['ari_bot_clusters']}"],
+        ["Coordinated Count",       None, None, None, None, f"{cc['predicted']}/{cc['true']}  error={cc['absolute_error']}"],
+        ["Spam Comment Detection",  pct(cm_["overall"]["f1"]),              pct(cm_["heldout_test"]["f1"]),          pct(cm_["overall"]["precision"]),             pct(cm_["overall"]["recall"]),              f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']}"],
+        ["Impersonation",           pct(imp["account_accuracy"]),           f"{imp['exact_pairs_found']}/{imp['true_pairs']}", pct(imp["pair_precision"]), pct(imp["pair_recall"]),            f"Avatar P={pct(imp['avatar_match_precision'])}"],
+        ["Bridge Accounts",         pct(br["f1"]),                          f"{br['predicted_bridge_count']}/{br['true_bridge_count']}", pct(br["precision"]), pct(br["recall"]),                 f"Types exact: {br['exact_type_matches']}"],
+        ["Evidence Cards",          pct(pv_["provenance_precision"]),       f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}", None, None,           "Ground-truth verified"],
+    ]
+    for i, row in enumerate(rows_data):
+        set_data(ws1, r, row, stripe=(i % 2 == 1)); r += 1
+    auto_width(ws1)
+
+    # ── Sheet 2: OCR + Unseen World ─────────────────────────────────────────
+    ws2 = wb.create_sheet("OCR & Generalization")
+    ws2.sheet_view.showGridLines = False
+    ocr = report.get("ocr_benchmark", {})
+    ws2.cell(1, 1, "Screenshot Reading (OCR) Accuracy").font = section_font
+    r = 3
+    set_hdr(ws2, r, ["Metric", "Score (%)"]); r += 1
+    for i, (k, label) in enumerate([
+        ("post_comment_extraction_recall", "Comment text extraction recall"),
+        ("post_comment_text_similarity",   "Comment text similarity"),
+        ("post_engagement_count_accuracy", "Engagement count accuracy"),
+        ("profile_handle_accuracy",        "Profile handle accuracy"),
+        ("profile_followers_accuracy",     "Follower count accuracy"),
+    ]):
+        set_data(ws2, r, [label, pct(ocr.get(k, 0))], stripe=(i%2==1)); r += 1
+
+    uw = report.get("unseen_world_zero_shot_benchmark")
+    if uw:
+        r += 1
+        ws2.cell(r, 1, "Zero-Shot Generalization (Unseen World, Seed 99)").font = section_font; r += 1
+        set_hdr(ws2, r, ["Metric", "Unseen World (%)", "Training Data (%)", "Gap (%)"]); r += 1
+        uw_cd = uw["cluster_detection"]; uw_cm = uw["comment_classification"]
+        uw_br = uw["bridge_detection"];  uw_imp = uw["impersonation_detection"]
+        for i, (label, uw_v, tr_v) in enumerate([
+            ("Bot Ring F1",      uw_cd["overall_bot_accounts"]["f1"], cd["overall_bot_accounts"]["f1"]),
+            ("Comment F1",       uw_cm["overall"]["f1"],              cm_["overall"]["f1"]),
+            ("Bridge F1",        uw_br["f1"],                         br["f1"]),
+            ("Impersonation F1", uw_imp["pair_f1"],                   imp["pair_f1"]),
+        ]):
+            set_data(ws2, r, [label, pct(uw_v), pct(tr_v), round(abs(pct(uw_v)-pct(tr_v)),2)], stripe=(i%2==1)); r += 1
+    auto_width(ws2)
+
+    # ── Sheet 3: Adversarial Ladder ─────────────────────────────────────────
+    ws3 = wb.create_sheet("Adversarial Ladder")
+    ws3.sheet_view.showGridLines = False
+    ws3.cell(1, 1, "Adversarial Difficulty Ladder — L1 (copy-paste) → L4 (subtle promo)").font = section_font
+    r = 3
+    set_hdr(ws3, r, ["Level","Description","Total Bot Comments","Recall (%)","F1 vs Organic (%)","Precision (%)"]); r += 1
+    for i, lk in enumerate(["level_1","level_2","level_3","level_4"]):
         if lk in report.get("adversarial_difficulty_ladder", {}):
             v = report["adversarial_difficulty_ladder"][lk]
-            add_row(r, [lk.replace("_"," ").title(), v["description"], pct(v["recall"]), pct(v["f1_vs_organic"])]); r += 1
+            set_data(ws3, r, [lk.replace("_"," ").title(), v["description"], v["total_bot_comments"], pct(v["recall"]), pct(v["f1_vs_organic"]), pct(v["precision_vs_organic"])], stripe=(i%2==1)); r += 1
+    auto_width(ws3)
 
-    if (RESULTS_DIR / "cross_platform_benchmark.json").exists():
-        cp = json.loads((RESULTS_DIR / "cross_platform_benchmark.json").read_text(encoding="utf-8"))
-        r += 1
-        ws.cell(r, 1, "CROSS-PLATFORM BENCHMARK").font = Font(bold=True, size=11); r += 1
-        add_header(r, ["Platform", "F1 (%)", "Precision (%)", "Recall (%)", "Extracted/True"]); r += 1
-        for _, v in cp.items():
-            add_row(r, [v["platform"], pct(v["f1"]), pct(v["precision"]), pct(v["recall"]), f"{v['comments_extracted']}/{v['true_comments']}"]); r += 1
+    # ── Sheet 4: Modality Ablation ──────────────────────────────────────────
+    if ab.get("modality_ablation"):
+        ws4 = wb.create_sheet("Modality Ablation")
+        ws4.sheet_view.showGridLines = False
+        ma = ab["modality_ablation"]
+        ws4.cell(1, 1, f"Modality Ablation — {ma.get('test_accounts_count',60)} test accounts, {ma.get('test_bot_count',11)} bots").font = section_font
+        r = 3
+        set_hdr(ws4, r, ["Signal","F1 (%)","Precision (%)","Recall (%)","Accuracy (%)"]); r += 1
+        for i, (key, label) in enumerate([("vision_only","Profile pictures only"),("nlp_only","Comment text only"),("graph_only","Network graph only"),("multimodal_fusion","All three combined")]):
+            if key in ma:
+                m = ma[key]
+                set_data(ws4, r, [label, pct(m["f1"]), pct(m["precision"]), pct(m["recall"]), pct(m.get("accuracy",0))], stripe=(i%2==1)); r += 1
+        auto_width(ws4)
 
-    for col in ws.columns:
-        max_len = max(len(str(cell.value or "")) for cell in col)
-        ws.column_dimensions[get_column_letter(col[0].column)].width = min(max_len + 4, 40)
+    # ── Sheet 5: Visual Degradation ─────────────────────────────────────────
+    if ab.get("visual_degradation_stress_test"):
+        ws5 = wb.create_sheet("Degradation Test")
+        ws5.sheet_view.showGridLines = False
+        ws5.cell(1, 1, "Visual Degradation Stress Test").font = section_font
+        r = 3
+        set_hdr(ws5, r, ["Tier","OCR Comment Recall (%)","OCR Text Similarity (%)","Avatar CNN Cosine (%)"]); r += 1
+        for i, row in enumerate(ab["visual_degradation_stress_test"]):
+            set_data(ws5, r, [row["tier"], pct(row["ocr_comment_recall"]), pct(row["ocr_text_similarity"]), pct(row["avatar_embedding_cosine"])], stripe=(i%2==1)); r += 1
+        auto_width(ws5)
 
-    buf = io.BytesIO(); wb.save(buf); buf.seek(0)
+    # ── Sheet 6: Cross-Platform ─────────────────────────────────────────────
+    if cp:
+        ws6 = wb.create_sheet("Cross-Platform")
+        ws6.sheet_view.showGridLines = False
+        ws6.cell(1, 1, "Cross-Platform Screenshot Accuracy").font = section_font
+        r = 3
+        set_hdr(ws6, r, ["Platform","F1 (%)","Precision (%)","Recall (%)","Comments Extracted","True Comments","Clusters Found"]); r += 1
+        for i, (_, v) in enumerate(cp.items()):
+            set_data(ws6, r, [v["platform"], pct(v["f1"]), pct(v["precision"]), pct(v["recall"]), v["comments_extracted"], v["true_comments"], v.get("clusters_found",0)], stripe=(i%2==1)); r += 1
+        auto_width(ws6)
+
+    buf = io.BytesIO()
+    wb.save(buf); buf.seek(0)
     from fastapi.responses import StreamingResponse as SR
     return SR(buf, media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
               headers={"Content-Disposition": 'attachment; filename="TrapNet_Report.xlsx"'})
@@ -418,68 +701,217 @@ def export_report_xlsx():
 
 @app.get("/api/export-report/docx", tags=["Benchmark"])
 def export_report_docx():
-    """Export TrapNet benchmark results as a Word document."""
-    import io
+    """Export TrapNet benchmark as a fully-formatted Word document."""
+    import io, datetime
     try:
         from docx import Document
-        from docx.shared import Pt, RGBColor, Cm
+        from docx.shared import Pt, RGBColor, Cm, Inches
         from docx.enum.text import WD_ALIGN_PARAGRAPH
         from docx.oxml.ns import qn
+        from docx.oxml import OxmlElement
     except ImportError:
-        raise HTTPException(status_code=501, detail="python-docx not installed. Run: uv pip install python-docx")
+        raise HTTPException(status_code=501, detail="python-docx not installed")
 
-    report = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+    report  = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+    ab_path = RESULTS_DIR / "track2_ablation_and_stress.json"
+    cp_path = RESULTS_DIR / "cross_platform_benchmark.json"
+    ab = json.loads(ab_path.read_text(encoding="utf-8")) if ab_path.exists() else {}
+    cp = json.loads(cp_path.read_text(encoding="utf-8")) if cp_path.exists() else {}
+
+    TEAL  = RGBColor(0x0D, 0x94, 0x88)
+    DARK  = RGBColor(0x0D, 0x1F, 0x22)
+    MUTED = RGBColor(0x4F, 0x6B, 0x6E)
+    WHITE = RGBColor(0xFF, 0xFF, 0xFF)
 
     def pct(v): return f"{float(v)*100:.1f}%"
-    TEAL = RGBColor(0x0D, 0x94, 0x88)
+    now = datetime.datetime.now().strftime("%B %d, %Y")
 
     doc = Document()
-    doc.core_properties.title = "TrapNet Benchmark Report"
+    doc.core_properties.title   = "TrapNet Benchmark Report"
+    doc.core_properties.subject = "Multimodal CIB Detection"
+    doc.core_properties.author  = "TrapNet"
 
-    h = doc.add_heading("TrapNet — Benchmark Report", 0)
+    # ── Page margins ───────────────────────────────────────────────────────
+    for section in doc.sections:
+        section.top_margin    = Cm(2.0)
+        section.bottom_margin = Cm(2.0)
+        section.left_margin   = Cm(2.5)
+        section.right_margin  = Cm(2.5)
+
+    # ── Helper: shade a table row ──────────────────────────────────────────
+    def shade_cell(cell, hex_color):
+        tc   = cell._tc
+        tcPr = tc.get_or_add_tcPr()
+        shd  = OxmlElement("w:shd")
+        shd.set(qn("w:fill"), hex_color)
+        shd.set(qn("w:val"),  "clear")
+        tcPr.append(shd)
+
+    def set_cell_text(cell, text, bold=False, color=None, center=False, size=10):
+        cell.text = ""
+        run = cell.paragraphs[0].add_run(str(text))
+        run.font.size  = Pt(size)
+        run.font.bold  = bold
+        if color: run.font.color.rgb = color
+        if center: cell.paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+    def add_table(doc, headers, rows, col_widths_cm, stripe_hex="F4F8F7"):
+        tbl = doc.add_table(rows=1 + len(rows), cols=len(headers))
+        tbl.style = "Table Grid"
+        # Header row
+        hdr = tbl.rows[0]
+        hdr.height = Pt(18)
+        for i, h in enumerate(headers):
+            shade_cell(hdr.cells[i], "0D9488")
+            set_cell_text(hdr.cells[i], h, bold=True, color=WHITE, center=True, size=9)
+        # Data rows
+        for ri, row_data in enumerate(rows):
+            trow = tbl.rows[ri + 1]
+            trow.height = Pt(14)
+            is_stripe = (ri % 2 == 1)
+            for ci, val in enumerate(row_data):
+                if is_stripe: shade_cell(trow.cells[ci], stripe_hex)
+                set_cell_text(trow.cells[ci], val if val is not None else "—", size=9)
+        # Column widths
+        for i, w in enumerate(col_widths_cm):
+            for row in tbl.rows:
+                row.cells[i].width = Cm(w)
+        return tbl
+
+    def add_section(doc, number, title):
+        p = doc.add_heading(f"{number}. {title}", level=1)
+        for run in p.runs:
+            run.font.color.rgb = DARK
+            run.font.size = Pt(13)
+
+    def add_body(doc, text):
+        p = doc.add_paragraph(text)
+        for run in p.runs:
+            run.font.color.rgb = MUTED
+            run.font.size = Pt(9)
+        p.paragraph_format.space_after = Pt(6)
+
+    # ── Cover ───────────────────────────────────────────────────────────────
+    h = doc.add_heading("TrapNet", 0)
     h.runs[0].font.color.rgb = TEAL
+    h.runs[0].font.size = Pt(28)
 
-    doc.add_paragraph("Multimodal Coordinated Inauthentic Behaviour Detection System")
+    sub = doc.add_paragraph("Multimodal Coordinated Inauthentic Behaviour Detection")
+    sub.runs[0].font.color.rgb = MUTED; sub.runs[0].font.size = Pt(11)
 
-    doc.add_heading("Detection Accuracy Summary", 1)
+    gen = doc.add_paragraph(f"Benchmark & Accuracy Report  ·  Generated {now}")
+    gen.runs[0].font.color.rgb = MUTED; gen.runs[0].font.size = Pt(9)
+    doc.add_paragraph()
+
+    # ── Section 1: Detection Accuracy ──────────────────────────────────────
     cd = report["cluster_detection"]; cm_ = report["comment_classification"]
-    br = report["bridge_detection"];  imp = report["impersonation_detection"]
+    br = report["bridge_detection"];  imp  = report["impersonation_detection"]
     cc = report["coordinated_account_count"]; pv_ = report["provenance_verification"]
 
-    tbl = doc.add_table(rows=1, cols=3)
-    tbl.style = "Table Grid"
-    hdr = tbl.rows[0].cells
-    for i, h_txt in enumerate(["Metric", "Value", "Detail"]):
-        run = hdr[i].paragraphs[0].add_run(h_txt)
-        run.font.bold = True; run.font.color.rgb = TEAL
+    add_section(doc, 1, "Detection Accuracy Summary")
+    add_body(doc, "All F1 scores evaluated against planted ground truth. F1 = harmonic mean of precision and recall (1.0 = perfect).")
+    add_table(doc,
+        ["Metric", "Overall", "Test Split", "Precision", "Recall", "Detail"],
+        [
+            ["Bot Ring Detection (F1)",   pct(cd["overall_bot_accounts"]["f1"]),  pct(cd["heldout_test_accounts"]["f1"]),  pct(cd["overall_bot_accounts"]["precision"]), pct(cd["overall_bot_accounts"]["recall"]),  f"ARI {cd['ari_bot_clusters']}"],
+            ["Coordinated Count",          f"{cc['predicted']}/{cc['true']}",       "—", "—", "—",                                                                                                                      f"Error: {cc['absolute_error']}"],
+            ["Spam Comment Detection",     pct(cm_["overall"]["f1"]),              pct(cm_["heldout_test"]["f1"]),          pct(cm_["overall"]["precision"]),             pct(cm_["overall"]["recall"]),              f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']}"],
+            ["Impersonation Detection",    pct(imp["account_accuracy"]),           f"{imp['exact_pairs_found']}/{imp['true_pairs']}", pct(imp["pair_precision"]), pct(imp["pair_recall"]),                           f"Avatar P={pct(imp['avatar_match_precision'])}"],
+            ["Bridge Accounts",            pct(br["f1"]),                          f"{br['predicted_bridge_count']}/{br['true_bridge_count']}", pct(br["precision"]), pct(br["recall"]),                             f"Types correct: {br['exact_type_matches']}"],
+            ["Evidence Cards",             pct(pv_["provenance_precision"]),       f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}", "—", "—",                                                            "Ground-truth verified"],
+        ],
+        [4.5, 1.8, 1.8, 2.0, 1.8, 3.5],
+    )
+    doc.add_paragraph()
 
-    for metric, val, detail in [
-        ("Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]), f"Test: {pct(cd['heldout_test_accounts']['f1'])}"),
-        ("Coordinated Count", f"{cc['predicted']}/{cc['true']}", f"Error: {cc['absolute_error']}"),
-        ("Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]), f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']}"),
-        ("Impersonation Detection", pct(imp["account_accuracy"]), f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs"),
-        ("Bridge Account Detection (F1)", pct(br["f1"]), f"{br['predicted_bridge_count']}/{br['true_bridge_count']}"),
-        ("Evidence Card Precision", pct(pv_["provenance_precision"]), f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}"),
-    ]:
-        row = tbl.add_row().cells
-        row[0].text = metric; row[1].text = val; row[2].text = detail
+    # ── Section 2: OCR + Unseen World ──────────────────────────────────────
+    ocr = report.get("ocr_benchmark", {})
+    if ocr:
+        add_section(doc, 2, "Screenshot Reading (OCR) Accuracy")
+        add_table(doc,
+            ["Metric", "Score"],
+            [
+                ["Comment text extraction recall",  pct(ocr.get("post_comment_extraction_recall", 0))],
+                ["Comment text similarity",          pct(ocr.get("post_comment_text_similarity", 0))],
+                ["Engagement count accuracy",        pct(ocr.get("post_engagement_count_accuracy", 0))],
+                ["Profile handle accuracy",          pct(ocr.get("profile_handle_accuracy", 0))],
+                ["Follower count accuracy",          pct(ocr.get("profile_followers_accuracy", 0))],
+            ],
+            [11.0, 4.5],
+        )
+        doc.add_paragraph()
 
-    doc.add_heading("Adversarial Difficulty Ladder", 1)
-    tbl2 = doc.add_table(rows=1, cols=4)
-    tbl2.style = "Table Grid"
-    for i, h_txt in enumerate(["Level", "Description", "Recall", "F1"]):
-        run = tbl2.rows[0].cells[i].paragraphs[0].add_run(h_txt)
-        run.font.bold = True; run.font.color.rgb = TEAL
-    for lk in ["level_1","level_2","level_3","level_4"]:
-        if lk in report.get("adversarial_difficulty_ladder", {}):
-            v = report["adversarial_difficulty_ladder"][lk]
-            row = tbl2.add_row().cells
-            row[0].text = lk.replace("_"," ").title()
-            row[1].text = v["description"]; row[2].text = pct(v["recall"]); row[3].text = pct(v["f1_vs_organic"])
+    uw = report.get("unseen_world_zero_shot_benchmark")
+    if uw:
+        add_section(doc, 3, "Unseen World — Zero-Shot Generalization")
+        add_body(doc, "Fresh synthetic world (seed 99) generated after training. Proves the model learns rules, not patterns from memory.")
+        uw_cd = uw["cluster_detection"]; uw_cm = uw["comment_classification"]
+        uw_br = uw["bridge_detection"];  uw_imp = uw["impersonation_detection"]
+        add_table(doc,
+            ["Metric", "Unseen World", "Training Data", "Gap"],
+            [
+                ["Bot Ring F1",      pct(uw_cd["overall_bot_accounts"]["f1"]), pct(cd["overall_bot_accounts"]["f1"]), pct(abs(cd["overall_bot_accounts"]["f1"]-uw_cd["overall_bot_accounts"]["f1"]))],
+                ["Comment F1",       pct(uw_cm["overall"]["f1"]),              pct(cm_["overall"]["f1"]),            pct(abs(cm_["overall"]["f1"]-uw_cm["overall"]["f1"]))],
+                ["Bridge F1",        pct(uw_br["f1"]),                         pct(br["f1"]),                        pct(abs(br["f1"]-uw_br["f1"]))],
+                ["Impersonation F1", pct(uw_imp["pair_f1"]),                   pct(imp["pair_f1"]),                  pct(abs(imp["pair_f1"]-uw_imp["pair_f1"]))],
+            ],
+            [5.5, 2.8, 2.8, 2.5],
+        )
+        doc.add_paragraph()
 
-    doc.add_paragraph("\nGenerated by TrapNet").runs[0].font.italic = True
+    # ── Section 4: Adversarial Ladder ──────────────────────────────────────
+    ladder = report.get("adversarial_difficulty_ladder", {})
+    if ladder:
+        add_section(doc, 4, "Adversarial Difficulty Ladder")
+        add_body(doc, "Four escalating evasion levels: L1 copy-paste → L2 paraphrased → L3 staggered → L4 subtle promotion.")
+        rows = []
+        for lk in ["level_1","level_2","level_3","level_4"]:
+            if lk in ladder:
+                v = ladder[lk]
+                rows.append([lk.replace("_"," ").title(), v["description"], str(v["total_bot_comments"]), pct(v["recall"]), pct(v["f1_vs_organic"])])
+        add_table(doc, ["Level","Description","Bots","Recall","F1"], rows, [2.0, 6.0, 1.5, 1.8, 1.8])
+        doc.add_paragraph()
 
-    buf = io.BytesIO(); doc.save(buf); buf.seek(0)
+    # ── Section 5: Modality Ablation ───────────────────────────────────────
+    if ab.get("modality_ablation"):
+        add_section(doc, 5, "Modality Ablation")
+        ma = ab["modality_ablation"]
+        add_body(doc, f"Held-out test: {ma.get('test_accounts_count',60)} accounts, {ma.get('test_bot_count',11)} bots. Each row disables all other signals.")
+        rows = []
+        for key, label in [("vision_only","Profile pictures only"),("nlp_only","Comment text only"),("graph_only","Network graph only"),("multimodal_fusion","All three combined")]:
+            if key in ma:
+                m = ma[key]
+                rows.append([label, pct(m["f1"]), pct(m["precision"]), pct(m["recall"])])
+        add_table(doc, ["Signal","F1","Precision","Recall"], rows, [7.5, 2.0, 2.0, 2.0])
+        doc.add_paragraph()
+
+    # ── Section 6: Visual Degradation ──────────────────────────────────────
+    if ab.get("visual_degradation_stress_test"):
+        add_section(doc, 6, "Visual Degradation Stress Test")
+        add_body(doc, "OCR and Avatar CNN robustness under downscaling, blur, and JPEG compression.")
+        rows = [[r["tier"], pct(r["ocr_comment_recall"]), pct(r["ocr_text_similarity"]), pct(r["avatar_embedding_cosine"])] for r in ab["visual_degradation_stress_test"]]
+        add_table(doc, ["Quality Tier","OCR Recall","Text Similarity","Avatar CNN"], rows, [5.5, 2.5, 2.8, 2.5])
+        doc.add_paragraph()
+
+    # ── Section 7: Cross-Platform ──────────────────────────────────────────
+    if cp:
+        add_section(doc, 7, "Cross-Platform Benchmark")
+        add_body(doc, "Screenshot-only detection across platforms TrapNet was not specifically trained on.")
+        rows = [[v["platform"], pct(v["f1"]), pct(v["precision"]), pct(v["recall"]), f"{v['comments_extracted']}/{v['true_comments']}"] for _, v in cp.items()]
+        add_table(doc, ["Platform","F1","Precision","Recall","Extracted/True"], rows, [3.0, 2.0, 2.5, 2.5, 3.5])
+        doc.add_paragraph()
+
+    # ── Footer ───────────────────────────────────────────────────────────────
+    footer = doc.sections[0].footer
+    fp = footer.paragraphs[0]
+    fp.text = f"TrapNet Benchmark Report  ·  {now}  ·  All metrics verified against planted ground truth"
+    fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    for run in fp.runs:
+        run.font.size = Pt(8)
+        run.font.color.rgb = MUTED
+
+    buf = io.BytesIO()
+    doc.save(buf); buf.seek(0)
     from fastapi.responses import StreamingResponse as SR
     return SR(buf, media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
               headers={"Content-Disposition": 'attachment; filename="TrapNet_Report.docx"'})

@@ -687,6 +687,33 @@ const ScreenshotPanel: React.FC<{
             )}
           </div>
 
+          {/* Annotated Screenshots — red/green boxes drawn on the original image */}
+          {result.screenshots.some(sc => sc.preview_url) && (
+            <div className="rounded-2xl tn-card p-5 space-y-4">
+              <div>
+                <h3 className="text-sm font-bold tn-text-main">Annotated Screenshots</h3>
+                <p className="text-xs tn-text-muted mt-0.5">
+                  Red box + score = flagged as suspicious bot comment.
+                  Green box + score = looks like a genuine human comment.
+                </p>
+              </div>
+              <div className="grid grid-cols-1 gap-4">
+                {result.screenshots.filter(sc => sc.preview_url).map((sc, si) => (
+                  <div key={si}>
+                    <div className="text-xs font-semibold tn-text-muted mb-2">
+                      {sc.filename} — {sc.layout_type}
+                    </div>
+                    <AnnotatedScreenshot
+                      previewUrl={sc.preview_url!}
+                      comments={result.extracted_comments}
+                      screenshotName={sc.filename}
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Graph */}
           <div className="rounded-2xl tn-card p-5">
             <h3 className="text-sm font-bold tn-text-main">Hidden Bot Network Map</h3>
@@ -790,6 +817,90 @@ const ScreenshotPanel: React.FC<{
 };
 
 // ═══════════════════════════════════════════════════════════════════════════════
+// ── Annotated Screenshot ─────────────────────────────────────────────────────
+const AnnotatedScreenshot: React.FC<{
+  previewUrl: string;
+  comments: ScreenshotAnalysisResult['extracted_comments'];
+  screenshotName: string;
+}> = ({ previewUrl, comments, screenshotName }) => {
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    if (!previewUrl || !canvasRef.current) return;
+    const canvas = canvasRef.current;
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      const displayW = Math.min(720, img.naturalWidth);
+      const scale    = displayW / img.naturalWidth;
+      const displayH = img.naturalHeight * scale;
+      canvas.width  = displayW;
+      canvas.height = displayH;
+      const ctx = canvas.getContext('2d')!;
+      ctx.drawImage(img, 0, 0, displayW, displayH);
+
+      const mine = comments.filter(c =>
+        c.screenshot_name === screenshotName || screenshotName === ''
+      );
+
+      mine.forEach(c => {
+        if (!c.bbox || c.bbox.length < 4) return;
+        const [bx1, by1, bx2, by2] = c.bbox.map(v => v * scale);
+        const rw = bx2 - bx1;
+        const rh = by2 - by1;
+        const score = Math.round(c.suspicious_score * 100);
+        const isBot = c.is_suspicious === 1;
+        const rectColor   = isBot ? '#ef4444' : '#10b981';
+        const fillColor   = isBot ? 'rgba(239,68,68,0.10)' : 'rgba(16,185,129,0.07)';
+        const badgeText   = isBot ? `⚠ ${score}%` : `✓ ${score}%`;
+
+        // Filled + stroked rectangle
+        ctx.lineWidth   = 2.5;
+        ctx.strokeStyle = rectColor;
+        ctx.fillStyle   = fillColor;
+        ctx.beginPath();
+        if (ctx.roundRect) ctx.roundRect(bx1, by1, rw, rh, 4);
+        else { ctx.rect(bx1, by1, rw, rh); }
+        ctx.fill();
+        ctx.stroke();
+
+        // Badge pill above the rectangle
+        ctx.font = 'bold 11px -apple-system, system-ui, sans-serif';
+        const tw   = ctx.measureText(badgeText).width;
+        const padX = 7, padY = 4;
+        const bw   = tw + padX * 2;
+        const bh   = 18;
+        const badgeX = Math.max(0, bx1);
+        const badgeY = Math.max(0, by1 - bh - 3);
+
+        ctx.fillStyle = rectColor;
+        ctx.beginPath();
+        if (ctx.roundRect) ctx.roundRect(badgeX, badgeY, bw, bh, 4);
+        else { ctx.rect(badgeX, badgeY, bw, bh); }
+        ctx.fill();
+
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText(badgeText, badgeX + padX, badgeY + bh - padY);
+      });
+      setLoaded(true);
+    };
+    img.onerror = () => setLoaded(true);
+    img.src = previewUrl;
+  }, [previewUrl, comments, screenshotName]);
+
+  return (
+    <div className="rounded-xl overflow-hidden border border-[var(--border-card)]">
+      {!loaded && (
+        <div className="h-48 flex items-center justify-center text-xs tn-text-faint tn-subtle">
+          Rendering…
+        </div>
+      )}
+      <canvas ref={canvasRef} className="w-full h-auto block" style={{ display: loaded ? 'block' : 'none' }} />
+    </div>
+  );
+};
+
 // MAIN INVESTIGATE TAB
 // ═══════════════════════════════════════════════════════════════════════════════
 export const InvestigateTab: React.FC<Props> = (props) => {

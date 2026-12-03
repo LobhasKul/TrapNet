@@ -176,18 +176,20 @@ export const AccuracyTab: React.FC = () => {
 
       {/* ── Train vs Test ─────────────────────────────────────────────────── */}
       <section className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-        <div className="rounded-2xl tn-card p-6">
+        {/* Make both columns full height so they always match */}
+        <div className="rounded-2xl tn-card p-6 flex flex-col">
           <SectionHeader
             title="Train vs Test — Overfitting Gap"
             subtitle="A large gap means the model memorized training data. Under 5% is healthy."
           />
-          <div className="space-y-3">
+          {/* flex-1 pushes the rows to fill the card height evenly */}
+          <div className="flex flex-col gap-3 flex-1">
             {gapData.map(row => {
               const gap = Math.abs(row.Train - row.Test);
               const gapColor = gap < 2 ? '#059669' : gap < 5 ? '#d97706' : '#e11d48';
               return (
-                <div key={row.name} className="rounded-xl tn-subtle p-3.5">
-                  <div className="flex items-center justify-between mb-3">
+                <div key={row.name} className="rounded-xl tn-subtle p-3.5 flex flex-col gap-2">
+                  <div className="flex items-center justify-between">
                     <span className="text-sm font-semibold tn-text-main">{row.name}</span>
                     <span
                       className="rounded-full px-2.5 py-0.5 text-[10px] font-bold border"
@@ -197,8 +199,8 @@ export const AccuracyTab: React.FC = () => {
                     </span>
                   </div>
 
-                  {/* Train bar — full width of the card */}
-                  <div className="mb-2">
+                  {/* Train bar */}
+                  <div>
                     <div className="flex items-center justify-between text-[11px] mb-1">
                       <span className="tn-text-faint">Train</span>
                       <span className="font-bold tn-text-main">{row.Train}%</span>
@@ -211,7 +213,7 @@ export const AccuracyTab: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Test bar — full width of the card */}
+                  {/* Test bar */}
                   <div>
                     <div className="flex items-center justify-between text-[11px] mb-1">
                       <span className="tn-text-faint">Test</span>
@@ -230,13 +232,13 @@ export const AccuracyTab: React.FC = () => {
           </div>
         </div>
 
-        {/* Anti-overfitting */}
-        <div className="rounded-2xl tn-card p-6">
+        {/* Anti-overfitting — also full height */}
+        <div className="rounded-2xl tn-card p-6 flex flex-col">
           <SectionHeader
             title="Anti-Overfitting Measures Active"
             subtitle="These techniques stop the model from memorizing instead of learning."
           />
-          <div className="space-y-2">
+          <div className="flex flex-col gap-2 flex-1">
             {[
               { key: 'GNN weight decay',       val: od.regularization_active.gnn_weight_decay,    desc: 'Penalizes large neural network weights' },
               { key: 'GNN dropout (layer 1)',   val: od.regularization_active.gnn_dropout_layer1,  desc: 'Randomly disables 25% of neurons per step' },
@@ -247,7 +249,7 @@ export const AccuracyTab: React.FC = () => {
               { key: 'Fusion L2 penalty',       val: od.regularization_active.fusion_lr_C,         desc: 'Regularization on the final fusion model' },
               { key: 'Train / Val / Test split', val: od.regularization_active['train_val_test_split'], desc: 'Models never touch test data during training' },
             ].map(item => (
-              <div key={item.key} className="flex items-start gap-3 rounded-xl tn-subtle px-3.5 py-2.5">
+              <div key={item.key} className="flex items-start gap-3 rounded-xl tn-subtle px-3.5 py-2.5 flex-1">
                 <Zap className="h-3.5 w-3.5 text-teal-500 shrink-0 mt-0.5" />
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline justify-between gap-2">
