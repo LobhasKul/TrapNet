@@ -1,30 +1,62 @@
-# TrapNet — Simple-Words Voice Narration Script
+# TrapNet — Walkthrough Video Narration & Background-Audio Timing Script
 
 **Team:** EduSmashers (Leader: Devashree Bhadalkar)  
-**Tagline:** *"Where Deception Weaves a Web, We Cast the Net."*
-
-Read naturally in one continuous recording (`.ogg`, `.wav`, `.mp3`, or `.m4a`) with a **1.5-second pause** between each scene.
+**Tagline:** *"Where Deception Weaves a Web, We Cast the Net."*  
+**Total Duration:** `02:34.67` (10 scenes, 1280×840 @ 12 fps)  
+**Video Files Provided:**
+- Narrated Demo (with AI voiceover): `docs/TrapNet_Walkthrough_Demo.mp4`
+- Clean Video Without Voice (ready for adding background music / custom audio): `docs/TrapNet_Walkthrough_Clean_NoAudio.mp4`
 
 ---
 
-### Scene 1 · Intro *(Title Card)*
-> "Hello judges, good morning! From team **EduSmashers**, this is **TrapNet** — *Where Deception Weaves a Web, We Cast the Net.*  
-> Fake accounts, bot rings, and phishing emails are everywhere today. Usually, we only have screenshots, links, or suspicious emails to check. TrapNet turns them into clear, verified proof."
+## Scene-by-Scene Cue Sheet (Exact Timestamps)
 
-### Scene 2 · Automated Pipeline, Docker & Tests *(Terminal Screen)*
-> "Everything runs reproducibly in Python and Docker. All **10 automated tests** pass, running ablation studies, visual blur tests, mutation checks, and our **20-task Visual QA benchmark**, verified inside Docker via GitHub Actions."
+### Scene 01 — 01 · Team & Tagline (`00:00.00` → `00:17.33`)
+- **On-Screen Caption:** EduSmashers presents TrapNet: "Where Deception Weaves a Web, We Cast the Net."
+- **Narration / Script:**
+  > Hello judges, welcome from Team EduSmashers! This is TrapNet — Where Deception Weaves a Web, We Cast the Net. TrapNet turns social media screenshots, public profile links, and suspicious emails into ground-truth-verified evidence.
 
-### Scene 3 · Benchmark & Overview *(KPI Cards & Ladder Chart)*
-> "On **Benchmark and Overview**, TrapNet scores **100 percent** finding bot groups, bridge accounts, and fake lookalikes, and catches **100 percent** of spam from simple copy-paste up to subtle disguised comments."
+### Scene 02 — 02 · Pipeline & Docker (`00:17.33` → `00:35.50`)
+- **On-Screen Caption:** Automated ablation, 20-task Visual QA benchmark, mutation check & 10/10 pytest pass inside Docker CI.
+- **Narration / Script:**
+  > Everything runs reproducibly in Python and Docker. Our automated evaluation runs modality ablation, blur stress tests, mutation sanity checks, and twenty verifiable Visual QA tasks, with all ten pytest checks passing cleanly in Docker CI.
 
-### Scene 4 · Strengths, Blur Weaknesses & Gemini VLM Benchmark *(Ablation + VLM Chart)*
-> "Here are our model findings. Images alone only catch **16.7 percent** of bots, while combining vision, text, and graph data reaches **100 percent**. Against **Gemini 3.5 Flash-Lite** on **20 visual questions**, Gemini scores **80 percent** overall and **100 percent** on clean profiles and phishing emails—while under heavy `0.6x` blur, text reading breaks for TrapNet and drops Gemini down to **20 percent**, while our Avatar CNN keeps **97.8 percent** similarity."
+### Scene 03 — 03 · Overview & 4-Format Exports (`00:35.50` → `00:50.08`)
+- **On-Screen Caption:** Dynamic Live Investigations Activity bar + PDF, Word (.docx), Excel (.xlsx) & JSON downloads.
+- **Narration / Script:**
+  > On Overview, every ground-truth score sits beside a live SQLite Investigations tracker that updates whenever you run a scan, along with one-click benchmark exports in PDF, Word, Excel, and JSON.
 
-### Scene 5 · Live Instagram & Email Fraud Check *(Profile & Email Screens)*
-> "In **Profile Link Analyzer**, pasting `@virat.kohli` fetches public stats safely without breaking login walls—**270 million** followers and **Safe**. We also added an **Email Fraud Analyzer** that catches brand spoofing, fake KYC scams, and phishing links right from text or inbox screenshots."
+### Scene 04 — 04 · Dynamic Accuracy Audit (`00:50.08` → `01:03.17`)
+- **On-Screen Caption:** Accuracy tracks Live Verdicts by Tool and recalculates Human-Verified Field Accuracy (100% 2/2).
+- **Narration / Script:**
+  > The Accuracy tab updates dynamically too, charting your live screenshot, profile, and email verdicts and letting analysts mark each prediction Accurate or Wrong to compute real-time field accuracy.
 
-### Scene 6 · Real Instagram Screenshots *(Screenshot Lab)*
-> "In **Screenshot-to-Graph Lab**, we test **4 real Instagram screenshots**. TrapNet reads **34 comments** from **25 accounts**, catches **10** repeated emoji spam bursts, and groups **2** bot clusters automatically."
+### Scene 05 — 05 · Visual QA & Email GeoIP (`01:03.17` → `01:21.25`)
+- **On-Screen Caption:** 20-task Gemini VLM benchmark (80% vs 60%) + SMTP Relay & Server Geolocation in Check an Email.
+- **Narration / Script:**
+  > Our twenty-task Visual QA benchmark compares Gemini 3.5 Flash-Lite against offline TrapNet across clean and blurry screenshots, while Email Check uncovers brand spoofing, SPF or DMARC failures, and mail-server geolocation like Delhi, India.
 
-### Scene 7 · Interactive Network Graph & Closing *(Network Explorer + Closing Card)*
-> "Finally, **Network Explorer** maps all **306 accounts** interactively so anyone can inspect bots, impersonators, and bridge accounts with exact proof. All source code, Docker CI, and results live on `github.com/LobhasKul/TrapNet`. Thank you so much for watching!"
+### Scene 06 — 06 · Live Instagram URL (`01:21.25` → `01:39.17`)
+- **On-Screen Caption:** Profile Link Analyzer fetches live public Instagram (@virat.kohli: 270M followers, SAFE).
+- **Narration / Script:**
+  > In Profile Link Analyzer, pasting any public Instagram URL like Virat Kohli fetches live un-gated OpenGraph stats without bypassing login walls, caching his real avatar for CNN verification and reporting two hundred seventy million followers as Safe.
+
+### Scene 07 — 07 · Screenshot Grid & Lab (`01:39.17` → `01:53.17`)
+- **On-Screen Caption:** Compact 3-column Annotated Screenshots grid + lightbox zoom + 3-zone Hidden Bot Network Map.
+- **Narration / Script:**
+  > In Scan Screenshots, TrapNet shows all annotated screenshots at a glance in a clean thumbnail grid with click-to-zoom, separating flagged bots, attacked target posts, and genuine users into a clear network map.
+
+### Scene 08 — 08 · Zero-Telemetry Attribution (`01:53.17` → `02:10.08`)
+- **On-Screen Caption:** Core Novelty: Visual DNA, Language DNA, Location & Region Clues, and Graph Ring Reconstruction.
+- **Narration / Script:**
+  > Our core novelty is Zero-Telemetry Attribution. Even after social apps strip private device metadata, TrapNet identifies fake rings using perceptual image hashes, language DNA, regional location clues, and graph co-activity.
+
+### Scene 09 — 09 · Cluster Network Map (`02:10.08` → `02:22.83`)
+- **On-Screen Caption:** Symmetrical Cluster Map organizes 306 accounts into 4 Bot Rings, Bridges, Impersonators & Organic grid.
+- **Narration / Script:**
+  > Network Explorer organizes all three hundred six accounts into four uniform Bot Rings, centered Bridges and Impersonators, and a clean Organic community with instant one-hop isolation.
+
+### Scene 10 — 10 · Summary & GitHub (`02:22.83` → `02:34.67`)
+- **On-Screen Caption:** EduSmashers | Track 2 Deliverables verified at github.com/LobhasKul/TrapNet.
+- **Narration / Script:**
+  > TrapNet delivers a Docker-verified pipeline, frontier Gemini VLM and ablation findings, and a full multimodal web platform. Thank you for watching!
