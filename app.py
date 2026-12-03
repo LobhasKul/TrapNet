@@ -22,6 +22,7 @@ from pydantic import BaseModel, Field
 from trapnet.case_store import CaseStore
 from trapnet.email_analyzer import analyze_email, list_email_presets
 from trapnet.evaluate import evaluate_predictions
+from trapnet.image_forensics import extract_image_forensics
 from trapnet.pipeline import TrapNetModel
 from trapnet.profile_analyzer import analyze_profile_link
 
@@ -1119,6 +1120,21 @@ async def _stage_screenshots(
     return input_paths, filenames, preview_urls
 
 
+def _attach_screenshot_forensics(
+    result: dict[str, Any],
+    input_paths: list[Path],
+    filenames: list[str],
+    preview_urls: list[str],
+) -> None:
+    for idx, sc in enumerate(result["screenshots"]):
+        sc["preview_url"] = preview_urls[idx] if idx < len(preview_urls) else ""
+    ocr_texts = [c.get("text", "") for c in result.get("extracted_comments", [])] + [
+        (sc.get("post_text", "") + " " + ((sc.get("profile") or {}).get("bio", "")))
+        for sc in result.get("screenshots", [])
+    ]
+    result["forensics"] = extract_image_forensics(input_paths, filenames=filenames, ocr_texts=ocr_texts)
+
+
 @app.post("/api/analyze-screenshots", tags=["Screenshot Lab"])
 async def analyze_screenshots_endpoint(
     files: list[UploadFile] = File(default=[]),
@@ -1127,8 +1143,7 @@ async def analyze_screenshots_endpoint(
     model = get_model()
     input_paths, filenames, preview_urls = await _stage_screenshots(files, sample_paths)
     result = model.analyze_screenshots(input_paths, filenames=filenames)
-    for idx, sc in enumerate(result["screenshots"]):
-        sc["preview_url"] = preview_urls[idx] if idx < len(preview_urls) else ""
+    _attach_screenshot_forensics(result, input_paths, filenames, preview_urls)
     return result
 
 
@@ -1153,8 +1168,7 @@ async def analyze_screenshots_stream(
                 {"type": "progress", "step": "init", "progress": 5, "message": "Staged screenshots, initializing pipeline..."},
             )
             res = model.analyze_screenshots(input_paths, filenames=filenames, progress_cb=_cb)
-            for idx, sc in enumerate(res["screenshots"]):
-                sc["preview_url"] = preview_urls[idx] if idx < len(preview_urls) else ""
+            _attach_screenshot_forensics(res, input_paths, filenames, preview_urls)
             loop.call_soon_threadsafe(queue.put_nowait, {"type": "complete", "progress": 100, "data": res})
         except Exception as exc:
             loop.call_soon_threadsafe(queue.put_nowait, {"type": "error", "detail": str(exc)})
@@ -1287,7 +1301,7 @@ async def analyze_profile_endpoint(
 
     manual_contents = [ln.strip() for ln in contents_text.splitlines() if ln.strip()] if contents_text.strip() else None
 
-    return analyze_profile_link(
+    res = analyze_profile_link(
         model=model,
         url=url,
         manual_followers=_opt_int(followers),
@@ -1297,6 +1311,15 @@ async def analyze_profile_endpoint(
         manual_contents=manual_contents,
         screenshot_paths=saved_shots or None,
     )
+    ocr_texts = [bio, contents_text] + [it.get("text", "") for it in res.get("content_analysis", {}).get("items", [])]
+    res["image_forensics"] = extract_image_forensics(saved_shots, ocr_texts=ocr_texts)
+    low_blob = f"{bio} {res.get('bio', '')} {res.get('access_notice', '')}".lower()
+    res["is_likely_private_or_gated"] = bool(
+        res.get("access_notice")
+        or "private" in low_blob
+        or (res["stats"]["posts_count"] == 0 and res["content_analysis"]["content_count"] == 0)
+    )
+    return res
 
 
 @app.get("/api/email-presets", tags=["Email Fraud Analyzer"])
@@ -1311,6 +1334,7 @@ async def analyze_email_endpoint(
     display_name: str = Form(default=""),
     subject: str = Form(default=""),
     body: str = Form(default=""),
+    raw_headers: str = Form(default=""),
     files: list[UploadFile] = File(default=[]),
 ) -> dict[str, Any]:
     """Analyze an email (sender, subject, body, links & optional email screenshot) for phishing & fraud."""
@@ -1330,6 +1354,7 @@ async def analyze_email_endpoint(
         display_name=display_name,
         subject=subject,
         body=body,
+        raw_headers=raw_headers,
         screenshot_paths=saved_shots or None,
     )
 

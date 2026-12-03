@@ -1,5 +1,46 @@
 export type TabId = 'overview' | 'accuracy' | 'investigate' | 'datasets' | 'network' | 'forensics' | 'generator';
 
+export interface ImageForensicsReport {
+  files: Array<{
+    filename: string;
+    format?: string;
+    dimensions?: string;
+    bytes?: number;
+    sha256_short?: string;
+    dhash?: string;
+    exif_present: boolean;
+    device?: string | null;
+    software?: string | null;
+    captured_at?: string | null;
+    gps_coordinates?: { lat: number; lon: number } | null;
+    gps_status?: string;
+    error?: string;
+  }>;
+  locale_clues: {
+    phone_country_clues: string[];
+    currency_locale_clues: string[];
+    timestamp_clues: string[];
+  };
+  privacy_bounds: Array<{
+    signal: string;
+    extractable: string;
+    detail: string;
+  }>;
+}
+
+export interface HeaderNetworkAudit {
+  headers_provided: boolean;
+  relay_ips: Array<{ ip: string; scope: string }>;
+  x_originating_ip: string;
+  return_path: string;
+  auth_results: {
+    spf: string;
+    dkim: string;
+    dmarc: string;
+  };
+  sender_domain_resolved_ips: string[];
+}
+
 export interface EmailAnalysisResult {
   sender_email: string;
   display_name: string;
@@ -35,6 +76,8 @@ export interface EmailAnalysisResult {
   }>;
   ocr_layouts_used: string[];
   findings: string[];
+  header_network_audit?: HeaderNetworkAudit;
+  image_forensics?: ImageForensicsReport;
 }
 
 export interface ProfileAnalysisResult {
@@ -85,6 +128,8 @@ export interface ProfileAnalysisResult {
   } | null;
   ocr_layouts_used: string[];
   findings: string[];
+  image_forensics?: ImageForensicsReport;
+  is_likely_private_or_gated?: boolean;
 }
 
 export interface BinaryMetric {
@@ -266,6 +311,7 @@ export interface ScreenshotAnalysisResult {
     flagged_accounts: number;
     clusters_found: number;
   };
+  forensics?: ImageForensicsReport;
 }
 
 export interface CrossPlatformEntry {

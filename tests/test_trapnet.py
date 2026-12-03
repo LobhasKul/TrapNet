@@ -293,17 +293,27 @@ def test_email_fraud_analyzer_endpoint():
     assert r_legit.status_code == 200
     assert r_legit.json()["verdict"]["safety"] == "SAFE"
 
-    # 3) Email screenshot OCR analysis
+    # 3) Email screenshot OCR + raw SMTP header extraction
     em_shot = ROOT / "TrapNet_CrossPlatform" / "email" / "images" / "email_phish_00.png"
     assert em_shot.exists()
+    sample_hdr = (
+        "Return-Path: <bounce@paypa1-verify.xyz>\n"
+        "Authentication-Results: mx.google.com; spf=fail smtp.mailfrom=paypa1-verify.xyz; dmarc=fail\n"
+        "Received: from mail.paypa1-verify.xyz (198.51.100.42) by mx.example.com"
+    )
     with open(em_shot, "rb") as f:
         r_ocr = client.post(
             "/api/analyze-email",
-            data={"sender_email": "", "subject": "", "body": ""},
+            data={"sender_email": "", "subject": "", "body": "", "raw_headers": sample_hdr},
             files=[("files", ("email_phish_00.png", f, "image/png"))],
         )
     assert r_ocr.status_code == 200
-    assert r_ocr.json()["verdict"]["safety"] == "UNSAFE"
+    d_ocr = r_ocr.json()
+    assert d_ocr["verdict"]["safety"] == "UNSAFE"
+    assert any(r["ip"] == "198.51.100.42" for r in d_ocr["header_network_audit"]["relay_ips"])
+    assert d_ocr["header_network_audit"]["auth_results"]["spf"] == "fail"
+    assert len(d_ocr["image_forensics"]["files"]) == 1
+    assert d_ocr["image_forensics"]["files"][0]["dhash"]
 
 
 def test_visual_qa_tasks_and_vlm_report():

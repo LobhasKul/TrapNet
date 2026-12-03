@@ -20,7 +20,10 @@ import {
   Globe,
   Link2,
   Loader2,
+  Lock,
   Mail,
+  MapPin,
+  Maximize2,
   Play,
   ShieldAlert,
   ShieldCheck,
@@ -31,6 +34,7 @@ import {
 } from 'lucide-react';
 import type {
   EmailAnalysisResult,
+  ImageForensicsReport,
   ProfileAnalysisResult,
   SampleItem,
   ScreenshotAnalysisResult,
@@ -38,6 +42,66 @@ import type {
 
 // ── helpers ───────────────────────────────────────────────────────────────────
 const pct = (v: number) => `${(v * 100).toFixed(1)}%`;
+
+const ImageForensicsCard: React.FC<{ forensics?: ImageForensicsReport; title?: string }> = ({ forensics, title }) => {
+  if (!forensics) return null;
+  const { files, locale_clues, privacy_bounds } = forensics;
+  const hasLocale =
+    locale_clues.phone_country_clues.length > 0 ||
+    locale_clues.currency_locale_clues.length > 0 ||
+    locale_clues.timestamp_clues.length > 0;
+
+  return (
+    <div className="rounded-xl tn-card p-5 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2 text-sm font-bold tn-text-main">
+          <MapPin className="h-4 w-4 text-teal-600" />
+          {title || 'Image EXIF Metadata, Fingerprints, Location Clues & Privacy Scope'}
+        </div>
+        <span className="text-[11px] tn-text-faint">Honest technical boundaries — no hidden tracking</span>
+      </div>
+
+      {files.length > 0 && (
+        <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
+          {files.map((f, idx) => (
+            <div key={idx} className="rounded-lg tn-subtle p-3 text-xs space-y-1">
+              <div className="font-semibold tn-text-main truncate">{f.filename}</div>
+              <div className="font-mono text-[11px] tn-text-muted">
+                {f.format || 'IMG'} · {f.dimensions || '—'} · SHA256:{f.sha256_short || '—'} · dHash:{f.dhash || '—'}
+              </div>
+              <div className="text-[11px] tn-text-muted">
+                EXIF: {f.exif_present ? `${f.device || 'Device n/a'} · ${f.software || 'Software n/a'} · ${f.captured_at || ''}` : 'None (stripped by platform/screenshot tool)'}
+              </div>
+              <div className={`text-[11px] font-medium ${f.gps_coordinates ? 'text-emerald-700' : 'tn-text-faint'}`}>
+                {f.gps_status}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {hasLocale && (
+        <div className="rounded-lg border border-teal-200 bg-teal-50/70 p-3 text-xs text-teal-900 space-y-1">
+          <div className="font-bold">OCR-Extracted Region &amp; Timing Clues</div>
+          <div className="flex flex-wrap gap-3 text-[11px]">
+            {locale_clues.phone_country_clues.length > 0 && <span>Phone prefix: <strong>{locale_clues.phone_country_clues.join(', ')}</strong></span>}
+            {locale_clues.currency_locale_clues.length > 0 && <span>Currency: <strong>{locale_clues.currency_locale_clues.join(', ')}</strong></span>}
+            {locale_clues.timestamp_clues.length > 0 && <span>Timestamps: <strong>{locale_clues.timestamp_clues.slice(0, 6).join(', ')}</strong></span>}
+          </div>
+        </div>
+      )}
+
+      <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
+        {privacy_bounds.map((b, i) => (
+          <div key={i} className="rounded-lg tn-subtle p-3 text-[11px] space-y-0.5">
+            <div className="font-bold tn-text-main">{b.signal}: <span className="text-teal-700">{b.extractable}</span></div>
+            <div className="tn-text-faint leading-relaxed">{b.detail}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
 
 type SubTab = 'profile' | 'email' | 'screenshot';
 
@@ -181,6 +245,14 @@ const ProfilePanel: React.FC = () => {
           </div>
         </details>
 
+        {/* Private account guidance tip */}
+        <div className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50/70 px-3 py-2 text-[11px] text-amber-900">
+          <Lock className="h-3.5 w-3.5 shrink-0 mt-0.5 text-amber-600" />
+          <span>
+            <strong>Private fake account?</strong> Platforms hide private posts behind login walls, so upload a screenshot of their visible profile card (handle, follower/following counts, avatar, bio) under <em>Manual stats &amp; screenshots</em> below — and upload screenshots of their public comments on other posts in <strong>Scan Screenshots</strong>.
+          </span>
+        </div>
+
         {error && <div className="rounded-lg border border-rose-300 bg-rose-50 px-3 py-2 text-xs text-rose-700">{error}</div>}
       </div>
 
@@ -191,6 +263,14 @@ const ProfilePanel: React.FC = () => {
             <div className="flex gap-2.5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-800">
               <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5 text-amber-600" />
               <div><strong>{report.data_source} notice:</strong> {report.access_notice}</div>
+            </div>
+          )}
+          {report.is_likely_private_or_gated && !report.access_notice && (
+            <div className="flex gap-2.5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-800">
+              <Lock className="h-4 w-4 shrink-0 mt-0.5 text-amber-600" />
+              <div>
+                <strong>Private / Limited Profile Strategy:</strong> TrapNet still checks handle homoglyph impersonation, follower/following farm ratios, bio links, and avatar CNN reuse without bypassing login controls. For hidden accounts posting spam elsewhere, upload screenshots of those public comments in <strong>Scan Screenshots</strong>.
+              </div>
             </div>
           )}
 
@@ -285,6 +365,8 @@ const ProfilePanel: React.FC = () => {
               }
             </div>
           </div>
+
+          <ImageForensicsCard forensics={report.image_forensics} />
         </div>
       )}
     </div>
@@ -301,6 +383,7 @@ const EmailPanel: React.FC = () => {
   const [displayName, setDisplayName] = useState('PayPal Security Team');
   const [subject, setSubject] = useState('URGENT: Your account is suspended within 24 hours');
   const [body, setBody] = useState('Action required immediately. Unauthorized login detected. Verify your identity at http://paypa1-verify.xyz/login to prevent account lock.');
+  const [rawHeaders, setRawHeaders] = useState('');
   const [files, setFiles] = useState<File[]>([]);
   const [presets, setPresets] = useState<EmailPreset[]>([]);
   const [loading, setLoading] = useState(false);
@@ -319,6 +402,7 @@ const EmailPanel: React.FC = () => {
       fd.append('display_name', override?.display_name ?? displayName);
       fd.append('subject', override?.subject ?? subject);
       fd.append('body', override?.body ?? body);
+      fd.append('raw_headers', override ? '' : rawHeaders);
       if (!override) files.forEach(f => fd.append('files', f));
       const res = await fetch('/api/analyze-email', { method: 'POST', body: fd });
       const data = await res.json();
@@ -387,6 +471,15 @@ const EmailPanel: React.FC = () => {
             placeholder="Paste the full email text and any links..."
             className="mt-1 w-full rounded-lg px-3 py-2 tn-subtle tn-text-main text-xs focus:outline-none focus:ring-2 focus:ring-teal-400" />
         </label>
+
+        <details className="rounded-xl tn-subtle p-3">
+          <summary className="cursor-pointer text-xs font-semibold tn-text-muted">
+            Raw Email Headers (optional — extract SMTP relay IPs &amp; SPF/DKIM/DMARC auth)
+          </summary>
+          <textarea rows={3} value={rawHeaders} onChange={e => setRawHeaders(e.target.value)}
+            placeholder="Paste raw Received:, Authentication-Results:, Return-Path: headers..."
+            className="mt-2 w-full rounded-lg px-3 py-2 tn-card tn-text-main font-mono text-[11px] focus:outline-none focus:ring-2 focus:ring-teal-400" />
+        </details>
 
         <div className="flex flex-wrap items-center justify-between gap-2">
           {error ? <div className="rounded-lg border border-rose-300 bg-rose-50 px-3 py-2 text-xs text-rose-700">{error}</div> : <div />}
@@ -477,6 +570,52 @@ const EmailPanel: React.FC = () => {
               }
             </div>
           </div>
+
+          {report.header_network_audit && (
+            <div className="rounded-xl tn-card p-5 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-sm font-bold tn-text-main">
+                  <Globe className="h-4 w-4 text-teal-600" />
+                  Mail Server IP, Auth &amp; DNS Origin Audit
+                </div>
+                <div className="flex flex-wrap gap-1.5 text-[10px] font-bold">
+                  {(['spf', 'dkim', 'dmarc'] as const).map(k => {
+                    const st = report.header_network_audit!.auth_results[k];
+                    const cls = st === 'pass'
+                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                      : st === 'fail'
+                      ? 'bg-rose-50 text-rose-600 border-rose-200'
+                      : 'tn-pill tn-text-muted';
+                    return (
+                      <span key={k} className={`rounded-full border px-2 py-0.5 uppercase ${cls}`}>
+                        {k}: {st}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+              <div className="grid grid-cols-1 gap-2 md:grid-cols-2 text-xs">
+                <div className="rounded-lg tn-subtle p-3">
+                  <div className="text-[11px] font-semibold tn-text-faint uppercase">Sender Domain Resolved IPs (DNS)</div>
+                  <div className="font-mono mt-1 tn-text-main">
+                    {report.header_network_audit.sender_domain_resolved_ips.length > 0
+                      ? report.header_network_audit.sender_domain_resolved_ips.join(', ')
+                      : 'No active public A-record resolved'}
+                  </div>
+                </div>
+                <div className="rounded-lg tn-subtle p-3">
+                  <div className="text-[11px] font-semibold tn-text-faint uppercase">SMTP Relay IPs (From Raw Headers)</div>
+                  <div className="font-mono mt-1 tn-text-main">
+                    {report.header_network_audit.relay_ips.length > 0
+                      ? report.header_network_audit.relay_ips.map(r => `${r.ip} (${r.scope})`).join(' · ')
+                      : 'Paste raw headers above to trace sending relay IPs'}
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          <ImageForensicsCard forensics={report.image_forensics} />
         </div>
       )}
     </div>
@@ -505,6 +644,7 @@ const ScreenshotPanel: React.FC<{
   const [saveNotice, setSaveNotice] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const cyRef = useRef<HTMLDivElement | null>(null);
+  const cyInstanceRef = useRef<cytoscape.Core | null>(null);
 
   const loadCases = () => {
     fetch('/api/cases').then(r => r.json()).then(d => setSavedCases(d.cases || [])).catch(() => {});
@@ -563,16 +703,34 @@ const ScreenshotPanel: React.FC<{
     ];
     const cy = cytoscape({
       container: cyRef.current, elements,
-      layout: { name: 'cose', animate: false, nodeRepulsion: () => 14000, idealEdgeLength: () => 105, padding: 28 } as never,
+      layout: { name: 'cose', animate: false, nodeRepulsion: () => 24000, idealEdgeLength: () => 125, padding: 36 } as never,
+      wheelSensitivity: 0.25,
       style: [
-        { selector: 'node', style: { label: 'data(label)', color: '#0c2326', 'font-size': 10, 'font-weight': 600, 'text-valign': 'top', 'text-margin-y': -6, width: 22, height: 22, 'background-color': '#0d9488', 'border-width': 2, 'border-color': '#ffffff' } },
-        { selector: 'node[flagged = 1]', style: { 'background-color': '#f43f5e', width: 26, height: 26 } },
-        { selector: 'node[kind = "post"]', style: { 'background-color': '#6366f1', shape: 'round-rectangle', width: 28, height: 24 } },
-        { selector: 'edge', style: { width: 1.5, 'line-color': '#94a3b8', opacity: 0.45, 'curve-style': 'bezier' } },
-        { selector: 'edge[etype = "text_similarity"], edge[etype = "co_burst"]', style: { width: 2.2, 'line-color': '#f97316', opacity: 0.85 } },
+        {
+          selector: 'node',
+          style: {
+            label: 'data(label)', color: '#0c2326', 'font-size': 10, 'font-weight': 700,
+            'text-valign': 'top', 'text-margin-y': -6,
+            'text-background-color': '#ffffff', 'text-background-opacity': 0.88, 'text-background-padding': '2px',
+            width: 24, height: 24, 'background-color': '#0d9488', 'border-width': 2, 'border-color': '#ffffff',
+          },
+        },
+        { selector: 'node[flagged = 1]', style: { 'background-color': '#f43f5e', shape: 'round-rectangle', width: 28, height: 28 } },
+        { selector: 'node[kind = "post"]', style: { 'background-color': '#6366f1', shape: 'diamond', width: 32, height: 32 } },
+        { selector: 'edge', style: { width: 1.5, 'line-color': '#94a3b8', opacity: 0.40, 'curve-style': 'bezier' } },
+        { selector: 'edge[etype = "text_similarity"], edge[etype = "co_burst"]', style: { width: 2.5, 'line-color': '#f97316', opacity: 0.90, 'line-style': 'dashed', 'line-dash-pattern': [5, 3] } },
       ],
     });
-    return () => cy.destroy();
+    cy.on('tap', 'node', evt => {
+      const hood = evt.target.closedNeighborhood();
+      cy.elements().style('opacity', 0.14);
+      hood.style('opacity', 1);
+    });
+    cy.on('tap', evt => {
+      if (evt.target === cy) cy.elements().style('opacity', '');
+    });
+    cyInstanceRef.current = cy;
+    return () => { cy.destroy(); cyInstanceRef.current = null; };
   }, [result]);
 
   const handleSave = async () => {
@@ -716,17 +874,24 @@ const ScreenshotPanel: React.FC<{
 
           {/* Graph */}
           <div className="rounded-2xl tn-card p-5">
-            <h3 className="text-sm font-bold tn-text-main">Hidden Bot Network Map</h3>
-            <p className="mt-1 mb-3 text-xs tn-text-muted">
-              This map shows how the accounts in this screenshot are connected.
-              Accounts that posted similar comments at similar times are linked together — that pattern reveals coordination.
-            </p>
-            <div className="flex flex-wrap gap-4 mb-3 text-[11px]">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 className="text-sm font-bold tn-text-main">Hidden Bot Network Map</h3>
+                <p className="mt-1 text-xs tn-text-muted">
+                  Orange dashed lines connect accounts posting identical/burst spam around the purple post node. Click any account to isolate its links.
+                </p>
+              </div>
+              <button type="button" onClick={() => { cyInstanceRef.current?.elements().style('opacity', ''); cyInstanceRef.current?.fit(undefined, 32); }}
+                className="inline-flex items-center gap-1 rounded-lg tn-pill px-2.5 py-1.5 text-xs font-medium tn-text-main cursor-pointer">
+                <Maximize2 className="h-3.5 w-3.5" /> Fit Map
+              </button>
+            </div>
+            <div className="flex flex-wrap gap-4 my-3 text-[11px]">
               {[
-                { color: '#f43f5e', shape: 'rounded-full', label: 'Suspicious / bot account' },
+                { color: '#f43f5e', shape: 'rounded-sm',   label: 'Suspicious / bot account' },
                 { color: '#0d9488', shape: 'rounded-full', label: 'Looks organic / safe' },
-                { color: '#6366f1', shape: 'rounded-sm',   label: 'Post node' },
-                { color: '#f97316', shape: 'rounded',      label: 'Coordinated link (suspicious)' },
+                { color: '#6366f1', shape: 'rotate-45',    label: 'Post node' },
+                { color: '#f97316', shape: 'rounded',      label: 'Coordinated link (dashed)' },
               ].map(({ color, shape, label }) => (
                 <span key={label} className="flex items-center gap-1.5 tn-text-muted">
                   <span className={`inline-block h-3 w-3 ${shape}`} style={{ backgroundColor: color }} />
@@ -734,8 +899,10 @@ const ScreenshotPanel: React.FC<{
                 </span>
               ))}
             </div>
-            <div ref={cyRef} className="h-72 w-full rounded-xl tn-subtle" />
+            <div ref={cyRef} className="h-96 w-full rounded-xl tn-subtle" />
           </div>
+
+          <ImageForensicsCard forensics={result.forensics} />
 
           {/* Comments table */}
           <div className="rounded-xl tn-card p-5">

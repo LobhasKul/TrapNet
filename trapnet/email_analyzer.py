@@ -11,6 +11,7 @@ from urllib.parse import urlparse
 import numpy as np
 import pandas as pd
 
+from trapnet.image_forensics import extract_image_forensics, inspect_email_headers_and_dns
 from trapnet.nlp_engine import handle_similarity, normalize_homoglyphs, text_stylometry
 from trapnet.pipeline import TrapNetModel
 from trapnet.vision_ocr import parse_screenshot
@@ -198,6 +199,7 @@ def analyze_email(
     display_name: str = "",
     subject: str = "",
     body: str = "",
+    raw_headers: str = "",
     screenshot_paths: list[Path] | None = None,
 ) -> dict[str, Any]:
     """Analyze an email (metadata/text + optional screenshot OCR) for phishing, fraud & spoofing."""
@@ -224,6 +226,8 @@ def analyze_email(
 
     full_text = "\n".join(p for p in (subject, body) if p).strip()
     sender_audit = _check_sender_brand_spoof(sender_email, display_name, subject, full_text)
+    header_network_audit = inspect_email_headers_and_dns(raw_headers, sender_audit["domain"])
+    image_forensics = extract_image_forensics(screenshot_paths or [], ocr_texts=[full_text] + ocr_lines)
     url_audits = _audit_email_urls(full_text, sender_audit["domain"])
 
     low = full_text.lower()
@@ -291,6 +295,10 @@ def analyze_email(
         findings.append(sender_audit["spoof_reason"])
     elif sender_audit["domain"]:
         findings.append(f"Sender domain '{sender_audit['domain']}' has no brand lookalike match (DNS active: {sender_audit['dns_resolves']}).")
+    if header_network_audit["auth_results"].get("spf") == "fail" or header_network_audit["auth_results"].get("dmarc") == "fail":
+        findings.append("Email authentication FAILED (SPF/DMARC fail in pasted headers — likely spoofed sender).")
+    if header_network_audit["relay_ips"]:
+        findings.append(f"Extracted {len(header_network_audit['relay_ips'])} SMTP relay IP(s) from pasted headers.")
     if urgency_hits:
         findings.append(f"Detected {len(urgency_hits)} urgency/account-lock coercion signal(s) in subject/body.")
     if financial_hits:
@@ -312,6 +320,8 @@ def analyze_email(
             "risk_score": round(overall_risk, 4),
         },
         "sender_audit": sender_audit,
+        "header_network_audit": header_network_audit,
+        "image_forensics": image_forensics,
         "content_signals": {
             "urgency_hits": len(urgency_hits),
             "financial_bait_hits": len(financial_hits),
