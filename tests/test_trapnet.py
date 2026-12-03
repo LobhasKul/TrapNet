@@ -183,6 +183,13 @@ def test_fastapi_and_case_store_endpoints():
     assert client.get(f"/api/cases/{cid}").status_code == 200
     assert client.delete(f"/api/cases/{cid}").status_code == 200
 
+    # Live investigation logging + feedback updates Overview and Accuracy dynamically
+    r_live = client.get("/api/live-activity")
+    assert r_live.status_code == 200
+    r_acc = client.get("/api/accuracy-comparison")
+    assert r_acc.status_code == 200
+    assert "live_investigations" in r_acc.json()
+
 
 def test_profile_link_analyzer_endpoint():
     client = TestClient(app)
@@ -314,6 +321,11 @@ def test_email_fraud_analyzer_endpoint():
     assert d_ocr["header_network_audit"]["auth_results"]["spf"] == "fail"
     assert len(d_ocr["image_forensics"]["files"]) == 1
     assert d_ocr["image_forensics"]["files"][0]["dhash"]
+    assert d_ocr["live_event_id"]
+    r_fb = client.post(f"/api/live-activity/{d_ocr['live_event_id']}/feedback", json={"is_correct": True})
+    assert r_fb.status_code == 200
+    assert r_fb.json()["verified_feedback_count"] >= 1
+    assert r_fb.json()["live_human_accuracy"] >= 0.5
 
 
 def test_visual_qa_tasks_and_vlm_report():

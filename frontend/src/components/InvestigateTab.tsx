@@ -207,12 +207,13 @@ interface Props {
   onSelectAllInstagram: () => void;
   onClear: () => void;
   autoRunSignal: number;
+  onInvestigated?: () => void;
 }
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // PROFILE PANEL
 // ═══════════════════════════════════════════════════════════════════════════════
-const ProfilePanel: React.FC = () => {
+const ProfilePanel: React.FC<{ onInvestigated?: () => void }> = ({ onInvestigated }) => {
   const [url, setUrl] = useState('https://instagram.com/zoenair');
   const [followers, setFollowers] = useState('');
   const [following, setFollowing] = useState('');
@@ -244,6 +245,7 @@ const ProfilePanel: React.FC = () => {
       const data = await res.json();
       if (!res.ok) throw new Error(data.detail || 'Failed');
       setReport(data);
+      onInvestigated?.();
     } catch (e) { setError(e instanceof Error ? e.message : 'Error'); }
     finally { setLoading(false); }
   };
@@ -458,7 +460,7 @@ const ProfilePanel: React.FC = () => {
 // ═══════════════════════════════════════════════════════════════════════════════
 interface EmailPreset { label: string; tag: string; sender_email: string; display_name: string; subject: string; body: string; }
 
-const EmailPanel: React.FC = () => {
+const EmailPanel: React.FC<{ onInvestigated?: () => void }> = ({ onInvestigated }) => {
   const [senderEmail, setSenderEmail] = useState('security-alert@paypa1-verify.xyz');
   const [displayName, setDisplayName] = useState('PayPal Security Team');
   const [subject, setSubject] = useState('URGENT: Your account is suspended within 24 hours');
@@ -488,6 +490,7 @@ const EmailPanel: React.FC = () => {
       const data = await res.json();
       if (!res.ok) throw new Error(data.detail || 'Failed');
       setReport(data);
+      onInvestigated?.();
     } catch (e) { setError(e instanceof Error ? e.message : 'Error'); }
     finally { setLoading(false); }
   };
@@ -714,7 +717,8 @@ const ScreenshotPanel: React.FC<{
   onSelectAllInstagram: () => void;
   onClear: () => void;
   autoRunSignal: number;
-}> = ({ samples, selectedSamples, onToggleSample, onSelectAllInstagram, onClear, autoRunSignal }) => {
+  onInvestigated?: () => void;
+}> = ({ samples, selectedSamples, onToggleSample, onSelectAllInstagram, onClear, autoRunSignal, onInvestigated }) => {
   const [uploadedFiles, setUploadedFiles] = useState<File[]>([]);
   const [loading, setLoading] = useState(false);
   const [progress, setProgress] = useState<{ pct: number; msg: string } | null>(null);
@@ -764,7 +768,7 @@ const ScreenshotPanel: React.FC<{
           if (!line.startsWith('data:')) continue;
           const ev = JSON.parse(line.slice(5).trim());
           if (ev.type === 'progress') setProgress({ pct: ev.progress, msg: ev.message });
-          else if (ev.type === 'complete') { setProgress({ pct: 100, msg: 'Done' }); setResult(ev.data); }
+          else if (ev.type === 'complete') { setProgress({ pct: 100, msg: 'Done' }); setResult(ev.data); onInvestigated?.(); }
           else if (ev.type === 'error') throw new Error(ev.detail);
         }
       }
@@ -1414,8 +1418,8 @@ export const InvestigateTab: React.FC<Props> = (props) => {
       </div>
 
       {/* Panel */}
-      {sub === 'profile'    && <ProfilePanel />}
-      {sub === 'email'      && <EmailPanel />}
+      {sub === 'profile'    && <ProfilePanel onInvestigated={props.onInvestigated} />}
+      {sub === 'email'      && <EmailPanel onInvestigated={props.onInvestigated} />}
       {sub === 'screenshot' && (
         <ScreenshotPanel
           samples={props.samples}
@@ -1424,6 +1428,7 @@ export const InvestigateTab: React.FC<Props> = (props) => {
           onSelectAllInstagram={props.onSelectAllInstagram}
           onClear={props.onClear}
           autoRunSignal={props.autoRunSignal}
+          onInvestigated={props.onInvestigated}
         />
       )}
     </div>

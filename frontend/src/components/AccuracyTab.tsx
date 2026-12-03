@@ -4,8 +4,9 @@ import {
   Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts';
 import {
-  Activity, AlertTriangle, CheckCircle2, Zap,
+  Activity, AlertTriangle, CheckCircle2, ThumbsDown, ThumbsUp, Zap,
 } from 'lucide-react';
+import type { LiveInvestigationSummary } from '../types';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 interface AccuracyData {
@@ -39,6 +40,7 @@ interface AccuracyData {
   };
   visual_degradation: Array<{ tier: string; ocr_comment_recall: number; ocr_text_similarity: number; avatar_embedding_cosine: number }>;
   dataset_contributions: Array<{ dataset: string; contribution: string; metric: string; value: number }>;
+  live_investigations?: LiveInvestigationSummary;
 }
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
@@ -73,7 +75,7 @@ function StatCard({ label, value, sub, color }: { label: string; value: string; 
 }
 
 // ── Main ─────────────────────────────────────────────────────────────────────
-export const AccuracyTab: React.FC = () => {
+export const AccuracyTab: React.FC<{ liveVersion?: number; onLiveChanged?: () => void }> = ({ liveVersion = 0, onLiveChanged }) => {
   const [data, setData] = useState<AccuracyData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -84,7 +86,20 @@ export const AccuracyTab: React.FC = () => {
       .then(setData)
       .catch(e => setError(e.message))
       .finally(() => setLoading(false));
-  }, []);
+  }, [liveVersion]);
+
+  const markFeedback = async (eventId: string, isCorrect: boolean) => {
+    const res = await fetch(`/api/live-activity/${eventId}/feedback`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ is_correct: isCorrect }),
+    });
+    if (res.ok) {
+      const updated = await res.json();
+      setData(prev => prev ? { ...prev, live_investigations: updated } : prev);
+      onLiveChanged?.();
+    }
+  };
 
   if (loading) return (
     <div className="rounded-2xl tn-card p-16 flex items-center justify-center gap-3 text-sm tn-text-muted">
@@ -97,7 +112,7 @@ export const AccuracyTab: React.FC = () => {
     </div>
   );
 
-  const { synthetic: syn, real_world: rw, overfitting_diagnostics: od, modality_ablation: ma, visual_degradation: vd, dataset_contributions: dc } = data;
+  const { synthetic: syn, real_world: rw, overfitting_diagnostics: od, modality_ablation: ma, visual_degradation: vd, dataset_contributions: dc, live_investigations: live } = data;
 
   const gapData = [
     { name: 'Bot Detection',   Train: +(syn.bot_cluster_f1 * 100).toFixed(1),  Test: +(syn.bot_cluster_f1_test * 100).toFixed(1) },
@@ -122,6 +137,96 @@ export const AccuracyTab: React.FC = () => {
 
   return (
     <div className="space-y-8">
+
+      {/* ── Live Investigations Field Accuracy (Updates dynamically) ────── */}
+      <section className="rounded-2xl tn-card p-6 space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="h-2.5 w-2.5 rounded-full bg-teal-500 animate-pulse" />
+              <h2 className="text-base font-bold tn-text-main">
+                Live Investigation Telemetry &amp; Field Accuracy ({live?.total_scans ?? 0} scans)
+              </h2>
+            </div>
+            <p className="text-xs tn-text-muted mt-0.5 leading-relaxed">
+              Updates automatically as you investigate profiles, emails, or screenshots. Mark any prediction Accurate / Wrong to compute your live field accuracy.
+            </p>
+          </div>
+          {live?.live_human_accuracy != null && (
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-right">
+              <div className="text-[10px] font-bold uppercase text-emerald-700">Human-Verified Field Accuracy</div>
+              <div className="text-xl font-black text-emerald-700">
+                {(live.live_human_accuracy * 100).toFixed(1)}% ({live.verified_correct_count}/{live.verified_feedback_count})
+              </div>
+            </div>
+          )}
+        </div>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <StatCard label="Live Scans" value={String(live?.total_scans ?? 0)}
+            sub={`${live?.screenshot_scans ?? 0} screenshot · ${live?.profile_scans ?? 0} profile · ${live?.email_scans ?? 0} email`} color="#0d9488" />
+          <StatCard label="Unsafe / Flagged" value={String(live?.verdict_counts.UNSAFE ?? 0)}
+            sub={`${live?.verdict_counts.CAUTION ?? 0} caution · ${live?.verdict_counts.SAFE ?? 0} safe`} color="#e11d48" />
+          <StatCard label="Avg Model Risk" value={`${((live?.mean_risk_score ?? 0) * 100).toFixed(1)}%`}
+            sub="Mean confidence across live checks" color="#6366f1" />
+          <StatCard label="Reviewed Accuracy"
+            value={live?.live_human_accuracy != null ? `${(live.live_human_accuracy * 100).toFixed(1)}%` : 'Pending'}
+            sub={live?.verified_feedback_count ? `${live.verified_feedback_count} scan(s) confirmed` : 'Confirm predictions below'} color="#059669" />
+        </div>
+
+        {live && live.total_scans > 0 && (
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
+            <div className="lg:col-span-5 rounded-xl tn-subtle p-4">
+              <div className="text-xs font-bold tn-text-main mb-2">Live Verdicts by Tool</div>
+              <div className="min-h-[190px]">
+                <ResponsiveContainer width="100%" height={190}>
+                  <BarChart data={live.by_tool} margin={{ top: 5, right: 8, left: -24, bottom: 0 }}>
+                    <CartesianGrid strokeDasharray="3 3" stroke="#e3ecea" />
+                    <XAxis dataKey="tool" stroke="#8aa5a7" fontSize={11} />
+                    <YAxis allowDecimals={false} stroke="#8aa5a7" fontSize={10} />
+                    <Tooltip contentStyle={TS} />
+                    <Legend wrapperStyle={{ fontSize: 11 }} />
+                    <Bar dataKey="SAFE" stackId="a" fill="#10b981" />
+                    <Bar dataKey="CAUTION" stackId="a" fill="#f59e0b" />
+                    <Bar dataKey="UNSAFE" stackId="a" fill="#f43f5e" radius={[4, 4, 0, 0]} />
+                  </BarChart>
+                </ResponsiveContainer>
+              </div>
+            </div>
+
+            <div className="lg:col-span-7 rounded-xl tn-subtle p-4 space-y-2 max-h-60 overflow-auto">
+              <div className="text-xs font-bold tn-text-main">Confirm Recent Verdicts (Live Ground Truth Feedback)</div>
+              {live.recent_events.map(ev => (
+                <div key={ev.event_id} className="flex flex-wrap items-center justify-between gap-2 rounded-lg tn-card px-3 py-2 text-xs">
+                  <div className="min-w-0 flex-1">
+                    <span className="uppercase text-[10px] font-bold tn-text-faint mr-2">{ev.kind}</span>
+                    <span className="font-mono font-semibold tn-text-main truncate">{ev.target}</span>
+                    <span className={`ml-2 rounded-full px-2 py-0.5 text-[10px] font-bold border ${
+                      ev.verdict === 'UNSAFE' ? 'bg-rose-50 text-rose-600 border-rose-200'
+                      : ev.verdict === 'CAUTION' ? 'bg-amber-50 text-amber-700 border-amber-200'
+                      : 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                    }`}>{ev.verdict} {Math.round(ev.risk_score * 100)}%</span>
+                  </div>
+                  <div className="flex items-center gap-1 shrink-0">
+                    <button type="button" onClick={() => markFeedback(ev.event_id, true)}
+                      className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[10px] font-bold border cursor-pointer ${
+                        ev.human_verified === 1 ? 'bg-emerald-600 text-white border-emerald-600' : 'tn-pill tn-text-muted hover:border-emerald-400'
+                      }`}>
+                      <ThumbsUp className="h-3 w-3" /> Accurate
+                    </button>
+                    <button type="button" onClick={() => markFeedback(ev.event_id, false)}
+                      className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[10px] font-bold border cursor-pointer ${
+                        ev.human_verified === 0 ? 'bg-rose-600 text-white border-rose-600' : 'tn-pill tn-text-muted hover:border-rose-400'
+                      }`}>
+                      <ThumbsDown className="h-3 w-3" /> Wrong
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </section>
 
       {/* ── Page header ─────────────────────────────────────────────────── */}
       <div className="rounded-2xl tn-card overflow-hidden">

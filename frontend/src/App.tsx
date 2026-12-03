@@ -44,6 +44,20 @@ export function App() {
   const [network, setNetwork] = useState<NetworkResponse | null>(null);
   const [netLoading, setNetLoading] = useState(false);
   const [autoRunSignal, setAutoRunSignal] = useState(0);
+  const [liveVersion, setLiveVersion] = useState(0);
+
+  const refreshOverview = () => {
+    fetch('/api/overview')
+      .then(async (ovRes) => {
+        if (ovRes.ok) setOverview(await ovRes.json());
+      })
+      .catch(() => {});
+  };
+
+  const notifyInvestigated = () => {
+    setLiveVersion(v => v + 1);
+    refreshOverview();
+  };
 
   useEffect(() => {
     Promise.all([fetch('/api/overview'), fetch('/api/samples')])
@@ -122,13 +136,17 @@ export function App() {
           overview
             ? <OverviewTab data={overview} isDark={false}
                 onInspectInstagram={() => goInvestigateScreenshot()}
-                onInspectSample={(p) => goInvestigateScreenshot(p)} />
+                onInspectSample={(p) => goInvestigateScreenshot(p)}
+                onResetLive={async () => {
+                  await fetch('/api/live-activity', { method: 'DELETE' });
+                  notifyInvestigated();
+                }} />
             : <div className="rounded-xl p-10 text-center text-sm tn-card tn-text-muted">Loading results…</div>
         )}
 
         <Suspense fallback={<div className="rounded-xl p-8 text-center text-sm tn-card tn-text-muted">Loading…</div>}>
 
-          {activeTab === 'accuracy' && <AccuracyTab />}
+          {activeTab === 'accuracy' && <AccuracyTab liveVersion={liveVersion} onLiveChanged={refreshOverview} />}
 
           {activeTab === 'investigate' && (
             <InvestigateTab
@@ -138,6 +156,7 @@ export function App() {
               onSelectAllInstagram={selectAllInstagram}
               onClear={() => setSelectedSamples(new Set())}
               autoRunSignal={autoRunSignal}
+              onInvestigated={notifyInvestigated}
             />
           )}
 

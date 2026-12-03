@@ -357,6 +357,42 @@ export interface Track2Evaluation {
   };
 }
 
+export interface LiveInvestigationEvent {
+  event_id: string;
+  created_at: string;
+  kind: 'screenshot' | 'profile' | 'email';
+  target: string;
+  verdict: 'SAFE' | 'CAUTION' | 'UNSAFE' | 'UNVERIFIED';
+  risk_score: number;
+  accounts_scanned: number;
+  flagged_accounts: number;
+  comments_scanned: number;
+  suspicious_comments: number;
+  clusters_found: number;
+  human_verified: number | null;
+}
+
+export interface LiveInvestigationSummary {
+  total_scans: number;
+  screenshot_scans: number;
+  profile_scans: number;
+  email_scans: number;
+  verdict_counts: { SAFE: number; CAUTION: number; UNSAFE: number; UNVERIFIED: number };
+  totals: {
+    accounts_scanned: number;
+    flagged_accounts: number;
+    comments_scanned: number;
+    suspicious_comments: number;
+    clusters_found: number;
+  };
+  mean_risk_score: number;
+  verified_feedback_count: number;
+  verified_correct_count: number;
+  live_human_accuracy: number | null;
+  by_tool: Array<{ tool: string; SAFE: number; CAUTION: number; UNSAFE: number; total: number }>;
+  recent_events: LiveInvestigationEvent[];
+}
+
 export interface OverviewResponse {
   report: EvaluationReport;
   clusters: ClusterSummary[];
@@ -366,6 +402,7 @@ export interface OverviewResponse {
   instagram_sample_analysis: ScreenshotAnalysisResult | null;
   cross_platform_benchmark?: Record<string, CrossPlatformEntry> | null;
   track2_evaluation?: Track2Evaluation | null;
+  live_investigations?: LiveInvestigationSummary;
 }
 
 export interface SampleItem {

@@ -209,6 +209,7 @@ def get_overview() -> dict[str, Any]:
         "instagram_sample_analysis": ig_analysis,
         "cross_platform_benchmark": cp_bench,
         "track2_evaluation": t2_eval,
+        "live_investigations": CASE_STORE.get_live_summary(),
     }
 
 
@@ -1133,6 +1134,23 @@ def _attach_screenshot_forensics(
         for sc in result.get("screenshots", [])
     ]
     result["forensics"] = extract_image_forensics(input_paths, filenames=filenames, ocr_texts=ocr_texts)
+    summ = result.get("summary", {})
+    susp = int(summ.get("suspicious_comments", 0))
+    total_c = max(1, int(summ.get("comments_extracted", 0)))
+    verdict = "UNSAFE" if susp > 0 else "SAFE"
+    risk = round(min(1.0, susp / total_c + (0.25 if int(summ.get("clusters_found", 0)) > 0 else 0.0)), 4)
+    event_id = CASE_STORE.log_investigation(
+        kind="screenshot",
+        target=", ".join(filenames[:3]) + (f" (+{len(filenames)-3})" if len(filenames) > 3 else ""),
+        verdict=verdict,
+        risk_score=risk,
+        accounts_scanned=int(summ.get("accounts_extracted", 0)),
+        flagged_accounts=int(summ.get("flagged_accounts", 0)),
+        comments_scanned=int(summ.get("comments_extracted", 0)),
+        suspicious_comments=susp,
+        clusters_found=int(summ.get("clusters_found", 0)),
+    )
+    result["live_event_id"] = event_id
 
 
 @app.post("/api/analyze-screenshots", tags=["Screenshot Lab"])
@@ -1324,6 +1342,19 @@ async def analyze_profile_endpoint(
         or "private" in low_blob
         or (res["stats"]["posts_count"] == 0 and res["content_analysis"]["content_count"] == 0)
     )
+    ca = res.get("content_analysis", {})
+    safety = str(res.get("verdict", {}).get("safety", "UNVERIFIED"))
+    res["live_event_id"] = CASE_STORE.log_investigation(
+        kind="profile",
+        target=f"{res.get('platform', 'web')}:{res.get('handle', url)}",
+        verdict=safety,
+        risk_score=float(res.get("verdict", {}).get("risk_score", 0.0)),
+        accounts_scanned=1,
+        flagged_accounts=1 if safety in ("UNSAFE", "CAUTION") else 0,
+        comments_scanned=int(ca.get("content_count", 0)),
+        suspicious_comments=int(ca.get("suspicious_count", 0)),
+        clusters_found=0,
+    )
     return res
 
 
@@ -1353,7 +1384,7 @@ async def analyze_email_endpoint(
         dest.write_bytes(await uf.read())
         saved_shots.append(dest)
 
-    return analyze_email(
+    res = analyze_email(
         model=model,
         sender_email=sender_email,
         display_name=display_name,
@@ -1362,6 +1393,37 @@ async def analyze_email_endpoint(
         raw_headers=raw_headers,
         screenshot_paths=saved_shots or None,
     )
+    safety = str(res.get("verdict", {}).get("safety", "UNVERIFIED"))
+    res["live_event_id"] = CASE_STORE.log_investigation(
+        kind="email",
+        target=res.get("sender_email") or subject or "email",
+        verdict=safety,
+        risk_score=float(res.get("verdict", {}).get("risk_score", 0.0)),
+        accounts_scanned=1,
+        flagged_accounts=1 if safety in ("UNSAFE", "CAUTION") else 0,
+        comments_scanned=len(res.get("urls_audited", [])),
+        suspicious_comments=sum(1 for u in res.get("urls_audited", []) if u.get("suspicious")),
+        clusters_found=0,
+    )
+    return res
+
+
+@app.get("/api/live-activity", tags=["Cases"])
+def get_live_activity() -> dict[str, Any]:
+    return CASE_STORE.get_live_summary()
+
+
+@app.post("/api/live-activity/{event_id}/feedback", tags=["Cases"])
+def submit_live_feedback(event_id: str, is_correct: bool = Body(..., embed=True)) -> dict[str, Any]:
+    if not CASE_STORE.set_event_feedback(event_id, is_correct=is_correct):
+        raise HTTPException(status_code=404, detail="Investigation event not found")
+    return CASE_STORE.get_live_summary()
+
+
+@app.delete("/api/live-activity", tags=["Cases"])
+def reset_live_activity() -> dict[str, Any]:
+    CASE_STORE.clear_investigations()
+    return CASE_STORE.get_live_summary()
 
 
 @app.get("/api/accuracy-comparison", tags=["Benchmark"])
@@ -1498,6 +1560,7 @@ def get_accuracy_comparison() -> dict[str, Any]:
         "modality_ablation": modality,
         "visual_degradation": degradation,
         "dataset_contributions": dataset_contributions,
+        "live_investigations": CASE_STORE.get_live_summary(),
     }
 
 

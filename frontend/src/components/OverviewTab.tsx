@@ -14,6 +14,7 @@ interface Props {
   isDark: boolean;
   onInspectInstagram: () => void;
   onInspectSample?: (path: string) => void;
+  onResetLive?: () => void;
 }
 
 const pct  = (v: number | undefined) => `${((v ?? 0) * 100).toFixed(0)}%`;
@@ -64,8 +65,8 @@ function KpiCard({ label, value, sub, color, icon: Icon, tip }: {
   );
 }
 
-export const OverviewTab: React.FC<Props> = ({ data, onInspectInstagram, onInspectSample }) => {
-  const { report, clusters, cross_platform_benchmark: cp, track2_evaluation: t2 } = data;
+export const OverviewTab: React.FC<Props> = ({ data, onInspectInstagram, onInspectSample, onResetLive }) => {
+  const { report, clusters, cross_platform_benchmark: cp, track2_evaluation: t2, live_investigations: live } = data;
   const cd  = report.cluster_detection;
   const cc  = report.coordinated_account_count;
   const imp = report.impersonation_detection;
@@ -208,6 +209,70 @@ export const OverviewTab: React.FC<Props> = ({ data, onInspectInstagram, onInspe
           ))}
         </div>
       </div>
+
+      {/* ── Live Investigations Summary (Updates from every Investigate scan) */}
+      <section className="rounded-2xl tn-card p-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
+              <h2 className="text-sm font-bold tn-text-main">
+                Live Investigations Activity ({live?.total_scans ?? 0} scan{(live?.total_scans ?? 0) === 1 ? '' : 's'} logged)
+              </h2>
+            </div>
+            <p className="text-xs tn-text-muted mt-0.5">
+              Updates automatically whenever you scan a screenshot, social profile, or email in Investigate.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {(live?.total_scans ?? 0) > 0 && onResetLive && (
+              <button type="button" onClick={onResetLive}
+                className="rounded-lg tn-pill px-3 py-1.5 text-xs font-semibold tn-text-muted hover:text-rose-600 cursor-pointer">
+                Reset Live Log
+              </button>
+            )}
+            <button type="button" onClick={onInspectInstagram}
+              className="rounded-lg bg-teal-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-teal-700 cursor-pointer">
+              + New Investigation
+            </button>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          {[
+            { label: 'Total Scans',      val: String(live?.total_scans ?? 0),                  sub: `${live?.screenshot_scans ?? 0} shot · ${live?.profile_scans ?? 0} prof · ${live?.email_scans ?? 0} email`, color: '#0d9488' },
+            { label: 'Accounts Scanned', val: String(live?.totals.accounts_scanned ?? 0),      sub: `${live?.totals.flagged_accounts ?? 0} flagged suspicious`, color: '#6366f1' },
+            { label: 'Unsafe Verdicts',  val: String(live?.verdict_counts.UNSAFE ?? 0),        sub: `${live?.verdict_counts.CAUTION ?? 0} caution · ${live?.verdict_counts.SAFE ?? 0} safe`, color: '#e11d48' },
+            { label: 'Items Audited',    val: String(live?.totals.comments_scanned ?? 0),      sub: `${live?.totals.suspicious_comments ?? 0} spam / phishing flags`, color: '#d97706' },
+            { label: 'Bot Rings Found',  val: String(live?.totals.clusters_found ?? 0),        sub: 'Detected across scans', color: '#8b5cf6' },
+            { label: 'Verified Acc.',    val: live?.live_human_accuracy != null ? `${(live.live_human_accuracy * 100).toFixed(0)}%` : '—', sub: live?.verified_feedback_count ? `${live.verified_correct_count}/${live.verified_feedback_count} confirmed in Accuracy` : 'Mark in Accuracy tab', color: '#059669' },
+          ].map(({ label, val, sub, color }) => (
+            <div key={label} className="rounded-xl tn-subtle p-3.5">
+              <div className="text-[10px] font-bold uppercase tn-text-faint">{label}</div>
+              <div className="mt-1 text-2xl font-black tabular-nums" style={{ color }}>{val}</div>
+              <div className="text-[11px] tn-text-faint mt-0.5 truncate">{sub}</div>
+            </div>
+          ))}
+        </div>
+
+        {live && live.recent_events.length > 0 && (
+          <div className="flex flex-wrap gap-2">
+            {live.recent_events.slice(0, 6).map(ev => (
+              <div key={ev.event_id} className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-card)] tn-subtle px-3 py-1.5 text-[11px]">
+                <span className="uppercase font-bold tn-text-faint">{ev.kind}</span>
+                <span className="font-mono font-semibold tn-text-main max-w-[160px] truncate">{ev.target}</span>
+                <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold border ${
+                  ev.verdict === 'UNSAFE' ? 'bg-rose-50 text-rose-600 border-rose-200'
+                  : ev.verdict === 'CAUTION' ? 'bg-amber-50 text-amber-700 border-amber-200'
+                  : 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                }`}>
+                  {ev.verdict} {Math.round(ev.risk_score * 100)}%
+                </span>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
 
       {/* ── Detection Accuracy — FULL WIDTH ──────────────────────────────── */}
       <section>
