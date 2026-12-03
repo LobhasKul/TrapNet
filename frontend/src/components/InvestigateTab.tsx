@@ -65,13 +65,14 @@ const ImageForensicsCard: React.FC<{
   if (!forensics) return null;
   const { files, locale_clues } = forensics;
   const localeParts = [
+    ...(locale_clues.location_clues ?? []),
     ...locale_clues.phone_country_clues,
     ...locale_clues.currency_locale_clues,
     ...(locale_clues.timestamp_clues.length > 0
       ? [`${locale_clues.timestamp_clues.length} timestamp(s): ${locale_clues.timestamp_clues.slice(0, 3).join(', ')}`]
       : []),
   ];
-  const localeSummary = localeParts.length > 0 ? localeParts.join(' · ') : 'Clock sync & platform layout cues';
+  const inferredLocation = locale_clues.inferred_region || (localeParts.length > 0 ? localeParts.join(' · ') : 'Clock sync & platform layout cues');
   const rawExifCount = files.filter(f => f.exif_present || f.gps_coordinates).length;
 
   const steps = [
@@ -80,28 +81,28 @@ const ImageForensicsCard: React.FC<{
       color: 'text-teal-700 bg-teal-50 border-teal-200',
       step: '1. Visual DNA (CNN + dHash)',
       metric: files.length > 0 ? `${files.length} perceptual hash(es)` : 'Avatar CNN active',
-      desc: 'Matches reused profile pictures & identical cropped/re-encoded images even after EXIF removal.',
+      desc: 'Matches reused profile pictures & identical cropped/re-encoded images even when platform EXIF is stripped.',
     },
     {
       icon: ShieldAlert,
       color: 'text-rose-700 bg-rose-50 border-rose-200',
       step: '2. Language & Handle DNA',
       metric: stats?.suspiciousComments !== undefined ? `${stats.suspiciousComments} spam template(s)` : 'Sentence-BERT active',
-      desc: 'Catches scripted copy-paste spam, paraphrased bot variations & homoglyph lookalikes without user telemetry.',
+      desc: 'Catches scripted copy-paste spam, paraphrased bot variations & homoglyph lookalikes automatically.',
     },
     {
       icon: Clock,
       color: 'text-amber-700 bg-amber-50 border-amber-200',
-      step: '3. Burst Timing & Locale',
-      metric: localeSummary,
-      desc: 'Correlates synchronized comment bursts, currency/phone prefixes & timezones across uploaded images.',
+      step: '3. Location, Region & Timing',
+      metric: inferredLocation,
+      desc: 'Tracks EXIF GPS (on raw uploads), city/country mentions, scripts, UPI/currency rails, phone codes & timezones.',
     },
     {
       icon: GitFork,
       color: 'text-indigo-700 bg-indigo-50 border-indigo-200',
       step: '4. Graph Ring Reconstruction',
       metric: stats?.clusters !== undefined ? `${stats.clusters} ring(s) · ${stats.bridges ?? 0} bridge(s)` : 'GraphSAGE topology',
-      desc: 'Proves coordinated attribution via cross-post co-activity & shared targets — zero IP, MAC, or GPS needed.',
+      desc: 'Proves coordinated attribution via cross-post co-activity & shared targets — no platform API needed.',
     },
   ];
 
@@ -110,7 +111,7 @@ const ImageForensicsCard: React.FC<{
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-sm font-bold tn-text-main">
           <Fingerprint className="h-4 w-4 text-teal-600" />
-          {title || 'Zero-Telemetry Attribution — How TrapNet Identifies Fakes Without IP, MAC, or GPS'}
+          {title || 'Zero-Telemetry Attribution — Visual Identity, Location Clues & Ring Reconstruction'}
         </div>
         <span className="rounded-full border border-teal-200 bg-teal-50 px-2.5 py-0.5 text-[10px] font-bold text-teal-700 uppercase">
           Core Novelty
@@ -118,8 +119,7 @@ const ImageForensicsCard: React.FC<{
       </div>
 
       <p className="text-xs tn-text-muted leading-relaxed">
-        Social media platforms strip hardware <strong>MAC</strong>, uploader <strong>IP</strong>, and camera <strong>EXIF GPS</strong> on upload.
-        Instead of getting blocked by missing telemetry, TrapNet attributes fake accounts &amp; bot rings through four privacy-preserving forensic layers:
+        TrapNet establishes attribution &amp; origin context from privacy-preserving behavioral, linguistic, visual, and regional clues extracted directly from evidence:
       </p>
 
       {/* 4-Stage Novelty Process */}
@@ -332,14 +332,6 @@ const ProfilePanel: React.FC = () => {
             </label>
           </div>
         </details>
-
-        {/* Private account guidance tip */}
-        <div className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50/70 px-3 py-2 text-[11px] text-amber-900">
-          <Lock className="h-3.5 w-3.5 shrink-0 mt-0.5 text-amber-600" />
-          <span>
-            <strong>Private fake account?</strong> Platforms hide private posts behind login walls, so upload a screenshot of their visible profile card (handle, follower/following counts, avatar, bio) under <em>Manual stats &amp; screenshots</em> below — and upload screenshots of their public comments on other posts in <strong>Scan Screenshots</strong>.
-          </span>
-        </div>
 
         {error && <div className="rounded-lg border border-rose-300 bg-rose-50 px-3 py-2 text-xs text-rose-700">{error}</div>}
       </div>
@@ -692,11 +684,13 @@ const EmailPanel: React.FC = () => {
                   </div>
                 </div>
                 <div className="rounded-lg tn-subtle p-3">
-                  <div className="text-[11px] font-semibold tn-text-faint uppercase">SMTP Relay IPs (From Raw Headers)</div>
+                  <div className="text-[11px] font-semibold tn-text-faint uppercase">SMTP Relay &amp; Server Geolocation</div>
                   <div className="font-mono mt-1 tn-text-main">
-                    {report.header_network_audit.relay_ips.length > 0
+                    {report.header_network_audit.server_geolocation && report.header_network_audit.server_geolocation.length > 0
+                      ? report.header_network_audit.server_geolocation.map(g => `${g.location} (${g.ip} · ${g.isp})`).join(' · ')
+                      : report.header_network_audit.relay_ips.length > 0
                       ? report.header_network_audit.relay_ips.map(r => `${r.ip} (${r.scope})`).join(' · ')
-                      : 'Paste raw headers above to trace sending relay IPs'}
+                      : 'Paste raw headers above to inspect mail relay server location'}
                   </div>
                 </div>
               </div>

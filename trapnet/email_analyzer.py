@@ -227,7 +227,10 @@ def analyze_email(
     full_text = "\n".join(p for p in (subject, body) if p).strip()
     sender_audit = _check_sender_brand_spoof(sender_email, display_name, subject, full_text)
     header_network_audit = inspect_email_headers_and_dns(raw_headers, sender_audit["domain"])
-    image_forensics = extract_image_forensics(screenshot_paths or [], ocr_texts=[full_text] + ocr_lines)
+    image_forensics = extract_image_forensics(
+        screenshot_paths or [],
+        ocr_texts=[sender_email, display_name, full_text] + ocr_lines,
+    )
     url_audits = _audit_email_urls(full_text, sender_audit["domain"])
 
     low = full_text.lower()

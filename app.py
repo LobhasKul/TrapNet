@@ -1311,7 +1311,12 @@ async def analyze_profile_endpoint(
         manual_contents=manual_contents,
         screenshot_paths=saved_shots or None,
     )
-    ocr_texts = [bio, contents_text] + [it.get("text", "") for it in res.get("content_analysis", {}).get("items", [])]
+    ocr_texts = [
+        bio,
+        contents_text,
+        str(res.get("bio", "")),
+        str(res.get("display_name", "")),
+    ] + [it.get("text", "") for it in res.get("content_analysis", {}).get("items", [])]
     res["image_forensics"] = extract_image_forensics(saved_shots, ocr_texts=ocr_texts)
     low_blob = f"{bio} {res.get('bio', '')} {res.get('access_notice', '')}".lower()
     res["is_likely_private_or_gated"] = bool(

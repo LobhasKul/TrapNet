@@ -17,6 +17,7 @@ import socket
 from pathlib import Path
 from typing import Any
 
+import httpx
 from PIL import ExifTags, Image
 
 _EXIF_TAGS = ExifTags.TAGS
@@ -32,10 +33,26 @@ _COUNTRY_PREFIXES: tuple[tuple[str, str], ...] = (
 )
 
 _CURRENCY_CLUES: tuple[tuple[str, str], ...] = (
-    (r"₹|\bINR\b|\bRs\.?\s*\d", "INR / ₹ (India)"),
-    (r"\$\s*\d|\bUSD\b", "USD / $ (US / Global)"),
-    (r"€\s*\d|\bEUR\b", "EUR / € (Europe)"),
-    (r"£\s*\d|\bGBP\b", "GBP / £ (UK)"),
+    (r"₹|\bINR\b|\bRs\.?\s*\d|\bUPI\b|\bPaytm\b|\bHDFC\b|\bSBI\b|\bICICI\b", "INR / UPI / Banking"),
+    (r"\$\s*\d|\bUSD\b", "USD / $"),
+    (r"€\s*\d|\bEUR\b", "Europe (EUR / €)"),
+    (r"£\s*\d|\bGBP\b", "UK (GBP / £)"),
+    (r"\bAED\b", "UAE (AED)"),
+)
+
+_PLACE_CLUES: tuple[tuple[str, str, str], ...] = (
+    (r"\b(?:mumbai|bombay|pune|delhi|new delhi|bengaluru|bangalore|hyderabad|chennai|kolkata|ahmedabad|jaipur|india)\b", "India", "City/Country mention"),
+    (r"\b(?:new york|nyc|los angeles|san francisco|chicago|seattle|austin|usa|united states)\b", "United States", "City/Country mention"),
+    (r"\b(?:london|manchester|birmingham|uk|united kingdom)\b", "United Kingdom", "City/Country mention"),
+    (r"\b(?:dubai|abu dhabi|uae)\b", "UAE", "City/Country mention"),
+    (r"\b(?:singapore|toronto|vancouver|sydney|melbourne|berlin|paris|tokyo)\b", "International hub", "City mention"),
+)
+
+_TZ_CLUES: tuple[tuple[str, str], ...] = (
+    (r"\b(?:IST|UTC\+0?5:?30)\b", "IST (UTC+05:30)"),
+    (r"\b(?:EST|EDT|PST|PDT|CST)\b", "North America TZ"),
+    (r"\b(?:GMT|BST|UTC|CET)\b", "Europe / UTC TZ"),
+    (r"\bGST\b", "Gulf TZ (UTC+04:00)"),
 )
 
 PRIVACY_AND_NETWORK_BOUNDS: list[dict[str, str]] = [
@@ -156,16 +173,55 @@ def inspect_single_image(path: Path, display_name: str | None = None) -> dict[st
     }
 
 
-def extract_locale_clues(ocr_texts: list[str]) -> dict[str, list[str]]:
-    """Extract phone country prefixes, currency symbols, and clock timestamps from OCR/post text."""
+def extract_locale_clues(ocr_texts: list[str]) -> dict[str, Any]:
+    """Extract location mentions, phone prefixes, currencies, scripts, timezones, and timestamps."""
     combined = "\n".join(t for t in ocr_texts if t)
-    phones = [label for pat, label in _COUNTRY_PREFIXES if re.search(pat, combined)]
-    currencies = [label for pat, label in _CURRENCY_CLUES if re.search(pat, combined)]
+    phones = [label for pat, label in _COUNTRY_PREFIXES if re.search(pat, combined, re.I)]
+    currencies = [label for pat, label in _CURRENCY_CLUES if re.search(pat, combined, re.I)]
     times = sorted(set(re.findall(r"\b\d{1,2}:\d{2}\s*(?:AM|PM|am|pm)?\b", combined)))[:12]
+
+    location_clues: list[str] = []
+    inferred_countries: list[str] = []
+    for pat, country, kind in _PLACE_CLUES:
+        hits = sorted({m.group(0).strip() for m in re.finditer(pat, combined, re.I)})
+        if hits:
+            location_clues.append(f"{', '.join(hits[:4])} ({country} · {kind})")
+            if country not in inferred_countries:
+                inferred_countries.append(country)
+
+    tz_hits = [label for pat, label in _TZ_CLUES if re.search(pat, combined)]
+    if re.search(r"[\u0900-\u097F]", combined):
+        location_clues.append("Devanagari / Hindi script")
+        if "India" not in inferred_countries:
+            inferred_countries.append("India")
+    if re.search(r"[\u0600-\u06FF]", combined):
+        location_clues.append("Arabic script")
+
+    for p in phones:
+        location_clues.append(f"Phone code {p}")
+    for c in currencies:
+        if "INR" in c or "UPI" in c or "Banking" in c:
+            location_clues.append(c)
+            if "India" not in inferred_countries:
+                inferred_countries.append("India")
+        elif "UK" in c and "United Kingdom" not in inferred_countries:
+            inferred_countries.append("United Kingdom")
+        elif "UAE" in c and "UAE" not in inferred_countries:
+            inferred_countries.append("UAE")
+    for tz in tz_hits:
+        location_clues.append(f"Timezone: {tz}")
+
+    inferred_region = (
+        f"{', '.join(inferred_countries[:3])} (via {', '.join(location_clues[:2] or currencies[:2])})"
+        if inferred_countries
+        else ("Region clues: " + ", ".join(location_clues[:3]) if location_clues else "No explicit city, country, GPS, or phone locale found")
+    )
     return {
         "phone_country_clues": phones,
         "currency_locale_clues": currencies,
         "timestamp_clues": times,
+        "location_clues": location_clues,
+        "inferred_region": inferred_region,
     }
 
 
@@ -229,6 +285,26 @@ def inspect_email_headers_and_dns(raw_headers: str, sender_domain: str) -> dict[
         except Exception:
             resolved_ips = []
 
+    server_geolocation: list[dict[str, str]] = []
+    candidate_geo_ips = [ip for ip in resolved_ips if ":" not in ip][:1] + [
+        r["ip"] for r in found_ips if r["scope"] == "public_relay"
+    ][:2]
+    for gip in dict.fromkeys(candidate_geo_ips):
+        try:
+            ip_obj = ipaddress.ip_address(gip)
+            if not ip_obj.is_global:
+                continue
+            resp = httpx.get(f"https://ipwho.is/{gip}", timeout=2.0)
+            if resp.status_code == 200:
+                gj = resp.json()
+                if gj.get("success", True):
+                    loc = ", ".join(p for p in (gj.get("city"), gj.get("region"), gj.get("country")) if p)
+                    isp = str((gj.get("connection") or {}).get("isp") or gj.get("org") or "")
+                    if loc or isp:
+                        server_geolocation.append({"ip": gip, "location": loc or "Unknown", "isp": isp or "—"})
+        except Exception:
+            continue
+
     return {
         "headers_provided": bool(hdr.strip()),
         "relay_ips": found_ips[:12],
@@ -236,4 +312,5 @@ def inspect_email_headers_and_dns(raw_headers: str, sender_domain: str) -> dict[
         "return_path": return_path,
         "auth_results": auth,
         "sender_domain_resolved_ips": resolved_ips,
+        "server_geolocation": server_geolocation,
     }

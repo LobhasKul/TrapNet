@@ -1,8 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import cytoscape from 'cytoscape';
 import {
-  Eye, EyeOff, Globe, Info, Lock, Maximize2, Search,
-  User, Users, X, ZoomIn, ZoomOut,
+  Eye, EyeOff, Maximize2, Search,
+  User, Users, ZoomIn, ZoomOut,
 } from 'lucide-react';
 import type { NetworkNode, NetworkResponse } from '../types';
 
@@ -307,7 +307,6 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
   const [search, setSearch]               = useState<string>('');
   const [searchFocused, setSearchFocused] = useState<boolean>(false);
   const [selected, setSelected]           = useState<NetworkNode | null>(null);
-  const [showLimits, setShowLimits]       = useState<boolean>(false);
 
   const ringIds = useMemo(() => {
     if (!network) return [];
@@ -576,14 +575,6 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
               Click any node to isolate its direct connections.
             </p>
           </div>
-          <button
-            type="button"
-            onClick={() => setShowLimits(p => !p)}
-            className="inline-flex items-center gap-1.5 rounded-xl tn-pill px-3.5 py-2 text-xs font-semibold text-teal-700 cursor-pointer hover:border-teal-400"
-          >
-            <Info className="h-3.5 w-3.5" />
-            Private accounts, IP, MAC &amp; location guide
-          </button>
         </div>
 
         {stats && (
@@ -604,48 +595,6 @@ export const NetworkExplorerTab: React.FC<Props> = ({ network, loading, isDark }
           </div>
         )}
       </div>
-
-      {/* Private Accounts + IP / MAC / Location Forensics Guide */}
-      {showLimits && (
-        <div className="rounded-2xl tn-card p-5 space-y-4">
-          <div className="flex items-start justify-between gap-2">
-            <h3 className="text-sm font-bold tn-text-main">How Private Accounts, IP, MAC &amp; Location Forensics Work</h3>
-            <button type="button" onClick={() => setShowLimits(false)} className="tn-text-faint hover:tn-text-main cursor-pointer">
-              <X className="h-4 w-4" />
-            </button>
-          </div>
-          <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
-            <div className="rounded-xl border border-amber-200 bg-amber-50/90 p-4 space-y-2">
-              <div className="flex items-center gap-2 text-sm font-bold text-amber-800">
-                <Lock className="h-4 w-4 text-amber-600" /> How to catch a PRIVATE fake account
-              </div>
-              {[
-                '1. Locked Profile Card: Screenshot their visible private profile header (avatar, handle, bio, followers vs following) and upload it in Investigate -> Check a Profile.',
-                '2. Handle & Avatar Check: Even when posts are hidden, TrapNet flags homoglyph spoofs (e.g. @v1rat.k0hli), follow-farm ratios (following 1,800 / 12 followers), and reused CNN avatars.',
-                '3. Public Comment Trail: Upload screenshots of public posts where the private account left comments or group chats — TrapNet links them into bot clusters.',
-                '4. External Scams / Emails: Check any phishing email or WhatsApp/Telegram lure shared in their bio using Investigate -> Check an Email.',
-              ].map((tip, i) => (
-                <div key={i} className="text-xs text-amber-900 leading-relaxed">{tip}</div>
-              ))}
-            </div>
-
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
-              <div className="flex items-center gap-2 text-sm font-bold text-slate-800">
-                <Globe className="h-4 w-4 text-teal-600" /> Can TrapNet track IP Address, MAC Address, or Location?
-              </div>
-              <div className="text-xs text-rose-800">
-                <strong>MAC Address — Never:</strong> Hardware MAC addresses stay on local Wi-Fi/LAN hops and never exist inside screenshots, URLs, or emails.
-              </div>
-              <div className="text-xs text-rose-800">
-                <strong>Poster&apos;s Home IP — Not in Screenshots:</strong> Social platforms serve images via CDNs and strip uploader IPs. TrapNet never uses covert tracking links.
-              </div>
-              <div className="text-xs text-emerald-800">
-                <strong>What TrapNet DOES extract legitimately:</strong> (1) <strong>EXIF Camera / Software / GPS</strong> when intact on raw uploads, (2) <strong>OCR phone codes (+91/+1), currencies &amp; timestamps</strong> for region/timezone clues, and (3) <strong>SMTP Received Relay IPs, SPF/DKIM/DMARC &amp; DNS Host IPs</strong> in Check an Email!
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Main Graph + Inspector */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">

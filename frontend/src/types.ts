@@ -20,6 +20,8 @@ export interface ImageForensicsReport {
     phone_country_clues: string[];
     currency_locale_clues: string[];
     timestamp_clues: string[];
+    location_clues?: string[];
+    inferred_region?: string;
   };
   privacy_bounds: Array<{
     signal: string;
@@ -39,6 +41,7 @@ export interface HeaderNetworkAudit {
     dmarc: string;
   };
   sender_domain_resolved_ips: string[];
+  server_geolocation?: Array<{ ip: string; location: string; isp: string }>;
 }
 
 export interface EmailAnalysisResult {
