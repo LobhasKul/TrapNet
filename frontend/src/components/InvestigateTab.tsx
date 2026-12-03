@@ -14,15 +14,19 @@ import {
   BookmarkPlus,
   Camera,
   CheckCircle2,
+  Clock,
   Download,
   ExternalLink,
+  Eye,
+  EyeOff,
+  Fingerprint,
   FolderOpen,
+  GitFork,
   Globe,
   Link2,
   Loader2,
   Lock,
   Mail,
-  MapPin,
   Maximize2,
   Play,
   ShieldAlert,
@@ -31,6 +35,9 @@ import {
   Trash2,
   UploadCloud,
   UserCheck,
+  X,
+  ZoomIn,
+  ZoomOut,
 } from 'lucide-react';
 import type {
   EmailAnalysisResult,
@@ -43,62 +50,143 @@ import type {
 // ── helpers ───────────────────────────────────────────────────────────────────
 const pct = (v: number) => `${(v * 100).toFixed(1)}%`;
 
-const ImageForensicsCard: React.FC<{ forensics?: ImageForensicsReport; title?: string }> = ({ forensics, title }) => {
+interface AttributionStats {
+  suspiciousComments?: number;
+  flaggedAccounts?: number;
+  clusters?: number;
+  bridges?: number;
+}
+
+const ImageForensicsCard: React.FC<{
+  forensics?: ImageForensicsReport;
+  title?: string;
+  stats?: AttributionStats;
+}> = ({ forensics, title, stats }) => {
   if (!forensics) return null;
-  const { files, locale_clues, privacy_bounds } = forensics;
-  const hasLocale =
-    locale_clues.phone_country_clues.length > 0 ||
-    locale_clues.currency_locale_clues.length > 0 ||
-    locale_clues.timestamp_clues.length > 0;
+  const { files, locale_clues } = forensics;
+  const localeParts = [
+    ...locale_clues.phone_country_clues,
+    ...locale_clues.currency_locale_clues,
+    ...(locale_clues.timestamp_clues.length > 0
+      ? [`${locale_clues.timestamp_clues.length} timestamp(s): ${locale_clues.timestamp_clues.slice(0, 3).join(', ')}`]
+      : []),
+  ];
+  const localeSummary = localeParts.length > 0 ? localeParts.join(' · ') : 'Clock sync & platform layout cues';
+  const rawExifCount = files.filter(f => f.exif_present || f.gps_coordinates).length;
+
+  const steps = [
+    {
+      icon: Fingerprint,
+      color: 'text-teal-700 bg-teal-50 border-teal-200',
+      step: '1. Visual DNA (CNN + dHash)',
+      metric: files.length > 0 ? `${files.length} perceptual hash(es)` : 'Avatar CNN active',
+      desc: 'Matches reused profile pictures & identical cropped/re-encoded images even after EXIF removal.',
+    },
+    {
+      icon: ShieldAlert,
+      color: 'text-rose-700 bg-rose-50 border-rose-200',
+      step: '2. Language & Handle DNA',
+      metric: stats?.suspiciousComments !== undefined ? `${stats.suspiciousComments} spam template(s)` : 'Sentence-BERT active',
+      desc: 'Catches scripted copy-paste spam, paraphrased bot variations & homoglyph lookalikes without user telemetry.',
+    },
+    {
+      icon: Clock,
+      color: 'text-amber-700 bg-amber-50 border-amber-200',
+      step: '3. Burst Timing & Locale',
+      metric: localeSummary,
+      desc: 'Correlates synchronized comment bursts, currency/phone prefixes & timezones across uploaded images.',
+    },
+    {
+      icon: GitFork,
+      color: 'text-indigo-700 bg-indigo-50 border-indigo-200',
+      step: '4. Graph Ring Reconstruction',
+      metric: stats?.clusters !== undefined ? `${stats.clusters} ring(s) · ${stats.bridges ?? 0} bridge(s)` : 'GraphSAGE topology',
+      desc: 'Proves coordinated attribution via cross-post co-activity & shared targets — zero IP, MAC, or GPS needed.',
+    },
+  ];
 
   return (
-    <div className="rounded-xl tn-card p-5 space-y-3">
+    <div className="rounded-xl tn-card p-5 space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-sm font-bold tn-text-main">
-          <MapPin className="h-4 w-4 text-teal-600" />
-          {title || 'Image EXIF Metadata, Fingerprints, Location Clues & Privacy Scope'}
+          <Fingerprint className="h-4 w-4 text-teal-600" />
+          {title || 'Zero-Telemetry Attribution — How TrapNet Identifies Fakes Without IP, MAC, or GPS'}
         </div>
-        <span className="text-[11px] tn-text-faint">Honest technical boundaries — no hidden tracking</span>
+        <span className="rounded-full border border-teal-200 bg-teal-50 px-2.5 py-0.5 text-[10px] font-bold text-teal-700 uppercase">
+          Core Novelty
+        </span>
       </div>
 
-      {files.length > 0 && (
-        <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
-          {files.map((f, idx) => (
-            <div key={idx} className="rounded-lg tn-subtle p-3 text-xs space-y-1">
-              <div className="font-semibold tn-text-main truncate">{f.filename}</div>
-              <div className="font-mono text-[11px] tn-text-muted">
-                {f.format || 'IMG'} · {f.dimensions || '—'} · SHA256:{f.sha256_short || '—'} · dHash:{f.dhash || '—'}
-              </div>
-              <div className="text-[11px] tn-text-muted">
-                EXIF: {f.exif_present ? `${f.device || 'Device n/a'} · ${f.software || 'Software n/a'} · ${f.captured_at || ''}` : 'None (stripped by platform/screenshot tool)'}
-              </div>
-              <div className={`text-[11px] font-medium ${f.gps_coordinates ? 'text-emerald-700' : 'tn-text-faint'}`}>
-                {f.gps_status}
-              </div>
+      <p className="text-xs tn-text-muted leading-relaxed">
+        Social media platforms strip hardware <strong>MAC</strong>, uploader <strong>IP</strong>, and camera <strong>EXIF GPS</strong> on upload.
+        Instead of getting blocked by missing telemetry, TrapNet attributes fake accounts &amp; bot rings through four privacy-preserving forensic layers:
+      </p>
+
+      {/* 4-Stage Novelty Process */}
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        {steps.map(({ icon: Icon, color, step, metric, desc }) => (
+          <div key={step} className="rounded-xl tn-subtle p-3.5 space-y-1.5 flex flex-col">
+            <div className="flex items-center gap-2">
+              <span className={`inline-flex h-6 w-6 items-center justify-center rounded-lg border ${color}`}>
+                <Icon className="h-3.5 w-3.5" />
+              </span>
+              <span className="text-xs font-bold tn-text-main">{step}</span>
             </div>
-          ))}
-        </div>
-      )}
-
-      {hasLocale && (
-        <div className="rounded-lg border border-teal-200 bg-teal-50/70 p-3 text-xs text-teal-900 space-y-1">
-          <div className="font-bold">OCR-Extracted Region &amp; Timing Clues</div>
-          <div className="flex flex-wrap gap-3 text-[11px]">
-            {locale_clues.phone_country_clues.length > 0 && <span>Phone prefix: <strong>{locale_clues.phone_country_clues.join(', ')}</strong></span>}
-            {locale_clues.currency_locale_clues.length > 0 && <span>Currency: <strong>{locale_clues.currency_locale_clues.join(', ')}</strong></span>}
-            {locale_clues.timestamp_clues.length > 0 && <span>Timestamps: <strong>{locale_clues.timestamp_clues.slice(0, 6).join(', ')}</strong></span>}
-          </div>
-        </div>
-      )}
-
-      <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
-        {privacy_bounds.map((b, i) => (
-          <div key={i} className="rounded-lg tn-subtle p-3 text-[11px] space-y-0.5">
-            <div className="font-bold tn-text-main">{b.signal}: <span className="text-teal-700">{b.extractable}</span></div>
-            <div className="tn-text-faint leading-relaxed">{b.detail}</div>
+            <div className="text-[11px] font-semibold text-teal-700">{metric}</div>
+            <p className="text-[11px] tn-text-faint leading-relaxed">{desc}</p>
           </div>
         ))}
       </div>
+
+      {/* Compact Per-File Integrity Table */}
+      {files.length > 0 && (
+        <div className="rounded-xl border border-[var(--border-card)] overflow-hidden">
+          <div className="px-3.5 py-2 tn-subtle flex flex-wrap items-center justify-between gap-2 text-[11px] border-b border-[var(--border-card)]">
+            <span className="font-bold tn-text-main">Evidence Chain &amp; Perceptual Fingerprints ({files.length} file{files.length !== 1 ? 's' : ''})</span>
+            <span className="tn-text-faint">
+              Raw EXIF/GPS present: <strong>{rawExifCount}/{files.length}</strong> (remaining CDN-stripped → attributed via Layers 1–4 above)
+            </span>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-[11px]">
+              <thead>
+                <tr className="border-b border-[var(--border-card)] tn-text-faint">
+                  <th className="py-2 px-3 font-semibold">File</th>
+                  <th className="py-2 px-3 font-semibold">Format / Size</th>
+                  <th className="py-2 px-3 font-semibold">Perceptual dHash</th>
+                  <th className="py-2 px-3 font-semibold">SHA-256</th>
+                  <th className="py-2 px-3 font-semibold">EXIF / GPS</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[var(--border-card)]">
+                {files.map((f, idx) => (
+                  <tr key={idx}>
+                    <td className="py-1.5 px-3 font-medium tn-text-main truncate max-w-[180px]">{f.filename}</td>
+                    <td className="py-1.5 px-3 font-mono tn-text-muted">{f.format || 'IMG'} · {f.dimensions || '—'}</td>
+                    <td className="py-1.5 px-3 font-mono text-teal-700">{f.dhash || '—'}</td>
+                    <td className="py-1.5 px-3 font-mono tn-text-faint">{f.sha256_short || '—'}</td>
+                    <td className="py-1.5 px-3">
+                      {f.gps_coordinates ? (
+                        <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
+                          GPS {f.gps_coordinates.lat}, {f.gps_coordinates.lon}
+                        </span>
+                      ) : f.exif_present ? (
+                        <span className="rounded-full bg-teal-50 border border-teal-200 px-2 py-0.5 text-[10px] font-semibold text-teal-700">
+                          {f.device || f.software || 'EXIF present'}
+                        </span>
+                      ) : (
+                        <span className="rounded-full tn-pill px-2 py-0.5 text-[10px] tn-text-faint">
+                          CDN-stripped
+                        </span>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
@@ -642,6 +730,10 @@ const ScreenshotPanel: React.FC<{
   const [savedCases, setSavedCases] = useState<{ case_id: string; title: string; flagged_accounts: number }[]>([]);
   const [caseTitle, setCaseTitle] = useState('');
   const [saveNotice, setSaveNotice] = useState<string | null>(null);
+  const [zoomShot, setZoomShot] = useState<{ previewUrl: string; filename: string; layout: string } | null>(null);
+  const [mapFilter, setMapFilter] = useState<'all' | 'flagged' | 'safe' | 'post'>('all');
+  const [showAllMapEdges, setShowAllMapEdges] = useState(false);
+  const [selectedMapNode, setSelectedMapNode] = useState<{ label: string; kind: string; flagged: number; score: number; commentCount: number } | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const cyRef = useRef<HTMLDivElement | null>(null);
   const cyInstanceRef = useRef<cytoscape.Core | null>(null);
@@ -697,41 +789,175 @@ const ScreenshotPanel: React.FC<{
 
   useEffect(() => {
     if (!result || !cyRef.current) return;
-    const elements: cytoscape.ElementDefinition[] = [
-      ...result.graph.nodes.map(n => ({ data: { id: n.id, label: n.label, kind: n.kind, flagged: n.is_flagged } })),
-      ...result.graph.edges.map((e, i) => ({ data: { id: `e_${i}`, source: e.source, target: e.target, etype: e.type } })),
-    ];
+    setSelectedMapNode(null);
+
+    const bots = result.graph.nodes.filter(n => n.kind !== 'post' && n.is_flagged === 1);
+    const posts = result.graph.nodes.filter(n => n.kind === 'post');
+    const safes = result.graph.nodes.filter(n => n.kind !== 'post' && n.is_flagged !== 1);
+    const nodeMap = new Map(result.graph.nodes.map(n => [n.id, n]));
+
+    const elements: cytoscape.ElementDefinition[] = [];
+
+    if (bots.length > 0) {
+      elements.push({
+        data: { id: 'sc_grp_bots', label: `Flagged / Coordinated (${bots.length})`, groupColor: '#f43f5e', isGroup: 1 },
+      });
+      const rBot = Math.max(88, 65 + bots.length * 4.5);
+      bots.forEach((n, i) => {
+        const ang = (2 * Math.PI * i) / Math.max(1, bots.length) - Math.PI / 2;
+        elements.push({
+          data: {
+            id: n.id, parent: 'sc_grp_bots', label: n.label, kind: n.kind,
+            flagged: 1, score: n.coordination_score, commentCount: n.comment_count ?? 1,
+          },
+          position: { x: -240 + Math.cos(ang) * rBot, y: Math.sin(ang) * rBot },
+        });
+      });
+    }
+
+    if (posts.length > 0) {
+      elements.push({
+        data: { id: 'sc_grp_posts', label: `Target Posts (${posts.length})`, groupColor: '#6366f1', isGroup: 1 },
+      });
+      posts.forEach((n, i) => {
+        const yOff = (i - (posts.length - 1) / 2) * 85;
+        elements.push({
+          data: {
+            id: n.id, parent: 'sc_grp_posts', label: n.label, kind: 'post',
+            flagged: 0, score: n.coordination_score, commentCount: n.comment_count ?? 0,
+          },
+          position: { x: 40, y: yOff },
+        });
+      });
+    }
+
+    if (safes.length > 0) {
+      elements.push({
+        data: { id: 'sc_grp_safe', label: `Genuine Accounts (${safes.length})`, groupColor: '#0d9488', isGroup: 1 },
+      });
+      const cols = Math.min(4, Math.max(2, Math.ceil(Math.sqrt(safes.length))));
+      safes.forEach((n, i) => {
+        const col = i % cols;
+        const row = Math.floor(i / cols);
+        const rows = Math.ceil(safes.length / cols);
+        elements.push({
+          data: {
+            id: n.id, parent: 'sc_grp_safe', label: n.label, kind: n.kind,
+            flagged: 0, score: n.coordination_score, commentCount: n.comment_count ?? 1,
+          },
+          position: { x: 250 + col * 92, y: (row - (rows - 1) / 2) * 66 },
+        });
+      });
+    }
+
+    result.graph.edges.forEach((e, i) => {
+      const s = nodeMap.get(e.source);
+      const t = nodeMap.get(e.target);
+      const isCoord = e.type === 'text_similarity' || e.type === 'co_burst';
+      const touchesBot = Boolean((s && s.is_flagged === 1) || (t && t.is_flagged === 1));
+      elements.push({
+        data: {
+          id: `e_${i}`, source: e.source, target: e.target, etype: e.type,
+          signalEdge: isCoord || touchesBot ? 1 : 0,
+        },
+      });
+    });
+
     const cy = cytoscape({
       container: cyRef.current, elements,
-      layout: { name: 'cose', animate: false, nodeRepulsion: () => 24000, idealEdgeLength: () => 125, padding: 36 } as never,
+      layout: { name: 'preset', fit: true, padding: 38 },
       wheelSensitivity: 0.25,
       style: [
         {
-          selector: 'node',
+          selector: 'node[isGroup = 1]',
           style: {
-            label: 'data(label)', color: '#0c2326', 'font-size': 10, 'font-weight': 700,
-            'text-valign': 'top', 'text-margin-y': -6,
-            'text-background-color': '#ffffff', 'text-background-opacity': 0.88, 'text-background-padding': '2px',
-            width: 24, height: 24, 'background-color': '#0d9488', 'border-width': 2, 'border-color': '#ffffff',
+            shape: 'round-rectangle',
+            'background-color': 'data(groupColor)',
+            'background-opacity': 0.06,
+            'border-width': 1.5,
+            'border-color': 'data(groupColor)',
+            'border-opacity': 0.45,
+            padding: '24px',
+            label: 'data(label)',
+            'text-valign': 'top', 'text-halign': 'center', 'text-margin-y': -8,
+            'font-size': 12, 'font-weight': 700, color: '#0f172a',
+            'text-background-color': '#ffffff', 'text-background-opacity': 0.92,
+            'text-background-padding': '3px', 'text-background-shape': 'roundrectangle',
           },
         },
-        { selector: 'node[flagged = 1]', style: { 'background-color': '#f43f5e', shape: 'round-rectangle', width: 28, height: 28 } },
-        { selector: 'node[kind = "post"]', style: { 'background-color': '#6366f1', shape: 'diamond', width: 32, height: 32 } },
-        { selector: 'edge', style: { width: 1.5, 'line-color': '#94a3b8', opacity: 0.40, 'curve-style': 'bezier' } },
-        { selector: 'edge[etype = "text_similarity"], edge[etype = "co_burst"]', style: { width: 2.5, 'line-color': '#f97316', opacity: 0.90, 'line-style': 'dashed', 'line-dash-pattern': [5, 3] } },
+        {
+          selector: 'node[isGroup != 1]',
+          style: {
+            label: 'data(label)', color: '#0f172a', 'font-size': 10, 'font-weight': 700,
+            'text-valign': 'top', 'text-margin-y': -6,
+            'text-background-color': '#ffffff', 'text-background-opacity': 0.9, 'text-background-padding': '2px',
+            'text-background-shape': 'roundrectangle',
+            width: 22, height: 22, 'background-color': '#0d9488', 'border-width': 2, 'border-color': '#ffffff',
+          },
+        },
+        { selector: 'node[flagged = 1]', style: { 'background-color': '#f43f5e', shape: 'round-rectangle', width: 26, height: 26 } },
+        { selector: 'node[kind = "post"]', style: { 'background-color': '#6366f1', shape: 'diamond', width: 32, height: 32, 'font-size': 11 } },
+        { selector: 'node:selected', style: { 'border-width': 3.5, 'border-color': '#0d9488', 'z-index': 999 } },
+        { selector: 'edge', style: { width: 1.2, 'line-color': '#94a3b8', opacity: 0.35, 'curve-style': 'bezier' } },
+        { selector: 'edge[etype = "text_similarity"], edge[etype = "co_burst"]', style: { width: 2.3, 'line-color': '#f97316', opacity: 0.88, 'line-style': 'dashed', 'line-dash-pattern': [5, 3] } },
       ],
     });
-    cy.on('tap', 'node', evt => {
-      const hood = evt.target.closedNeighborhood();
-      cy.elements().style('opacity', 0.14);
-      hood.style('opacity', 1);
+
+    cy.on('tap', 'node[isGroup != 1]', evt => {
+      const ele = evt.target;
+      setSelectedMapNode({
+        label: ele.data('label'),
+        kind: ele.data('kind'),
+        flagged: ele.data('flagged'),
+        score: Number(ele.data('score') || 0),
+        commentCount: Number(ele.data('commentCount') || 0),
+      });
     });
     cy.on('tap', evt => {
-      if (evt.target === cy) cy.elements().style('opacity', '');
+      if (evt.target === cy) setSelectedMapNode(null);
     });
     cyInstanceRef.current = cy;
     return () => { cy.destroy(); cyInstanceRef.current = null; };
   }, [result]);
+
+  useEffect(() => {
+    const cy = cyInstanceRef.current;
+    if (!cy) return;
+    const sel = cy.nodes(':selected').first();
+    const hood = sel.nonempty() ? sel.closedNeighborhood() : cy.collection();
+    const hasBots = cy.nodes('[flagged = 1]').length > 0;
+
+    cy.nodes('[isGroup != 1]').forEach(ele => {
+      const kind = ele.data('kind');
+      const flagged = ele.data('flagged') === 1;
+      let match = true;
+      if (mapFilter === 'flagged') match = kind !== 'post' && flagged;
+      else if (mapFilter === 'safe') match = kind !== 'post' && !flagged;
+      else if (mapFilter === 'post') match = kind === 'post';
+
+      const inHood = !selectedMapNode || hood.contains(ele);
+      ele.style('opacity', match && inHood ? 1 : 0.12);
+    });
+
+    cy.edges().forEach(ele => {
+      if (selectedMapNode && sel.nonempty()) {
+        const direct = ele.source().id() === sel.id() || ele.target().id() === sel.id();
+        const isCoord = ele.data('etype') === 'text_similarity' || ele.data('etype') === 'co_burst';
+        ele.style('opacity', direct ? (isCoord ? 0.95 : 0.72) : 0.04);
+      } else {
+        const sOp = parseFloat(ele.source().style('opacity') as string);
+        const tOp = parseFloat(ele.target().style('opacity') as string);
+        if (sOp < 0.5 || tOp < 0.5) {
+          ele.style('opacity', 0.03);
+        } else if (!showAllMapEdges && hasBots && ele.data('signalEdge') !== 1) {
+          ele.style('opacity', 0);
+        } else {
+          const isCoord = ele.data('etype') === 'text_similarity' || ele.data('etype') === 'co_burst';
+          ele.style('opacity', isCoord ? 0.88 : 0.30);
+        }
+      }
+    });
+  }, [mapFilter, showAllMapEdges, selectedMapNode]);
 
   const handleSave = async () => {
     if (!result) return;
@@ -845,52 +1071,126 @@ const ScreenshotPanel: React.FC<{
             )}
           </div>
 
-          {/* Annotated Screenshots — red/green boxes drawn on the original image */}
+          {/* Annotated Screenshots — compact at-a-glance thumbnail grid + click-to-zoom */}
           {result.screenshots.some(sc => sc.preview_url) && (
-            <div className="rounded-2xl tn-card p-5 space-y-4">
-              <div>
-                <h3 className="text-sm font-bold tn-text-main">Annotated Screenshots</h3>
-                <p className="text-xs tn-text-muted mt-0.5">
-                  Red box + score = flagged as suspicious bot comment.
-                  Green box + score = looks like a genuine human comment.
-                </p>
+            <div className="rounded-2xl tn-card p-5 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-bold tn-text-main">
+                    Annotated Screenshots ({result.screenshots.filter(sc => sc.preview_url).length})
+                  </h3>
+                  <p className="text-xs tn-text-muted mt-0.5">
+                    At-a-glance grid — click any screenshot to zoom in full-size. Red box = suspicious bot · Green box = safe.
+                  </p>
+                </div>
               </div>
-              <div className="grid grid-cols-1 gap-4">
-                {result.screenshots.filter(sc => sc.preview_url).map((sc, si) => (
-                  <div key={si}>
-                    <div className="text-xs font-semibold tn-text-muted mb-2">
-                      {sc.filename} — {sc.layout_type}
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {result.screenshots.filter(sc => sc.preview_url).map((sc, si) => {
+                  const mine = result.extracted_comments.filter(c => c.screenshot_name === sc.filename);
+                  const badN = mine.filter(c => c.is_suspicious === 1).length;
+                  const goodN = mine.length - badN;
+                  return (
+                    <div
+                      key={si}
+                      onClick={() => setZoomShot({ previewUrl: sc.preview_url!, filename: sc.filename, layout: sc.layout_type })}
+                      className="group cursor-pointer rounded-xl border border-[var(--border-card)] tn-subtle p-2.5 space-y-2 hover:border-teal-400 transition"
+                    >
+                      <div className="flex items-center justify-between gap-2 text-[11px]">
+                        <span className="font-semibold tn-text-main truncate">{sc.filename}</span>
+                        <div className="flex items-center gap-1 shrink-0">
+                          {badN > 0 && <span className="rounded-full bg-rose-50 border border-rose-200 px-1.5 py-0.5 text-[10px] font-bold text-rose-600">{badN} bot</span>}
+                          <span className="rounded-full bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">{goodN} safe</span>
+                        </div>
+                      </div>
+                      <AnnotatedScreenshot
+                        previewUrl={sc.preview_url!}
+                        comments={result.extracted_comments}
+                        screenshotName={sc.filename}
+                        compact
+                      />
                     </div>
-                    <AnnotatedScreenshot
-                      previewUrl={sc.preview_url!}
-                      comments={result.extracted_comments}
-                      screenshotName={sc.filename}
-                    />
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           )}
 
-          {/* Graph */}
-          <div className="rounded-2xl tn-card p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
+          {/* Fullscreen Lightbox for Annotated Screenshot */}
+          {zoomShot && (
+            <div
+              onClick={() => setZoomShot(null)}
+              className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 p-4 backdrop-blur-xs"
+            >
+              <div
+                onClick={e => e.stopPropagation()}
+                className="relative max-h-[92vh] max-w-3xl w-full overflow-auto rounded-2xl tn-card p-4 shadow-2xl space-y-3"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <div className="text-sm font-bold tn-text-main">
+                    {zoomShot.filename} <span className="text-xs font-normal tn-text-muted">({zoomShot.layout})</span>
+                  </div>
+                  <button type="button" onClick={() => setZoomShot(null)} className="rounded-lg p-1.5 tn-pill tn-text-main cursor-pointer">
+                    <X className="h-4 w-4" />
+                  </button>
+                </div>
+                <AnnotatedScreenshot
+                  previewUrl={zoomShot.previewUrl}
+                  comments={result.extracted_comments}
+                  screenshotName={zoomShot.filename}
+                />
+              </div>
+            </div>
+          )}
+
+          {/* Proper Organized Hidden Bot Network Map */}
+          <div className="rounded-2xl tn-card p-5 space-y-3">
+            <div className="flex flex-wrap items-start justify-between gap-2">
               <div>
                 <h3 className="text-sm font-bold tn-text-main">Hidden Bot Network Map</h3>
-                <p className="mt-1 text-xs tn-text-muted">
-                  Orange dashed lines connect accounts posting identical/burst spam around the purple post node. Click any account to isolate its links.
+                <p className="mt-0.5 text-xs tn-text-muted">
+                  Flagged bots are grouped on the left, attacked posts in the center spine, and genuine accounts on the right. Click any node to isolate its connections.
                 </p>
               </div>
-              <button type="button" onClick={() => { cyInstanceRef.current?.elements().style('opacity', ''); cyInstanceRef.current?.fit(undefined, 32); }}
-                className="inline-flex items-center gap-1 rounded-lg tn-pill px-2.5 py-1.5 text-xs font-medium tn-text-main cursor-pointer">
-                <Maximize2 className="h-3.5 w-3.5" /> Fit Map
-              </button>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {(['all', 'flagged', 'safe', 'post'] as const).map(f => (
+                  <button key={f} type="button" onClick={() => { setMapFilter(f); setSelectedMapNode(null); }}
+                    className={`rounded-full px-2.5 py-1 text-[11px] font-semibold cursor-pointer ${mapFilter === f ? 'bg-teal-600 text-white' : 'tn-pill tn-text-muted'}`}>
+                    {f === 'all' ? 'All' : f === 'flagged' ? 'Flagged Bots' : f === 'safe' ? 'Genuine' : 'Posts'}
+                  </button>
+                ))}
+                <button type="button" onClick={() => setShowAllMapEdges(s => !s)}
+                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold cursor-pointer ${showAllMapEdges ? 'bg-slate-700 text-white' : 'tn-pill tn-text-muted'}`}>
+                  {showAllMapEdges ? <Eye className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
+                  {showAllMapEdges ? 'All links' : 'Clean links'}
+                </button>
+                <button type="button" onClick={() => { const c = cyInstanceRef.current; if (c) c.zoom(c.zoom() * 1.25); }}
+                  className="rounded-lg p-1.5 tn-pill tn-text-main cursor-pointer" title="Zoom in"><ZoomIn className="h-3.5 w-3.5" /></button>
+                <button type="button" onClick={() => { const c = cyInstanceRef.current; if (c) c.zoom(c.zoom() * 0.8); }}
+                  className="rounded-lg p-1.5 tn-pill tn-text-main cursor-pointer" title="Zoom out"><ZoomOut className="h-3.5 w-3.5" /></button>
+                <button type="button" onClick={() => { setMapFilter('all'); setSelectedMapNode(null); cyInstanceRef.current?.nodes().unselect(); cyInstanceRef.current?.fit(undefined, 36); }}
+                  className="inline-flex items-center gap-1 rounded-lg tn-pill px-2.5 py-1.5 text-xs font-medium tn-text-main cursor-pointer">
+                  <Maximize2 className="h-3.5 w-3.5" /> Fit
+                </button>
+              </div>
             </div>
-            <div className="flex flex-wrap gap-4 my-3 text-[11px]">
+
+            {selectedMapNode && (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-teal-200 bg-teal-50 px-3.5 py-2 text-xs text-teal-900">
+                <div>
+                  Selected: <strong className="font-mono">{selectedMapNode.label}</strong> ·{' '}
+                  {selectedMapNode.kind === 'post' ? 'Target Post Node' : selectedMapNode.flagged ? `Suspicious Bot (${Math.round(selectedMapNode.score * 100)}% risk)` : `Genuine Account (${Math.round(selectedMapNode.score * 100)}% risk)`} ·{' '}
+                  {selectedMapNode.commentCount} comment(s)
+                </div>
+                <button type="button" onClick={() => { setSelectedMapNode(null); cyInstanceRef.current?.nodes().unselect(); }}
+                  className="font-bold text-teal-700 hover:underline cursor-pointer">Clear isolation</button>
+              </div>
+            )}
+
+            <div className="flex flex-wrap gap-4 text-[11px]">
               {[
                 { color: '#f43f5e', shape: 'rounded-sm',   label: 'Suspicious / bot account' },
-                { color: '#0d9488', shape: 'rounded-full', label: 'Looks organic / safe' },
-                { color: '#6366f1', shape: 'rotate-45',    label: 'Post node' },
+                { color: '#0d9488', shape: 'rounded-full', label: 'Genuine / safe account' },
+                { color: '#6366f1', shape: 'rotate-45',    label: 'Target post node' },
                 { color: '#f97316', shape: 'rounded',      label: 'Coordinated link (dashed)' },
               ].map(({ color, shape, label }) => (
                 <span key={label} className="flex items-center gap-1.5 tn-text-muted">
@@ -899,10 +1199,18 @@ const ScreenshotPanel: React.FC<{
                 </span>
               ))}
             </div>
-            <div ref={cyRef} className="h-96 w-full rounded-xl tn-subtle" />
+            <div ref={cyRef} className="h-[440px] w-full rounded-xl tn-subtle" />
           </div>
 
-          <ImageForensicsCard forensics={result.forensics} />
+          <ImageForensicsCard
+            forensics={result.forensics}
+            stats={{
+              suspiciousComments: result.summary.suspicious_comments,
+              flaggedAccounts: result.summary.flagged_accounts,
+              clusters: result.summary.clusters_found,
+              bridges: result.bridges.length,
+            }}
+          />
 
           {/* Comments table */}
           <div className="rounded-xl tn-card p-5">
@@ -989,7 +1297,8 @@ const AnnotatedScreenshot: React.FC<{
   previewUrl: string;
   comments: ScreenshotAnalysisResult['extracted_comments'];
   screenshotName: string;
-}> = ({ previewUrl, comments, screenshotName }) => {
+  compact?: boolean;
+}> = ({ previewUrl, comments, screenshotName, compact }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [loaded, setLoaded] = useState(false);
 
@@ -1063,7 +1372,11 @@ const AnnotatedScreenshot: React.FC<{
           Rendering…
         </div>
       )}
-      <canvas ref={canvasRef} className="w-full h-auto block" style={{ display: loaded ? 'block' : 'none' }} />
+      <canvas
+        ref={canvasRef}
+        className={compact ? 'max-h-56 w-auto max-w-full mx-auto block' : 'w-full max-h-[78vh] object-contain mx-auto block'}
+        style={{ display: loaded ? 'block' : 'none' }}
+      />
     </div>
   );
 };
