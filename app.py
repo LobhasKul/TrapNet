@@ -228,6 +228,263 @@ def export_benchmark():
     )
 
 
+@app.get("/api/export-report/pdf", tags=["Benchmark"])
+def export_report_pdf():
+    """Export TrapNet benchmark results as a professional PDF report."""
+    from reportlab.lib.pagesizes import A4
+    from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
+    from reportlab.lib.units import cm
+    from reportlab.lib import colors
+    from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable
+    from reportlab.lib.enums import TA_LEFT, TA_CENTER
+    import io
+
+    report = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+    buf = io.BytesIO()
+    doc = SimpleDocTemplate(buf, pagesize=A4, leftMargin=2*cm, rightMargin=2*cm, topMargin=2*cm, bottomMargin=2*cm)
+
+    styles = getSampleStyleSheet()
+    teal = colors.HexColor("#0d9488")
+    dark = colors.HexColor("#0d1f22")
+    muted = colors.HexColor("#4f6b6e")
+
+    title_style   = ParagraphStyle("Title",   fontSize=22, fontName="Helvetica-Bold", textColor=dark,  spaceAfter=4)
+    h2_style      = ParagraphStyle("H2",      fontSize=13, fontName="Helvetica-Bold", textColor=dark,  spaceAfter=4, spaceBefore=16)
+    body_style    = ParagraphStyle("Body",    fontSize=9,  fontName="Helvetica",      textColor=muted, spaceAfter=2, leading=14)
+    metric_style  = ParagraphStyle("Metric",  fontSize=9,  fontName="Helvetica-Bold", textColor=dark)
+
+    def pct(v): return f"{float(v)*100:.1f}%"
+
+    story = []
+    story.append(Paragraph("TrapNet — Benchmark Report", title_style))
+    story.append(Paragraph("Multimodal Coordinated Inauthentic Behaviour Detection", body_style))
+    story.append(HRFlowable(width="100%", thickness=1, color=teal, spaceAfter=12))
+
+    story.append(Paragraph("Detection Accuracy Summary", h2_style))
+    cd, cm_, br, imp, cc, pv_ = (
+        report["cluster_detection"], report["comment_classification"],
+        report["bridge_detection"], report["impersonation_detection"],
+        report["coordinated_account_count"], report["provenance_verification"],
+    )
+    summary_rows = [
+        ["Metric", "Value", "Detail"],
+        ["Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]), f"Test: {pct(cd['heldout_test_accounts']['f1'])}  ARI: {cd['ari_bot_clusters']}"],
+        ["Coordinated Count", f"{cc['predicted']} / {cc['true']}", f"Absolute error: {cc['absolute_error']}"],
+        ["Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]), f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']} found"],
+        ["Impersonation Detection", pct(imp["account_accuracy"]), f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs"],
+        ["Bridge Account Detection (F1)", pct(br["f1"]), f"{br['predicted_bridge_count']}/{br['true_bridge_count']} bridges"],
+        ["Evidence Card Precision", pct(pv_["provenance_precision"]), f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']} verified"],
+    ]
+    t = Table(summary_rows, colWidths=[6*cm, 3*cm, 8.5*cm])
+    t.setStyle(TableStyle([
+        ("BACKGROUND", (0,0), (-1,0), teal), ("TEXTCOLOR", (0,0), (-1,0), colors.white),
+        ("FONTNAME", (0,0), (-1,0), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 9),
+        ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#f4f7f6")]),
+        ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#e3ecea")),
+        ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5),
+        ("LEFTPADDING", (0,0), (-1,-1), 7),
+    ]))
+    story.append(t)
+
+    story.append(Paragraph("Adversarial Difficulty Ladder", h2_style))
+    ladder = report.get("adversarial_difficulty_ladder", {})
+    ladder_rows = [["Level", "Description", "Recall", "F1 vs Organic"]]
+    for lk in ["level_1","level_2","level_3","level_4"]:
+        if lk in ladder:
+            v = ladder[lk]
+            ladder_rows.append([lk.replace("_"," ").title(), v["description"][:45], pct(v["recall"]), pct(v["f1_vs_organic"])])
+    t2 = Table(ladder_rows, colWidths=[2.5*cm, 8*cm, 2.5*cm, 4.5*cm])
+    t2.setStyle(TableStyle([
+        ("BACKGROUND", (0,0), (-1,0), teal), ("TEXTCOLOR", (0,0), (-1,0), colors.white),
+        ("FONTNAME", (0,0), (-1,0), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 9),
+        ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#f4f7f6")]),
+        ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#e3ecea")),
+        ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5),
+        ("LEFTPADDING", (0,0), (-1,-1), 7),
+    ]))
+    story.append(t2)
+
+    if (RESULTS_DIR / "track2_ablation_and_stress.json").exists():
+        ab = json.loads((RESULTS_DIR / "track2_ablation_and_stress.json").read_text(encoding="utf-8"))
+        story.append(Paragraph("Modality Ablation", h2_style))
+        ma = ab.get("modality_ablation", {})
+        ab_rows = [["Signal", "F1", "Precision", "Recall"]]
+        for key, label in [("vision_only","Profile pictures only"),("nlp_only","Comment text only"),("graph_only","Network graph only"),("multimodal_fusion","All three combined")]:
+            if key in ma:
+                m = ma[key]
+                ab_rows.append([label, pct(m["f1"]), pct(m["precision"]), pct(m["recall"])])
+        t3 = Table(ab_rows, colWidths=[7*cm, 2.5*cm, 3*cm, 3*cm])
+        t3.setStyle(TableStyle([
+            ("BACKGROUND", (0,0), (-1,0), teal), ("TEXTCOLOR", (0,0), (-1,0), colors.white),
+            ("FONTNAME", (0,0), (-1,0), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 9),
+            ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#f4f7f6")]),
+            ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#e3ecea")),
+            ("TOPPADDING", (0,0), (-1,-1), 5), ("BOTTOMPADDING", (0,0), (-1,-1), 5),
+            ("LEFTPADDING", (0,0), (-1,-1), 7),
+        ]))
+        story.append(t3)
+
+    story.append(Spacer(1, 0.5*cm))
+    story.append(Paragraph("Generated by TrapNet — trapnet.ai", ParagraphStyle("Footer", fontSize=8, textColor=muted, alignment=TA_CENTER)))
+    doc.build(story)
+    buf.seek(0)
+    from fastapi.responses import StreamingResponse as SR
+    return SR(buf, media_type="application/pdf",
+              headers={"Content-Disposition": 'attachment; filename="TrapNet_Report.pdf"'})
+
+
+@app.get("/api/export-report/xlsx", tags=["Benchmark"])
+def export_report_xlsx():
+    """Export TrapNet benchmark results as an Excel workbook."""
+    import io
+    try:
+        import openpyxl
+        from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+        from openpyxl.utils import get_column_letter
+    except ImportError:
+        raise HTTPException(status_code=501, detail="openpyxl not installed. Run: uv pip install openpyxl")
+
+    report = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+
+    def pct(v): return round(float(v) * 100, 2)
+
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = "TrapNet Report"
+
+    teal_fill = PatternFill("solid", fgColor="0D9488")
+    header_font = Font(bold=True, color="FFFFFF", size=10)
+    bold = Font(bold=True, size=10)
+    side = Side(style="thin", color="E3ECEA")
+    border = Border(left=side, right=side, top=side, bottom=side)
+
+    def add_header(row, cols):
+        for c, val in enumerate(cols, 1):
+            cell = ws.cell(row=row, column=c, value=val)
+            cell.fill = teal_fill; cell.font = header_font
+            cell.alignment = Alignment(horizontal="left", vertical="center")
+            cell.border = border
+
+    def add_row(row, vals, bold_first=False):
+        for c, val in enumerate(vals, 1):
+            cell = ws.cell(row=row, column=c, value=val)
+            cell.alignment = Alignment(horizontal="left", vertical="center")
+            cell.border = border
+            if bold_first and c == 1: cell.font = bold
+
+    r = 1
+    ws.cell(r, 1, "TrapNet — Benchmark Report").font = Font(bold=True, size=14, color="0D9488"); r += 2
+
+    ws.cell(r, 1, "DETECTION ACCURACY").font = Font(bold=True, size=11); r += 1
+    add_header(r, ["Metric", "Value (%)", "Detail"]); r += 1
+    cd = report["cluster_detection"]; cm_ = report["comment_classification"]
+    br = report["bridge_detection"];  imp = report["impersonation_detection"]
+    cc = report["coordinated_account_count"]; pv_ = report["provenance_verification"]
+    rows_data = [
+        ["Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]), f"Test: {pct(cd['heldout_test_accounts']['f1'])}%"],
+        ["Coordinated Count (Predicted/True)", f"{cc['predicted']}/{cc['true']}", f"Error: {cc['absolute_error']}"],
+        ["Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]), f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']}"],
+        ["Impersonation Detection", pct(imp["account_accuracy"]), f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs"],
+        ["Bridge Account Detection (F1)", pct(br["f1"]), f"{br['predicted_bridge_count']}/{br['true_bridge_count']}"],
+        ["Evidence Card Precision", pct(pv_["provenance_precision"]), f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}"],
+    ]
+    for d in rows_data: add_row(r, d, bold_first=True); r += 1
+
+    r += 1
+    ws.cell(r, 1, "ADVERSARIAL DIFFICULTY LADDER").font = Font(bold=True, size=11); r += 1
+    add_header(r, ["Level", "Description", "Recall (%)", "F1 (%)"]); r += 1
+    for lk in ["level_1","level_2","level_3","level_4"]:
+        if lk in report.get("adversarial_difficulty_ladder", {}):
+            v = report["adversarial_difficulty_ladder"][lk]
+            add_row(r, [lk.replace("_"," ").title(), v["description"], pct(v["recall"]), pct(v["f1_vs_organic"])]); r += 1
+
+    if (RESULTS_DIR / "cross_platform_benchmark.json").exists():
+        cp = json.loads((RESULTS_DIR / "cross_platform_benchmark.json").read_text(encoding="utf-8"))
+        r += 1
+        ws.cell(r, 1, "CROSS-PLATFORM BENCHMARK").font = Font(bold=True, size=11); r += 1
+        add_header(r, ["Platform", "F1 (%)", "Precision (%)", "Recall (%)", "Extracted/True"]); r += 1
+        for _, v in cp.items():
+            add_row(r, [v["platform"], pct(v["f1"]), pct(v["precision"]), pct(v["recall"]), f"{v['comments_extracted']}/{v['true_comments']}"]); r += 1
+
+    for col in ws.columns:
+        max_len = max(len(str(cell.value or "")) for cell in col)
+        ws.column_dimensions[get_column_letter(col[0].column)].width = min(max_len + 4, 40)
+
+    buf = io.BytesIO(); wb.save(buf); buf.seek(0)
+    from fastapi.responses import StreamingResponse as SR
+    return SR(buf, media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              headers={"Content-Disposition": 'attachment; filename="TrapNet_Report.xlsx"'})
+
+
+@app.get("/api/export-report/docx", tags=["Benchmark"])
+def export_report_docx():
+    """Export TrapNet benchmark results as a Word document."""
+    import io
+    try:
+        from docx import Document
+        from docx.shared import Pt, RGBColor, Cm
+        from docx.enum.text import WD_ALIGN_PARAGRAPH
+        from docx.oxml.ns import qn
+    except ImportError:
+        raise HTTPException(status_code=501, detail="python-docx not installed. Run: uv pip install python-docx")
+
+    report = json.loads((RESULTS_DIR / "evaluation_report.json").read_text(encoding="utf-8"))
+
+    def pct(v): return f"{float(v)*100:.1f}%"
+    TEAL = RGBColor(0x0D, 0x94, 0x88)
+
+    doc = Document()
+    doc.core_properties.title = "TrapNet Benchmark Report"
+
+    h = doc.add_heading("TrapNet — Benchmark Report", 0)
+    h.runs[0].font.color.rgb = TEAL
+
+    doc.add_paragraph("Multimodal Coordinated Inauthentic Behaviour Detection System")
+
+    doc.add_heading("Detection Accuracy Summary", 1)
+    cd = report["cluster_detection"]; cm_ = report["comment_classification"]
+    br = report["bridge_detection"];  imp = report["impersonation_detection"]
+    cc = report["coordinated_account_count"]; pv_ = report["provenance_verification"]
+
+    tbl = doc.add_table(rows=1, cols=3)
+    tbl.style = "Table Grid"
+    hdr = tbl.rows[0].cells
+    for i, h_txt in enumerate(["Metric", "Value", "Detail"]):
+        run = hdr[i].paragraphs[0].add_run(h_txt)
+        run.font.bold = True; run.font.color.rgb = TEAL
+
+    for metric, val, detail in [
+        ("Bot Ring Detection (F1)", pct(cd["overall_bot_accounts"]["f1"]), f"Test: {pct(cd['heldout_test_accounts']['f1'])}"),
+        ("Coordinated Count", f"{cc['predicted']}/{cc['true']}", f"Error: {cc['absolute_error']}"),
+        ("Spam Comment Detection (F1)", pct(cm_["overall"]["f1"]), f"{cm_['predicted_suspicious_count']}/{cm_['true_suspicious_count']}"),
+        ("Impersonation Detection", pct(imp["account_accuracy"]), f"{imp['exact_pairs_found']}/{imp['true_pairs']} pairs"),
+        ("Bridge Account Detection (F1)", pct(br["f1"]), f"{br['predicted_bridge_count']}/{br['true_bridge_count']}"),
+        ("Evidence Card Precision", pct(pv_["provenance_precision"]), f"{pv_['ground_truth_verified_cards']}/{pv_['total_cards']}"),
+    ]:
+        row = tbl.add_row().cells
+        row[0].text = metric; row[1].text = val; row[2].text = detail
+
+    doc.add_heading("Adversarial Difficulty Ladder", 1)
+    tbl2 = doc.add_table(rows=1, cols=4)
+    tbl2.style = "Table Grid"
+    for i, h_txt in enumerate(["Level", "Description", "Recall", "F1"]):
+        run = tbl2.rows[0].cells[i].paragraphs[0].add_run(h_txt)
+        run.font.bold = True; run.font.color.rgb = TEAL
+    for lk in ["level_1","level_2","level_3","level_4"]:
+        if lk in report.get("adversarial_difficulty_ladder", {}):
+            v = report["adversarial_difficulty_ladder"][lk]
+            row = tbl2.add_row().cells
+            row[0].text = lk.replace("_"," ").title()
+            row[1].text = v["description"]; row[2].text = pct(v["recall"]); row[3].text = pct(v["f1_vs_organic"])
+
+    doc.add_paragraph("\nGenerated by TrapNet").runs[0].font.italic = True
+
+    buf = io.BytesIO(); doc.save(buf); buf.seek(0)
+    from fastapi.responses import StreamingResponse as SR
+    return SR(buf, media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              headers={"Content-Disposition": 'attachment; filename="TrapNet_Report.docx"'})
+
+
 @app.get("/api/network", response_model=NetworkResponse, tags=["Graph"])
 def get_network() -> dict[str, Any]:
     global _CACHED_NETWORK
