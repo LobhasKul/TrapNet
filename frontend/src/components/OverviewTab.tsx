@@ -180,7 +180,7 @@ export const OverviewTab: React.FC<Props> = ({ data, onInspectInstagram, onInspe
         </div>
       </div>
 
-      {/* ── Callout + Export ─────────────────────────────────────────────── */}
+      {/* ── Callout + Export (PDF / Word / Excel / JSON) ─────────────────── */}
       <div className="rounded-2xl border border-teal-200 bg-teal-50/80 px-6 py-4 flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <span className="h-2.5 w-2.5 rounded-full bg-teal-500 animate-pulse shrink-0" />
@@ -188,13 +188,25 @@ export const OverviewTab: React.FC<Props> = ({ data, onInspectInstagram, onInspe
             Every percentage below is a verified measurement against known ground truth — not an estimate.
           </span>
         </div>
-        <a
-          href="/api/export-benchmark"
-          download="trapnet_report.json"
-          className="inline-flex items-center gap-1.5 rounded-xl border border-teal-300 bg-white px-4 py-2 text-xs font-semibold text-teal-700 hover:bg-teal-50 transition cursor-pointer shadow-sm shrink-0"
-        >
-          <Download className="h-3.5 w-3.5" /> Export Report
-        </a>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <span className="text-[11px] font-bold uppercase tracking-wide text-teal-700 mr-1">Export Report:</span>
+          {[
+            { label: 'PDF',   ext: '.pdf',  href: '/api/export-report/pdf',   file: 'trapnet_report.pdf',   cls: 'border-rose-200 text-rose-700 hover:bg-rose-50' },
+            { label: 'Word',  ext: '.docx', href: '/api/export-report/docx',  file: 'trapnet_report.docx',  cls: 'border-blue-200 text-blue-700 hover:bg-blue-50' },
+            { label: 'Excel', ext: '.xlsx', href: '/api/export-report/xlsx',  file: 'trapnet_report.xlsx',  cls: 'border-emerald-200 text-emerald-700 hover:bg-emerald-50' },
+            { label: 'JSON',  ext: '.json', href: '/api/export-benchmark',    file: 'trapnet_benchmark_report.json', cls: 'border-teal-300 text-teal-700 hover:bg-teal-50' },
+          ].map(({ label, ext, href, file, cls }) => (
+            <a
+              key={label}
+              href={href}
+              download={file}
+              className={`inline-flex items-center gap-1 rounded-xl border bg-white px-3 py-1.5 text-xs font-semibold transition cursor-pointer shadow-sm ${cls}`}
+            >
+              <Download className="h-3.5 w-3.5" />
+              {label} <span className="opacity-65 font-normal">{ext}</span>
+            </a>
+          ))}
+        </div>
       </div>
 
       {/* ── Detection Accuracy — FULL WIDTH ──────────────────────────────── */}
