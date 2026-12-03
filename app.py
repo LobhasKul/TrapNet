@@ -2,6 +2,21 @@
 
 from __future__ import annotations
 
+import os
+
+if os.environ.get("SPACE_ID"):
+    os.environ.setdefault("HF_HOME", "/tmp/hf_cache")
+
+try:
+    import spaces  # type: ignore
+except ImportError:
+    class _NoOpSpaces:
+        @staticmethod
+        def GPU(fn=None, **_kwargs):
+            return fn if fn is not None else (lambda f: f)
+
+    spaces = _NoOpSpaces()
+
 import asyncio
 import json
 import subprocess
@@ -1600,11 +1615,61 @@ def generate_world_endpoint(
     )
 
 
-if __name__ == "__main__":
-    import os
-    import uvicorn
+@spaces.GPU
+def _hf_zerogpu_probe(prompt: str = "ready") -> str:
+    """ZeroGPU startup hook for Hugging Face Spaces hosting."""
+    return f"TrapNet ZeroGPU ready: {prompt}"
 
+
+def _launch_for_hf_space() -> None:
+    """Launch Gradio's ZeroGPU Space server and route TrapNet web/API requests to FastAPI."""
+    import time
+    import gradio as gr  # type: ignore
+
+    if (MODELS_DIR / "trapnet_bundle.pkl").exists():
+        get_model()
+
+    _hf_demo = gr.Interface(
+        fn=_hf_zerogpu_probe,
+        inputs=gr.Textbox(value="ready", label="TrapNet Probe"),
+        outputs=gr.Textbox(label="Status"),
+        title="TrapNet ZeroGPU Worker",
+    )
+    gr_app, _, _ = _hf_demo.launch(server_name="0.0.0.0", ssr_mode=False, prevent_thread_lock=True)
+    if gr_app is not None:
+        asset_names = (
+            {f.name for f in (FRONTEND_DIST / "assets").iterdir() if f.is_file()}
+            if (FRONTEND_DIST / "assets").exists()
+            else set()
+        )
+        orig_stack = gr_app.middleware_stack or gr_app.build_middleware_stack()
+
+        async def _trapnet_asgi_dispatch(scope: Any, receive: Any, send: Any) -> None:
+            if scope.get("type") == "http":
+                path = scope.get("path", "")
+                is_trapnet = (
+                    path in ("/", "/docs", "/redoc", "/openapi.json")
+                    or path.startswith(
+                        ("/api/", "/dataset-media/", "/cross-platform-media/", "/sample-media/", "/results-media/")
+                    )
+                    or (path.startswith("/assets/") and path[8:] in asset_names)
+                )
+                if is_trapnet:
+                    await app(scope, receive, send)
+                    return
+            await orig_stack(scope, receive, send)
+
+        gr_app.middleware_stack = _trapnet_asgi_dispatch
+
+    while True:
+        time.sleep(3600)
+
+
+if __name__ == "__main__":
     if os.environ.get("SPACE_ID"):
-        os.environ.setdefault("HF_HOME", "/tmp/hf_cache")
-    port = int(os.environ.get("PORT", "7860"))
-    uvicorn.run(app, host="0.0.0.0", port=port)
+        _launch_for_hf_space()
+    else:
+        import uvicorn
+
+        port = int(os.environ.get("PORT", "7860"))
+        uvicorn.run(app, host="0.0.0.0", port=port)
