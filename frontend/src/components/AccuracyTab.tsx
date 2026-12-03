@@ -164,7 +164,7 @@ export const AccuracyTab: React.FC = () => {
           <StatCard label="Bot F1 — Unseen World" value={p1(syn.unseen_world_bot_f1)} sub="Brand-new data never seen during training" color="#6366f1" />
           <StatCard label="Comment F1" value={p1(syn.comment_f1)} sub={`Test: ${p1(syn.comment_f1_test)}`} color="#8b5cf6" />
           <StatCard label="Impersonation F1" value={p1(syn.impersonation_f1)} sub="Avatar + username matching" color="#d97706" />
-          <StatCard label="Real-World False Positives" value="0 / 19" sub="Zero organic comments wrongly flagged" color="#059669" />
+          <StatCard label="Organic Comments Safe" value="19 / 19" sub="Zero false alarms on real human comments" color="#059669" />
           <StatCard
             label="Cross-Platform avg F1"
             value={p1(Object.values(rw.cross_platform).reduce((a, b) => a + b.f1, 0) / Math.max(1, Object.values(rw.cross_platform).length))}
@@ -187,25 +187,41 @@ export const AccuracyTab: React.FC = () => {
               const gapColor = gap < 2 ? '#059669' : gap < 5 ? '#d97706' : '#e11d48';
               return (
                 <div key={row.name} className="rounded-xl tn-subtle p-3.5">
-                  <div className="flex items-center justify-between mb-2">
+                  <div className="flex items-center justify-between mb-3">
                     <span className="text-sm font-semibold tn-text-main">{row.name}</span>
-                    <span className="rounded-full px-2.5 py-0.5 text-[10px] font-bold border"
-                      style={{ color: gapColor, backgroundColor: `${gapColor}18`, borderColor: `${gapColor}40` }}>
+                    <span
+                      className="rounded-full px-2.5 py-0.5 text-[10px] font-bold border"
+                      style={{ color: gapColor, backgroundColor: `${gapColor}18`, borderColor: `${gapColor}40` }}
+                    >
                       Gap {gap.toFixed(1)}%
                     </span>
                   </div>
-                  <div className="flex gap-2">
-                    <div className="flex-1">
-                      <div className="text-[10px] tn-text-faint mb-1">Train <strong className="tn-text-main">{row.Train}%</strong></div>
-                      <div className="h-2 overflow-hidden rounded-full bg-teal-100">
-                        <div className="h-full rounded-full bg-teal-500" style={{ width: `${row.Train}%` }} />
-                      </div>
+
+                  {/* Train bar — full width of the card */}
+                  <div className="mb-2">
+                    <div className="flex items-center justify-between text-[11px] mb-1">
+                      <span className="tn-text-faint">Train</span>
+                      <span className="font-bold tn-text-main">{row.Train}%</span>
                     </div>
-                    <div className="flex-1">
-                      <div className="text-[10px] tn-text-faint mb-1">Test <strong className="tn-text-main">{row.Test}%</strong></div>
-                      <div className="h-2 overflow-hidden rounded-full bg-indigo-100">
-                        <div className="h-full rounded-full bg-indigo-500" style={{ width: `${row.Test}%` }} />
-                      </div>
+                    <div className="h-2.5 w-full overflow-hidden rounded-full bg-teal-100">
+                      <div
+                        className="h-full rounded-full bg-teal-500 transition-all duration-500"
+                        style={{ width: `${row.Train}%` }}
+                      />
+                    </div>
+                  </div>
+
+                  {/* Test bar — full width of the card */}
+                  <div>
+                    <div className="flex items-center justify-between text-[11px] mb-1">
+                      <span className="tn-text-faint">Test</span>
+                      <span className="font-bold tn-text-main">{row.Test}%</span>
+                    </div>
+                    <div className="h-2.5 w-full overflow-hidden rounded-full bg-indigo-100">
+                      <div
+                        className="h-full rounded-full bg-indigo-500 transition-all duration-500"
+                        style={{ width: `${row.Test}%` }}
+                      />
                     </div>
                   </div>
                 </div>

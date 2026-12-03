@@ -1198,14 +1198,21 @@ def _parse_universal_social_feed(
 
         # Identify sender/author from line 0 (or @handle anywhere in first 2 lines)
         first_line = blk_lines[0].strip()
-        at_match = re.search(r"@([A-Za-z0-9_.-]{2,32})", " ".join(blk_lines[:2]))
-        if at_match and "replying to @" not in " ".join(blk_lines[:2]).lower():
+        # Rejoin @handle tokens split across an underscore by OCR (e.g. "@alex k1101 · 1m" -> "@alex_k1101 · 1m")
+        header_probe = re.sub(
+            r"(@[A-Za-z0-9_.-]+)\s+([A-Za-z0-9_.-]+)(?=\s*[·•])",
+            r"\1_\2",
+            " ".join(blk_lines[:2]),
+        )
+        at_match = re.search(r"@([A-Za-z0-9_.-]{2,32})", header_probe)
+        if at_match and "replying to @" not in header_probe.lower():
             handle = "@" + re.sub(r"\.\d{1,2}[smhdw]$", "", at_match.group(1), flags=re.I)
             # Remove the header token from body
             body_lines = []
             for li, ln in enumerate(blk_lines):
                 if li == 0:
-                    cleaned = re.sub(r"^.*?@[A-Za-z0-9_.-]+", "", ln).strip(" ·•:-")
+                    ln_norm = re.sub(r"(@[A-Za-z0-9_.-]+)\s+([A-Za-z0-9_.-]+)(?=\s*[·•])", r"\1_\2", ln)
+                    cleaned = re.sub(r"^.*?@[A-Za-z0-9_.-]+", "", ln_norm).strip(" ·•:-")
                     cleaned = _TIME_TOKEN_RE.sub("", cleaned).strip(" ·•:-")
                     if cleaned and cleaned.lower() not in _UI_NOISE_EXACT:
                         body_lines.append(cleaned)
