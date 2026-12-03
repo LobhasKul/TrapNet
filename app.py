@@ -1598,3 +1598,13 @@ def generate_world_endpoint(
         bridges=preds["bridges"],
         provenance_cards=preds["provenance_cards"][:15],
     )
+
+
+if __name__ == "__main__":
+    import os
+    import uvicorn
+
+    if os.environ.get("SPACE_ID"):
+        os.environ.setdefault("HF_HOME", "/tmp/hf_cache")
+    port = int(os.environ.get("PORT", "7860"))
+    uvicorn.run(app, host="0.0.0.0", port=port)
