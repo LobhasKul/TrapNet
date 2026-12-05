@@ -11,6 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-LobhasKul%2FTrapNet-181717?style=for-the-badge&logo=github)](https://github.com/LobhasKul/TrapNet)
 
 **Team:** `EduSmashers` | **Leader:** `Devashree Bhadalkar`  
+**Team Members:** `Lobhas Kulkarni`, `Sheetal Mandavakar`, `Gayatri Chaudhari`  
 **Track:** Innodata AI Hackathon — Track 2 (*Visual Problem & Model Evaluation / Visual Task Factory*)
 
 **A Multimodal, Ground-Truth-Verifiable Benchmark and Detector for Coordinated Inauthentic Behavior, Fake Profiles, & Email Phishing**
