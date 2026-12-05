@@ -60,11 +60,9 @@ TrapNet converts social media screenshots, public profile links, and suspicious 
 - `models/` — Pre-trained checkpoints (`avatar_cnn.pt`, `coordination_gnn.pt`, `trapnet_bundle.pkl`)
 - `results/` — Ground-truth evaluation metrics, `visual_tasks.json`, `vlm_evaluation_report.json`, and `track2_ablation_and_stress.json`
 - `docs/` — Submission assets:
-  - `TrapNet_Track2_Presentation.pptx` (Official 11-slide Innodata/Hack2Skill deck)
+  - `TrapNet Solution Deck.pdf` & `Team EduSmashers TrapNet.pdf` (Official Innodata/Hack2Skill presentation & summary)
   - `TRACK2_TECHNICAL_REPORT.md` & `TrapNet_Track2_Technical_Report.docx`
   - `TRACK2_VALIDATION_EVIDENCE.md` & `GOOGLE_TEMPLATE_COPY_PASTE.md`
-  - `TrapNet_Walkthrough_Demo.mp4` (Narrated 10-scene demo)
-  - `TrapNet_Walkthrough_Silent_For_Audio.mp4` (Silent demo ready for custom background audio)
   - `DEMO_NARRATION_SCRIPT.md` (Exact timestamps & voiceover script)
 - `tests/` — Automated `pytest` integration suite (`10/10` passing)
 
@@ -116,6 +114,6 @@ Because Hugging Face gates Docker Spaces behind PRO, TrapNet runs directly on th
 
 1. **Live Demo URL:** `https://huggingface.co/spaces/KLobhas/TrapNet`
 2. **GitHub Repository URL:** `https://github.com/LobhasKul/TrapNet`
-3. **Presentation Deck:** Upload `docs/TrapNet_Track2_Presentation.pptx`
+3. **Presentation Deck:** Upload `docs/TrapNet Solution Deck.pdf`
 4. **Technical Report:** Upload `docs/TrapNet_Track2_Technical_Report.docx` (and reference `docs/GOOGLE_TEMPLATE_COPY_PASTE.md`)
-5. **Walkthrough Video:** Upload `docs/TrapNet_Walkthrough_Demo.mp4` (or `docs/TrapNet_Walkthrough_Silent_For_Audio.mp4` synced with `docs/DEMO_NARRATION_SCRIPT.md`)
+5. **Walkthrough Video:** [Watch on Google Drive](https://drive.google.com/file/d/1KiQSoylgHGAICkbIQ538kinCyLczAaU_/view?usp=sharing) (script in `docs/DEMO_NARRATION_SCRIPT.md`)
