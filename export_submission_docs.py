@@ -315,6 +315,49 @@ def build_pptx(rep: dict, cp: dict, t2: dict) -> Path:
         "• Live Web App at http://localhost:8000 with SSE streaming, SQLite Case Store, Cytoscape.js graphs, and JSON/CSV exports.",
     ])
 
+    # Slide 6: Prototype Brief
+    s6 = new_slide("Prototype Brief", "End-to-End Interactive Forensic Platform (Local & Deployable)")
+    add_card(s6, 0.65, 1.5, 5.8, 5.2, "Core Capabilities & User Workflow", [
+        "• Screenshot-to-Graph Lab: Upload 1 or more social media screenshots (Instagram, X, Facebook, WhatsApp, Snapchat, etc.) to extract handles, comments, and avatars.",
+        "• Profile Link Analyzer: Inspect live public profiles (Instagram, YouTube, GitHub, Bluesky, Threads) with graceful fallback for gated platforms.",
+        "• Interactive Network Explorer: Explore reconstructed bot clusters, bridge accounts, and impersonation pairs in Cytoscape.js.",
+        "• Provenance & Case Store: Inspect ground-truth-verifiable Provenance Cards and save/reload investigations in SQLite.",
+        "• Exportable Reports: One-click JSON, CSV, PDF, DOCX, and XLSX forensic exports.",
+    ])
+    add_card(s6, 6.85, 1.5, 5.8, 5.2, "Prototype Architecture & Execution", [
+        "• Single-Command Startup: FastAPI backend (app.py) serves the built React/Vite frontend and SSE analysis endpoints on port 8000.",
+        "• Real-Time Streaming: Server-Sent Events (SSE) stream OCR, NLP, GraphSAGE, and Fusion progress live to the UI.",
+        "• Adversarial Testbed: Built-in TrapNet_Dataset (487 images) and TrapNet_CrossPlatform (20 images) for reproducible evaluation.",
+        "• Container-Ready: Includes Dockerfile, requirements.txt, and start_trapnet.bat for rapid local or cloud deployment.",
+    ])
+
+    # Slide 7: Tech Stack
+    s7 = new_slide("Technology Stack", "Multimodal AI, Graph Analytics, and Full-Stack Web Engineering")
+    add_card(s7, 0.65, 1.5, 3.8, 5.2, "AI, Vision & NLP", [
+        "• PyTorch 2.3+ (AvatarEmbedNet CNN & 2-layer GraphSAGE)",
+        "• RapidOCR (ONNX Runtime) for fast cross-platform text extraction",
+        "• Sentence-BERT (all-MiniLM-L6-v2) for semantic similarity",
+        "• scikit-learn & SciPy (TF-IDF SVD, LogisticRegression, HGB)",
+        "• OpenCV & Pillow for image preprocessing & augmentation",
+        "• RapidFuzz for homoglyph & handle similarity",
+    ])
+    add_card(s7, 4.75, 1.5, 3.8, 5.2, "Graph & Backend", [
+        "• NetworkX & python-louvain for multi-resolution clustering",
+        "• FastAPI & Uvicorn (ASGI) with SSE streaming",
+        "• Pydantic v2 for strict schema validation",
+        "• SQLite for persistent forensic Case Store",
+        "• HTTPX for async live profile fetching",
+        "• ReportLab, python-docx, python-pptx, openpyxl for exports",
+    ])
+    add_card(s7, 8.85, 1.5, 3.8, 5.2, "Frontend & DevOps", [
+        "• React 19 + TypeScript + Vite",
+        "• Tailwind CSS for responsive dark/light forensic UI",
+        "• Cytoscape.js for interactive network graph exploration",
+        "• Matplotlib for benchmark & ablation visualizations",
+        "• pytest (8/8 passing) for automated verification",
+        "• Docker & GitHub Actions for reproducible builds",
+    ])
+
     out_pptx = DOCS / "TrapNet_Track2_Presentation.pptx"
     prs.save(str(out_pptx))
     return out_pptx
