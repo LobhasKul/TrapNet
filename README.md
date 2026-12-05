@@ -111,6 +111,17 @@ Because Hugging Face gates Docker Spaces behind PRO, TrapNet runs directly on th
 
 ---
 
+## Team & Contributions
+
+| Member | Role | Key Contributions |
+| :--- | :--- | :--- |
+| **Lobhas Kulkarni** | Lead Developer & Architect | End-to-end system design & implementation (ML/GNN pipeline, FastAPI backend, React frontend), VLM benchmarking, Docker CI/CD, Hugging Face & GitHub deployment, technical documentation, and presentation deck |
+| **Devashree Bhadalkar** | Team Leader & Media | Team coordination, walkthrough video production & audio narration, problem framing, and submission review |
+| **Sheetal Mandavakar** | Research & QA Support | Literature/domain research, test case validation, and dataset verification |
+| **Gayatri Chaudhari** | Documentation & Testing Support | UI/UX feedback, sample screenshot collection, and report proofreading |
+
+---
+
 ## Hackathon Portal Submission Checklist
 
 1. **Live Demo URL:** `https://huggingface.co/spaces/KLobhas/TrapNet`
