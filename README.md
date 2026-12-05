@@ -93,6 +93,25 @@ Because Hugging Face gates Docker Spaces behind PRO, TrapNet runs directly on th
 
 ---
 
+## Future Scope
+
+- **Real-Time Browser Extension & Platform Plugins**: Build a lightweight Chrome/Edge extension to flag suspicious profiles, coordinated comment rings, and phishing links directly in-feed without manual screenshot uploads.
+- **Authenticated & Multi-Platform API Ingestion**: Add OAuth-based read-only connectors (e.g., X/Twitter API, Bluesky Firehose, Reddit, Telegram) to replace manual/authwall fallbacks with continuous graph streaming.
+- **Temporal & Dynamic Graph Neural Networks (T-GNN)**: Upgrade the static GraphSAGE + Louvain pipeline to temporal graph models (e.g., TGN / DyGNN) to track how bot rings evolve, go dormant, and re-activate across campaigns.
+- **Deepfake & AI-Generated Avatar/Media Detection**: Integrate frequency-domain and diffusion-artifact detectors alongside `AvatarEmbedNet` and `dHash` to catch synthetic faces (StyleGAN, Midjourney, Flux) and AI-generated scam media.
+- **Audio, Video & Voice-Clone Scam Detection**: Extend multimodal forensics beyond static screenshots to analyze short-form video (Reels/Shorts/TikTok) and voice notes for deepfake audio, lip-sync anomalies, and scripted scam narration.
+- **Multilingual & Regional Script Expansion**: Fine-tune `Sentence-BERT` embeddings and OCR pipelines for non-Latin scripts (Devanagari, Arabic, Cyrillic, CJK) and code-mixed text (e.g., Hinglish) to improve cross-region attribution.
+- **Active Learning & Human-in-the-Loop Retraining**: Connect the **Accurate / Wrong** analyst verification telemetry in [`trapnet/case_store.py`](trapnet/case_store.py) to an automated retraining pipeline so field feedback continuously improves model weights.
+- **Adversarial Robustness & Evasion Testing**: Stress-test OCR, `dHash`, and GNN detectors against deliberate evasion tactics such as adversarial noise, heavy cropping, Unicode homoglyph obfuscation, and sleep-delay botnets.
+- **Live URL & Attachment Sandboxing**: Integrate headless-browser / sandboxed detonation for suspicious links and email attachments to capture redirect chains and credential-harvesting pages.
+- **Enterprise SIEM / SOAR & Threat-Intel Exports**: Add STIX/TAXII threat-intelligence feeds, webhook alerts, and Slack/Microsoft Teams/Splunk integrations for SOC analysts.
+- **Automated Takedown & Abuse Reporting Workflows**: Generate platform-ready abuse/phishing takedown packets (with graph evidence, timestamps, and header proofs) for registrars, hosting providers, and trust-and-safety teams.
+- **Privacy-Preserving Federated Learning**: Enable organizations and SOC teams to collaboratively train and update bot-ring and phishing models without sharing sensitive raw screenshots, emails, or PII.
+- **Expanded Cross-Platform Benchmark & Open Evaluation**: Grow `TrapNet_CrossPlatform/` to include emerging decentralized and messaging networks (Mastodon, Discord, Signal/Telegram channels) and publish a public leaderboard for VLM vs. offline forensic models.
+- **Edge / On-Device Quantized Inference**: Quantize `AvatarEmbedNet`, `Sentence-BERT`, and `RapidOCR` (INT8/ONNX) for faster, low-memory execution on edge devices or air-gapped environments.
+
+---
+
 ## Hackathon Portal Submission Checklist
 
 1. **Live Demo URL:** `https://huggingface.co/spaces/KLobhas/TrapNet`
